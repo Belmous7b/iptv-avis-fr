@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lecteur IPTV sur PC et Mac : les réglages qui évitent les coupures</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #333; max-width: 800px; margin: 0 auto; padding: 2rem 1rem; }
+    h1 { font-size: 2rem; margin-bottom: 1rem; color: #1a1a2e; }
+    h2 { font-size: 1.4rem; margin-top: 2rem; margin-bottom: 0.5rem; color: #1a1a2e; }
+    p { margin-bottom: 1rem; }
+    ul, ol { margin: 1rem 0 1rem 2rem; }
+    a { color: #0066cc; }
+    .back { margin-bottom: 2rem; }
+    .back a { color: #666; font-size: 0.9rem; }
+    footer { margin-top: 3rem; color: #999; font-size: 0.85rem; border-top: 1px solid #eee; padding-top: 1rem; }
+  </style>
+</head>
+<body>
+  <div class="back"><a href="/">&larr; Back to blog</a></div>
+  <article>
+    <h1>Lecteur IPTV sur PC et Mac : les réglages qui évitent les coupures</h1>
+    <p>Installer un lecteur IPTV sur son ordinateur prend quelques minutes. Obtenir une image stable, sans saccades ni retour au chargement en pleine action, demande un peu plus de soin. Le plus souvent, le problème ne vient ni de l'abonnement ni de la machine, mais de réglages laissés par défaut. Ce guide ne compare pas les lecteurs. Il explique comment configurer ceux que vous utilisez sans doute déjà : <strong>VLC</strong>, <strong>mpv</strong>, <strong>IINA</strong> et <strong>Kodi</strong>.</p>
+
+<h2>Comprendre pourquoi un flux IPTV coupe sur ordinateur</h2>
+<p>Un flux IPTV arrive en continu par le réseau. Le lecteur garde quelques secondes de vidéo en réserve dans une mémoire tampon (le cache) pour absorber les petites variations de débit. Si cette réserve est trop petite, la moindre baisse de connexion vide le tampon et la lecture s'arrête.</p>
+<p>Le deuxième point sensible est le <strong>décodage</strong>. Une chaîne en Full HD ou en 4K, souvent encodée en H.265 (HEVC), demande beaucoup de calcul. Si le processeur fait tout le travail seul, l'image peut saccader alors que le réseau va très bien. La carte graphique, elle, sait décoder ces formats bien plus efficacement.</p>
+<p>Avant de toucher aux réglages, faites un test simple : lancez la même chaîne sur un autre appareil du même réseau. Si elle coupe aussi, cherchez du côté de la connexion ou du service. Si elle est fluide, c'est le lecteur de l'ordinateur qu'il faut ajuster.</p>
+
+<h2>VLC : mise en cache et accélération matérielle</h2>
+<p>VLC reste le réflexe de beaucoup d'utilisateurs, mais ses réglages par défaut sont pensés pour des fichiers locaux plus que pour des flux en direct.</p>
+<h3>Augmenter la mise en cache réseau</h3>
+<ol>
+<li>Ouvrez <em>Outils &gt; Préférences</em> sous Windows, ou <em>VLC &gt; Réglages</em> sur Mac.</li>
+<li>En bas de la fenêtre, choisissez d'afficher <strong>tous</strong> les paramètres.</li>
+<li>Allez dans <em>Entrée / Codecs</em> et repérez le champ <strong>Mise en cache réseau (ms)</strong>.</li>
+<li>Augmentez la valeur progressivement, par exemple de 1000 à 3000, puis testez.</li>
+</ol>
+<p>Une valeur plus haute rend la lecture plus résistante aux coupures, mais retarde un peu le démarrage de chaque chaîne et le zapping. Cherchez le bon compromis pour votre connexion plutôt qu'un chiffre maximal.</p>
+<h3>Activer le décodage matériel</h3>
+<p>Dans la même section <em>Entrée / Codecs</em>, l'option <strong>Décodage matériel</strong> doit être sur <em>Automatique</em>. Si vous voyez des artefacts verts ou une image figée, essayez une autre méthode proposée dans la liste, ou désactivez l'option pour vérifier si elle est en cause. Pensez aussi à mettre à jour les pilotes de votre carte graphique.</p>
+
+<h2>mpv et IINA : la légèreté, à condition de bien les régler</h2>
+<p><strong>mpv</strong> est un lecteur minimaliste, très apprécié pour sa fluidité. Il n'a presque pas d'interface : tout se règle dans un fichier texte appelé <em>mpv.conf</em>. Quelques lignes suffisent pour les flux en direct :</p>
+<ul>
+<li><strong>hwdec=auto</strong> active le décodage matériel quand c'est possible ;</li>
+<li><strong>cache=yes</strong> force l'utilisation du cache, même sur un flux réseau ;</li>
+<li><strong>demuxer-max-bytes</strong> fixe la taille maximale de la réserve. Une valeur plus élevée laisse plus de marge face aux variations de débit.</li>
+</ul>
+<p>Sur Mac, <strong>IINA</strong> repose sur le moteur de mpv et ajoute une interface native soignée. Dans ses préférences, l'onglet <em>Vidéo/Audio</em> permet d'activer le décodage matériel, et l'onglet <em>Réseau</em> de régler le cache. Il accepte aussi directement l'URL d'une playlist M3U, ce qui le rend pratique pour un usage simple.</p>
+<p>La limite de ces deux lecteurs est le guide TV : ils lisent très bien les chaînes, mais n'affichent pas de programme électronique. Si vous voulez savoir ce qui passe ce soir, mieux vaut un outil plus complet.</p>
+
+<h2>Kodi : guide TV et catégories avec PVR IPTV Simple Client</h2>
+<p>Kodi devient intéressant quand on veut une vraie expérience de télévision sur ordinateur : grille des programmes, chaînes rangées par catégories, favoris. Tout passe par l'extension <strong>PVR IPTV Simple Client</strong>, disponible dans les extensions officielles.</p>
+<ol>
+<li>Allez dans <em>Extensions &gt; Mes extensions &gt; Clients PVR</em> et installez PVR IPTV Simple Client.</li>
+<li>Dans sa configuration, choisissez <em>Chemin distant (adresse Internet)</em> et collez l'URL de votre playlist M3U.</li>
+<li>Dans la partie consacrée à l'EPG, ajoutez l'URL du guide au format <strong>XMLTV</strong> fournie par votre service.</li>
+<li>Redémarrez Kodi pour lancer le chargement des chaînes et du guide.</li>
+</ol>
+<p>Si la grille reste vide ou décalée d'une heure, vérifiez le réglage de décalage horaire de l'EPG dans l'extension. Une grosse playlist peut aussi ralentir le démarrage. Dans ce cas, réduisez la fréquence de mise à jour du guide plutôt que de le recharger à chaque ouverture.</p>
+<p>Aucun réglage ne compense un flux de mauvaise qualité. Si les coupures continuent sur tous vos lecteurs malgré une configuration propre, la source est probablement en cause. Passer à <a href="https://franceiptv24h.site">un service de streaming fiable</a>, qui fournit des playlists M3U à jour et un guide XMLTV bien rempli, simplifie beaucoup la configuration de Kodi ou de VLC.</p>
+
+<h2>Les bons réflexes côté système</h2>
+<p>Quelques habitudes complètent les réglages du lecteur :</p>
+<ul>
+<li><strong>Branchez l'ordinateur en Ethernet</strong> quand c'est possible, surtout pour la 4K ;</li>
+<li><strong>Fermez les téléchargements et synchronisations</strong> (cloud, mises à jour) pendant la lecture ;</li>
+<li><strong>Désactivez la mise en veille de la carte réseau</strong> dans les options d'économie d'énergie sous Windows ;</li>
+<li><strong>Sur un portable, restez sur secteur</strong> : sur batterie, le processeur et la carte graphique peuvent être bridés ;</li>
+<li><strong>Gardez le lecteur à jour</strong>, car les nouvelles versions améliorent souvent la prise en charge des codecs.</li>
+</ul>
+
+<h2>En résumé</h2>
+<p>Pour une lecture IPTV sans coupure sur PC ou Mac, deux réglages comptent plus que tout le reste : une <strong>mémoire tampon adaptée</strong> à votre connexion et un <strong>décodage matériel activé</strong>. VLC, mpv et IINA permettent de les ajuster en quelques minutes. Kodi ajoute le guide TV pour ceux qui veulent retrouver le confort d'un téléviseur. Modifiez un seul paramètre à la fois et testez sur la même chaîne : vous saurez exactement ce qui a fait la différence.</p>
+  </article>
+  <footer>Published 2026-12-25</footer>
+</body>
+</html>

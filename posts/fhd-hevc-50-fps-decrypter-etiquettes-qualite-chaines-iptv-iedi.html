@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FHD, HEVC, 50 fps : décrypter les étiquettes de qualité des chaînes IPTV</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #333; max-width: 800px; margin: 0 auto; padding: 2rem 1rem; }
+    h1 { font-size: 2rem; margin-bottom: 1rem; color: #1a1a2e; }
+    h2 { font-size: 1.4rem; margin-top: 2rem; margin-bottom: 0.5rem; color: #1a1a2e; }
+    p { margin-bottom: 1rem; }
+    ul, ol { margin: 1rem 0 1rem 2rem; }
+    a { color: #0066cc; }
+    .back { margin-bottom: 2rem; }
+    .back a { color: #666; font-size: 0.9rem; }
+    footer { margin-top: 3rem; color: #999; font-size: 0.85rem; border-top: 1px solid #eee; padding-top: 1rem; }
+  </style>
+</head>
+<body>
+  <div class="back"><a href="/">&larr; Back to blog</a></div>
+  <article>
+    <h1>FHD, HEVC, 50 fps : décrypter les étiquettes de qualité des chaînes IPTV</h1>
+    <p>Dans une liste de chaînes IPTV, une même chaîne apparaît souvent plusieurs fois : « SD », « HD », « FHD », « 4K », parfois « HEVC » ou « 50 FPS ». Laquelle choisir ? La plus haute n'est pas toujours la bonne. Ces étiquettes donnent chacune une information précise sur le flux. Une fois qu'on sait les lire, on choisit en quelques secondes la version qui convient à son écran, à sa connexion et à ce qu'on regarde.</p>
+
+<h2>Ce que disent vraiment les étiquettes de résolution</h2>
+<p>La résolution indique le nombre de pixels de chaque image. C'est l'information la plus visible, mais elle ne raconte qu'une partie de l'histoire.</p>
+<ul>
+<li><strong>SD</strong> (définition standard) : en général 576 lignes en Europe. Correct sur un petit écran ou un smartphone, flou sur un grand téléviseur.</li>
+<li><strong>HD</strong> : le plus souvent du 720p, parfois du 1080i selon la source. Bon compromis pour les connexions moyennes.</li>
+<li><strong>FHD</strong> (Full HD) : du 1080p, soit 1920 × 1080 pixels. C'est la norme pour la plupart des téléviseurs récents de taille moyenne.</li>
+<li><strong>UHD / 4K</strong> : 3840 × 2160 pixels. Intéressant sur un grand écran 4K, à condition que le flux soit de bonne qualité.</li>
+</ul>
+<p>Attention : une étiquette ne garantit pas l'origine du contenu. Une chaîne marquée « 4K » peut diffuser un programme filmé en HD puis agrandi (on parle d'<em>upscaling</em>). Le résultat est alors à peine meilleur que la version FHD, et il consomme bien plus de bande passante.</p>
+
+<h2>HEVC, H.264 : le codec, la mention qu'on oublie trop souvent</h2>
+<p>Le codec, c'est la méthode de compression de la vidéo. C'est sans doute la mention la plus utile de la liste, et pourtant celle qu'on regarde le moins.</p>
+<h3>H.264 (AVC)</h3>
+<p>C'est le codec le plus répandu. Il est lu par presque tous les appareils, y compris les box et les clés anciennes. Quand rien n'est précisé, c'est en général lui qui est utilisé.</p>
+<h3>H.265 (HEVC)</h3>
+<p>Le HEVC compresse plus efficacement : à qualité visuelle comparable, il demande nettement moins de débit que le H.264. C'est pour cela qu'on le retrouve surtout sur les flux 4K. Mais il est aussi plus exigeant pour l'appareil. Un vieil appareil sans <strong>décodage matériel HEVC</strong> devra décoder la vidéo par le logiciel, avec à la clé des saccades, un son décalé ou un écran noir.</p>
+<p>Concrètement : si une chaîne « HEVC » saccade alors que la version « FHD » classique est fluide, la connexion n'est probablement pas en cause. C'est votre appareil qui décode mal ce format. Vérifiez sa fiche technique ou essayez un autre lecteur qui sait utiliser l'accélération matérielle.</p>
+
+<h2>25, 50 ou 60 fps : la fluidité, décisive pour le sport</h2>
+<p>Le nombre d'images par seconde (fps) mesure la fluidité du mouvement. On le néglige souvent, alors qu'il change tout pour certains programmes.</p>
+<ol>
+<li><strong>25 fps</strong> : suffisant pour les films, les séries, les informations et la plupart des émissions.</li>
+<li><strong>50 fps</strong> : la fréquence de référence pour les diffusions sportives européennes. Un ballon qui file ou un travelling rapide restent nets au lieu de laisser une traînée.</li>
+<li><strong>60 fps</strong> : surtout pour les contenus d'origine nord-américaine et certains flux de jeux vidéo.</li>
+</ol>
+<p>Pour un match de football ou une course de Formule 1, une version FHD en 50 fps paraît souvent plus agréable qu'une version 4K en 25 fps. Le mouvement passe avant le nombre de pixels. Pensez aussi à activer, si votre téléviseur le permet, l'option qui ajuste automatiquement la fréquence d'affichage à celle du contenu (souvent appelée « match frame rate »). Elle évite de petites saccades régulières, très visibles sur les panoramiques.</p>
+
+<h2>Choisir la bonne version selon la situation</h2>
+<p>Il n'y a pas de meilleure étiquette dans l'absolu, seulement celle qui convient au moment. Voici quelques repères pratiques :</p>
+<ul>
+<li><strong>Grand téléviseur 4K, connexion solide, appareil récent</strong> : la version UHD en HEVC, surtout pour les films et documentaires dont la source est vraiment en 4K.</li>
+<li><strong>Sport en direct</strong> : privilégiez la version FHD 50 fps. Elle est souvent plus stable qu'un flux 4K, et la stabilité compte beaucoup quand chaque seconde de mise en mémoire tampon fait rater une action.</li>
+<li><strong>Smartphone ou tablette en mobilité</strong> : la HD, voire la SD, suffit largement sur un petit écran et ménage votre forfait de données.</li>
+<li><strong>Box ou clé ancienne</strong> : restez sur les flux H.264 en FHD ou HD pour éviter les problèmes de décodage.</li>
+<li><strong>Connexion partagée le soir</strong> : si plusieurs personnes regardent ou téléchargent en même temps, descendre d'un cran évite les coupures.</li>
+</ul>
+<p>Le plus simple est de créer des favoris par usage : une version FHD 50 fps pour les chaînes sportives, une version 4K pour le cinéma, une version légère pour le mobile. Vous n'aurez plus à faire défiler toutes les variantes à chaque fois.</p>
+<p>La qualité de ces variantes dépend aussi beaucoup du fournisseur : des étiquettes claires, des flux 4K issus de vraies sources UHD, des versions 50 fps pour le sport. Pour comparer les offres et comprendre ce qu'elles proposent vraiment, un guide comme <a href="https://liensiptv.site">Liens IPTV abonnement et qualité de flux</a> peut vous aider à y voir plus clair avant de vous engager.</p>
+
+<h2>Tester avant de juger</h2>
+<p>Le meilleur moyen de savoir quelle version vous convient reste le test. Choisissez une scène exigeante, comme un match avec beaucoup de mouvement ou une scène sombre dans un film, puis passez d'une variante à l'autre. Regardez les dégradés du ciel, les visages au second plan et la netteté des mouvements rapides.</p>
+<p>Beaucoup de lecteurs IPTV affichent aussi des informations techniques pendant la lecture : résolution réelle, codec, images par seconde. C'est le moyen le plus sûr de vérifier qu'une chaîne marquée « 4K » diffuse bien en 2160p, et pas un 1080p rebaptisé.</p>
+
+<h2>En résumé</h2>
+<p>Les étiquettes de qualité IPTV répondent à trois questions différentes. Combien de pixels ? C'est la résolution. Avec quelle compression ? C'est le codec. Avec quelle fluidité ? Ce sont les images par seconde. La bonne version est celle qui équilibre les trois selon votre écran, votre appareil et le programme. Une FHD fluide et stable vaut souvent mieux qu'une 4K qui saccade. Avec ces repères, vous choisirez la bonne variante du premier coup.</p>
+  </article>
+  <footer>Published 2026-12-25</footer>
+</body>
+</html>

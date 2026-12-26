@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pistes audio et sous-titres en IPTV sur PC et Mac : le guide des lecteurs</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #333; max-width: 800px; margin: 0 auto; padding: 2rem 1rem; }
+    h1 { font-size: 2rem; margin-bottom: 1rem; color: #1a1a2e; }
+    h2 { font-size: 1.4rem; margin-top: 2rem; margin-bottom: 0.5rem; color: #1a1a2e; }
+    p { margin-bottom: 1rem; }
+    ul, ol { margin: 1rem 0 1rem 2rem; }
+    a { color: #0066cc; }
+    .back { margin-bottom: 2rem; }
+    .back a { color: #666; font-size: 0.9rem; }
+    footer { margin-top: 3rem; color: #999; font-size: 0.85rem; border-top: 1px solid #eee; padding-top: 1rem; }
+  </style>
+</head>
+<body>
+  <div class="back"><a href="/">&larr; Back to blog</a></div>
+  <article>
+    <h1>Pistes audio et sous-titres en IPTV sur PC et Mac : le guide des lecteurs</h1>
+    <p>Un film en VO avec des sous-titres décalés de deux secondes, un match diffusé avec un commentaire dans une langue inconnue, une série qui démarre sans le son... Ce sont des problèmes très courants en IPTV, et ils viennent rarement du flux lui-même. La plupart du temps, la solution se trouve dans votre lecteur, encore faut-il savoir où chercher. Ce guide vous explique comment les principaux lecteurs IPTV pour ordinateur gèrent les <strong>pistes audio, les langues et les sous-titres</strong>, et comment régler les soucis les plus fréquents.</p>
+
+<h2>Comprendre ce que contient réellement un flux IPTV</h2>
+<p>Un flux vidéo n'est pas un bloc unique. Il s'agit d'un conteneur (MPEG-TS pour la plupart des chaînes en direct, MKV ou MP4 pour beaucoup de contenus VOD) qui transporte plusieurs éléments en parallèle :</p>
+<ul>
+<li><strong>une piste vidéo</strong>, l'image elle-même ;</li>
+<li><strong>une ou plusieurs pistes audio</strong>, par exemple VF, VO, audiodescription ou commentaire alternatif ;</li>
+<li><strong>des pistes de sous-titres éventuelles</strong>, en format texte (SRT, ASS) ou en format image (DVB, PGS) ;</li>
+<li><strong>des métadonnées</strong> qui indiquent la langue de chaque piste.</li>
+</ul>
+<p>Le point clé : c'est le lecteur qui décide quelle piste afficher par défaut. Si les métadonnées de langue sont absentes ou mal renseignées, il choisira souvent la première piste disponible, qui n'est pas forcément celle que vous voulez. D'où l'intérêt de savoir changer de piste manuellement et de configurer des préférences.</p>
+
+<h2>Changer de langue et de sous-titres selon votre lecteur</h2>
+<h3>VLC (Windows et macOS)</h3>
+<p>VLC reste la référence pour sa compatibilité. Pendant la lecture, les menus <em>Audio &gt; Piste audio</em> et <em>Sous-titres &gt; Piste de sous-titres</em> listent toutes les pistes détectées. Pour éviter de répéter l'opération à chaque chaîne, ouvrez les préférences, puis la section Sous-titres/OSD, et indiquez votre langue audio préférée et votre langue de sous-titres préférée à l'aide des codes de langue (par exemple <em>fr</em> ou <em>fre</em>). VLC les sélectionnera automatiquement lorsqu'elles existent.</p>
+
+<h3>MPV et ses dérivés</h3>
+<p>MPV est un lecteur léger, très apprécié pour sa fluidité. Tout se règle au clavier : la touche <strong>#</strong> fait défiler les pistes audio, <strong>j</strong> fait défiler les sous-titres et <strong>v</strong> les masque ou les affiche. Les utilisateurs avancés peuvent fixer leurs préférences dans le fichier de configuration avec les options <em>alang</em> et <em>slang</em>, ce qui rend le comportement prévisible sur tous les contenus.</p>
+
+<h3>Lecteurs IPTV dédiés</h3>
+<p>Les applications pensées pour l'IPTV, avec gestion des playlists et du guide TV, proposent généralement une icône dédiée (bulle de dialogue ou haut-parleur) dans la barre de lecture. Leurs options sont parfois plus limitées que celles de VLC, surtout pour la synchronisation. Si une application ne détecte pas une piste que vous savez présente, testez le même flux dans VLC : vous saurez tout de suite si la limite vient du lecteur ou de la source.</p>
+
+<h2>Résoudre les problèmes les plus fréquents</h2>
+<h3>Sous-titres ou son décalés</h3>
+<p>Le décalage est le défaut le plus courant, en particulier en VOD. Dans VLC, les touches <strong>G</strong> et <strong>H</strong> ajustent le retard des sous-titres, tandis que <strong>J</strong> et <strong>K</strong> agissent sur l'audio, par petits pas. Sur Mac, les mêmes réglages sont accessibles via le menu de synchronisation de la piste. Dans MPV, <strong>z</strong> et <strong>x</strong> déplacent les sous-titres. Procédez par petites corrections en vous calant sur un dialogue bien net plutôt que sur une scène d'action.</p>
+
+<h3>Pas de son du tout</h3>
+<p>Avant d'accuser le flux, vérifiez trois choses :</p>
+<ol>
+<li><strong>La piste sélectionnée</strong> : certains flux démarrent sur une piste vide ou désactivée. Changez de piste manuellement.</li>
+<li><strong>Le format audio</strong> : les pistes en AC-3 ou E-AC-3 (Dolby Digital) ne sont pas décodées par tous les lecteurs. VLC et MPV les prennent en charge, ce qui n'est pas toujours le cas d'applications plus simples.</li>
+<li><strong>La sortie audio du système</strong> : un casque Bluetooth déconnecté ou un écran HDMI choisi comme sortie par défaut suffit à rendre le lecteur muet.</li>
+</ol>
+
+<h3>Caractères accentués illisibles</h3>
+<p>Si vos sous-titres affichent des symboles étranges à la place des « é » ou des « à », c'est un problème d'encodage. Dans les préférences de sous-titres de VLC, forcez l'encodage par défaut en <em>UTF-8</em>, ou en <em>Europe occidentale (Windows-1252)</em> pour les anciens fichiers. Le changement s'applique au prochain chargement de la vidéo.</p>
+
+<h3>Sous-titres trop petits ou peu lisibles</h3>
+<p>Les sous-titres au format texte peuvent être personnalisés : taille, police, couleur, contour, ombre. Un contour noir épais améliore beaucoup la lisibilité sur les scènes claires. En revanche, les sous-titres au format image (fréquents sur les chaînes en direct) sont des images incrustées : vous ne pouvez guère modifier que leur échelle, pas leur style.</p>
+
+<h2>Charger des sous-titres externes et choisir une source adaptée</h2>
+<p>Quand un film VOD n'a pas de sous-titres intégrés, la plupart des lecteurs de bureau permettent d'ajouter un fichier externe. Dans VLC, passez par <em>Sous-titres &gt; Ajouter un fichier de sous-titres</em> ; dans MPV, il suffit souvent de glisser le fichier SRT sur la fenêtre. Veillez à choisir une version de sous-titres qui correspond à la même édition du film (durée identique), sinon le décalage ne sera pas constant et deviendra difficile à corriger.</p>
+<p>Reste que le meilleur lecteur ne peut afficher que ce que le flux contient. Si vous regardez souvent des contenus en version originale ou en plusieurs langues, l'offre du fournisseur compte autant que le logiciel. Des services comme <a href="https://iptveurope.site">IPTV Europe</a> mettent en avant des catalogues pensés pour un public européen, ce qui est utile si vous cherchez des chaînes et des contenus dans plusieurs langues. Dans tous les cas, profitez d'une période de test pour vérifier sur quelques films et chaînes que les pistes audio et sous-titres annoncées sont bien présentes et correctement étiquetées.</p>
+
+<h2>Une configuration une fois pour toutes</h2>
+<p>Gérer les langues en IPTV sur ordinateur n'a rien de compliqué une fois la logique comprise : le flux transporte plusieurs pistes, et c'est à vous d'indiquer au lecteur lesquelles privilégier. Prenez dix minutes pour définir vos langues préférées dans VLC ou MPV, retenez les quelques raccourcis de synchronisation, et réglez l'encodage des sous-titres sur UTF-8. Vous éviterez ainsi l'essentiel des frustrations, qu'il s'agisse d'un film en VOSTFR, d'un match commenté en anglais ou d'une série regardée en famille avec la VF.</p>
+  </article>
+  <footer>Published 2026-12-26</footer>
+</body>
+</html>

@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IPTV sur ordinateur : régler Windows et macOS pour une lecture fluide</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #333; max-width: 800px; margin: 0 auto; padding: 2rem 1rem; }
+    h1 { font-size: 2rem; margin-bottom: 1rem; color: #1a1a2e; }
+    h2 { font-size: 1.4rem; margin-top: 2rem; margin-bottom: 0.5rem; color: #1a1a2e; }
+    p { margin-bottom: 1rem; }
+    ul, ol { margin: 1rem 0 1rem 2rem; }
+    a { color: #0066cc; }
+    .back { margin-bottom: 2rem; }
+    .back a { color: #666; font-size: 0.9rem; }
+    footer { margin-top: 3rem; color: #999; font-size: 0.85rem; border-top: 1px solid #eee; padding-top: 1rem; }
+  </style>
+</head>
+<body>
+  <div class="back"><a href="/">&larr; Back to blog</a></div>
+  <article>
+    <h1>IPTV sur ordinateur : régler Windows et macOS pour une lecture fluide</h1>
+    <p>Choisir un lecteur IPTV pour son ordinateur n'est que la première étape. Une fois l'application installée, beaucoup d'utilisateurs constatent des saccades, un ventilateur qui s'emballe ou une image qui se fige lors d'un match. Le plus souvent, le lecteur n'y est pour rien : la cause se trouve dans les réglages du système, du réseau ou du décodage vidéo. Ce guide vous montre comment préparer Windows et macOS pour que votre lecteur donne le meilleur de lui-même.</p>
+
+<h2>Activer le décodage matériel : le réglage qui change tout</h2>
+<p>Un flux HD ou 4K est compressé avec des codecs comme H.264 ou H.265 (HEVC). Pour l'afficher, l'ordinateur doit le décoder en temps réel. S'il le fait avec le processeur seul, on parle de <strong>décodage logiciel</strong> : cela fonctionne, mais la charge est forte, surtout sur un portable ancien. Le <strong>décodage matériel</strong>, lui, confie ce travail à la puce graphique, conçue pour cette tâche.</p>
+<h3>Dans VLC</h3>
+<ul>
+<li>Ouvrez <em>Outils &gt; Préférences</em> (sur Mac : <em>VLC &gt; Réglages</em>).</li>
+<li>Allez dans l'onglet <em>Entrée / Codecs</em>.</li>
+<li>Dans « Décodage matériel », choisissez <strong>Automatique</strong>, ou forcez Direct3D11 sous Windows et VideoToolbox sous macOS si l'automatique pose problème.</li>
+</ul>
+<h3>Dans mpv et les lecteurs basés sur mpv</h3>
+<p>Ajoutez la ligne <code>hwdec=auto-safe</code> dans le fichier de configuration <em>mpv.conf</em>. De nombreux lecteurs IPTV modernes reposent sur mpv ou sur des bibliothèques équivalentes et proposent une option « accélération matérielle » dans leurs paramètres : vérifiez qu'elle est bien cochée.</p>
+<p>Attention : certains processeurs graphiques anciens ne savent pas décoder le HEVC. Si une chaîne 4K affiche un écran noir alors que la HD fonctionne, c'est souvent le signe que votre matériel ne prend pas ce codec en charge.</p>
+
+<h2>Stabiliser la connexion avant d'accuser le flux</h2>
+<p>L'ordinateur a un avantage sur beaucoup de box et de clés TV : il peut presque toujours être relié au routeur par un câble. Si votre bureau le permet, <strong>privilégiez l'Ethernet</strong>. Le Wi-Fi subit les murs, les appareils voisins et les micro-coupures, qui suffisent à provoquer une mise en mémoire tampon.</p>
+<p>Si le câble est impossible, quelques gestes aident :</p>
+<ol>
+<li>Connectez-vous à la bande 5 GHz plutôt qu'à la 2,4 GHz lorsque vous êtes proche du routeur.</li>
+<li>Mettez en pause les synchronisations cloud (OneDrive, iCloud Drive, Dropbox) pendant la lecture.</li>
+<li>Vérifiez que Windows Update ou une mise à jour macOS ne télécharge pas en arrière-plan.</li>
+<li>Fermez les onglets de navigateur qui diffusent de la vidéo ou de la musique.</li>
+</ol>
+<h3>Ajuster la mémoire tampon</h3>
+<p>La plupart des lecteurs permettent de régler la taille du cache réseau. Dans VLC, affichez « Tous » les paramètres en bas de la fenêtre des préférences, puis cherchez « Mise en cache réseau (ms) ». Augmenter cette valeur ajoute un léger retard au démarrage de la chaîne, mais absorbe mieux les variations de débit. C'est un compromis : pour le sport en direct, on garde une valeur modérée ; pour un film en VOD, on peut se montrer plus généreux.</p>
+
+<h2>Les réglages d'énergie qui sabotent la lecture</h2>
+<p>Les systèmes d'exploitation cherchent à économiser la batterie, parfois au détriment de la vidéo. Sur un portable, ces mécanismes expliquent bien des saccades inexpliquées.</p>
+<h3>Sous Windows</h3>
+<ul>
+<li>Dans <em>Paramètres &gt; Système &gt; Alimentation</em>, choisissez le mode « Performances optimales » lorsque l'ordinateur est branché.</li>
+<li>Dans <em>Paramètres &gt; Système &gt; Affichage &gt; Graphiques</em>, vous pouvez attribuer à votre lecteur IPTV la carte graphique « Hautes performances » si votre machine en possède deux.</li>
+<li>Désactivez la mise en veille de la carte réseau dans le Gestionnaire de périphériques (onglet « Gestion de l'alimentation » de l'adaptateur).</li>
+</ul>
+<h3>Sous macOS</h3>
+<ul>
+<li>Dans <em>Réglages Système &gt; Batterie</em>, désactivez le mode Économie d'énergie pendant le visionnage.</li>
+<li>Gardez le lecteur au premier plan : macOS peut ralentir les applications masquées grâce à App Nap.</li>
+<li>Branchez le Mac sur secteur pour les longues sessions, notamment en 4K.</li>
+</ul>
+
+<h2>Tirer parti du grand écran et du multitâche</h2>
+<p>L'ordinateur offre des usages qu'une télévision ne permet pas toujours. Certains lecteurs proposent l'affichage de plusieurs chaînes en mosaïque, idéal pour suivre plusieurs matchs en même temps. Gardez en tête que chaque flux consomme sa propre bande passante et sollicite le décodeur : deux flux HD passent généralement bien, plusieurs flux 4K beaucoup moins.</p>
+<p>Le mode <strong>image dans l'image</strong> est aussi très pratique pour garder une chaîne d'info dans un coin de l'écran pendant que vous travaillez. Sur Mac, plusieurs lecteurs l'intègrent nativement ; sous Windows, l'option « toujours au-dessus » de VLC ou de mpv remplit le même rôle.</p>
+<p>Enfin, si vous reliez votre ordinateur à un téléviseur en HDMI, réglez la sortie à la fréquence native de l'écran et vérifiez la plage de couleurs (complète ou limitée) pour éviter des noirs délavés.</p>
+<p>Bien sûr, aucun réglage ne compense une source instable. Si vos coupures persistent malgré un câble Ethernet, le décodage matériel activé et un système bien configuré, la qualité du serveur est probablement en cause. Dans ce cas, mieux vaut se tourner vers <a href="https://atlasproiptv.libjs.dev">un service de streaming fiable</a> qui propose des flux bien encodés et des serveurs capables de tenir la charge aux heures de pointe.</p>
+
+<h2>Petite méthode de diagnostic en cas de problème</h2>
+<p>Quand la lecture se dégrade, procédez dans l'ordre pour isoler la cause :</p>
+<ol>
+<li><strong>Testez une autre chaîne</strong> : si une seule pose problème, le souci vient du flux et non de votre machine.</li>
+<li><strong>Ouvrez le gestionnaire des tâches</strong> (ou le Moniteur d'activité sur Mac) : un processeur à pleine charge indique que le décodage matériel ne fonctionne pas.</li>
+<li><strong>Testez un autre lecteur</strong> : si VLC saccade mais qu'un lecteur basé sur mpv est fluide, le problème est logiciel.</li>
+<li><strong>Passez en câble</strong> ou rapprochez-vous du routeur pour écarter le Wi-Fi.</li>
+<li><strong>Mettez à jour les pilotes graphiques</strong> sous Windows, ou macOS lui-même sur Mac.</li>
+</ol>
+
+<h2>Conclusion</h2>
+<p>Un ordinateur, même modeste, peut devenir un excellent poste de télévision IPTV, à condition de lui donner les bons réglages. Activez le décodage matériel, préférez une connexion filaire, ajustez la mémoire tampon et neutralisez les économies d'énergie trop zélées. En suivant ces étapes, vous saurez rapidement si un problème vient de votre machine ou de la source, et vous profiterez de vos chaînes sans saccades, que vous soyez sur Windows ou sur macOS.</p>
+  </article>
+  <footer>Published 2026-12-26</footer>
+</body>
+</html>

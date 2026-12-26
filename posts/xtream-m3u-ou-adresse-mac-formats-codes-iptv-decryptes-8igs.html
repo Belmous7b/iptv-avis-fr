@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Xtream, M3U ou adresse MAC : les 3 formats de codes IPTV décryptés</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #333; max-width: 800px; margin: 0 auto; padding: 2rem 1rem; }
+    h1 { font-size: 2rem; margin-bottom: 1rem; color: #1a1a2e; }
+    h2 { font-size: 1.4rem; margin-top: 2rem; margin-bottom: 0.5rem; color: #1a1a2e; }
+    p { margin-bottom: 1rem; }
+    ul, ol { margin: 1rem 0 1rem 2rem; }
+    a { color: #0066cc; }
+    .back { margin-bottom: 2rem; }
+    .back a { color: #666; font-size: 0.9rem; }
+    footer { margin-top: 3rem; color: #999; font-size: 0.85rem; border-top: 1px solid #eee; padding-top: 1rem; }
+  </style>
+</head>
+<body>
+  <div class="back"><a href="/">&larr; Back to blog</a></div>
+  <article>
+    <h1>Xtream, M3U ou adresse MAC : les 3 formats de codes IPTV décryptés</h1>
+    <p>Quand on souscrit un abonnement IPTV, on ne reçoit pas toujours la même chose. Certains reçoivent un long lien qui se termine par « m3u », d'autres un trio identifiant, mot de passe et adresse de serveur, d'autres encore doivent communiquer l'adresse MAC de leur box. Ces trois formats donnent accès au même service, mais ils ne fonctionnent pas de la même façon. Ce guide explique ce qui se cache derrière chacun, pour savoir lequel demander et lequel convient le mieux à votre appareil.</p>
+
+<h2>Un code IPTV, c'est d'abord une clé d'accès à un serveur</h2>
+<p>Quel que soit son format, un code IPTV sert à la même chose : dire au serveur du fournisseur <strong>qui vous êtes</strong> et <strong>ce à quoi vous avez droit</strong>. Le serveur vérifie la validité de l'abonnement, sa date d'expiration et le nombre de connexions autorisées, puis renvoie la liste des chaînes et des contenus disponibles.</p>
+<p>La différence entre les formats tient à la manière dont cette identification se fait, et à la quantité d'informations que votre application reçoit en retour. Un format simple donne une liste brute de chaînes. Un format plus complet renvoie aussi les catégories, les films et séries, les jaquettes et le guide des programmes.</p>
+
+<h2>Le lien M3U : la liste de lecture universelle</h2>
+<p>Le M3U est le format le plus ancien. À l'origine, c'est un simple fichier texte de liste de lecture, utilisé depuis longtemps pour les fichiers audio. Dans le cadre de l'IPTV, il prend généralement la forme d'une URL qui contient déjà votre nom d'utilisateur et votre mot de passe.</p>
+<h3>Comment il fonctionne</h3>
+<p>Lorsque l'application ouvre ce lien, le serveur renvoie un fichier qui énumère chaque chaîne, ligne par ligne : son nom, son logo éventuel, son groupe et l'adresse du flux vidéo. L'application lit ce fichier et affiche la liste.</p>
+<h3>Ses points forts et ses limites</h3>
+<ul>
+<li><strong>Compatibilité maximale</strong> : presque tous les lecteurs le comprennent, y compris VLC sur ordinateur.</li>
+<li><strong>Simplicité</strong> : un seul lien à copier, rien d'autre à saisir.</li>
+<li><strong>Lenteur possible</strong> : si le catalogue est très fourni, le fichier devient lourd et le chargement initial peut prendre du temps.</li>
+<li><strong>Guide TV séparé</strong> : il faut souvent ajouter un second lien (au format XMLTV) pour obtenir le programme des chaînes.</li>
+</ul>
+<p>Autre point à garder en tête : comme vos identifiants figurent en clair dans l'URL, partager le lien revient à partager votre compte.</p>
+
+<h2>Les identifiants Xtream Codes : le format le plus répandu</h2>
+<p>Le format dit « Xtream Codes » tire son nom d'un ancien logiciel de gestion de serveurs IPTV. Le logiciel lui-même a disparu, mais sa méthode de connexion est restée la norme dans de nombreuses applications. Vous recevez ici trois informations distinctes :</p>
+<ol>
+<li>l'<strong>URL du serveur</strong>, souvent accompagnée d'un numéro de port ;</li>
+<li>le <strong>nom d'utilisateur</strong> ;</li>
+<li>le <strong>mot de passe</strong>.</li>
+</ol>
+<h3>Pourquoi les applications le préfèrent</h3>
+<p>Au lieu de télécharger une liste complète d'un seul bloc, l'application interroge le serveur via une interface de programmation (API). Elle demande d'abord les catégories, puis le contenu de la catégorie que vous ouvrez. Résultat : une navigation généralement plus fluide, un classement clair entre <em>direct</em>, <em>films</em> et <em>séries</em>, et un guide des programmes souvent récupéré automatiquement.</p>
+<p>Ce format permet aussi à l'application d'afficher des informations utiles sur votre compte, comme la date d'expiration ou le nombre de connexions simultanées autorisées. C'est le format le plus pratique pour des applications comme IPTV Smarters, TiviMate ou XCIPTV.</p>
+<p>Bon à savoir : un lien M3U et des identifiants Xtream proviennent souvent du même compte. Dans de nombreux cas, l'URL M3U contient justement l'adresse du serveur, le nom d'utilisateur et le mot de passe, qu'on peut isoler pour les saisir séparément.</p>
+
+<h2>L'adresse MAC et le portail : l'appareil devient l'identifiant</h2>
+<p>Le troisième format inverse la logique. Ici, ce n'est pas vous qui saisissez un code : c'est le fournisseur qui enregistre l'<strong>adresse MAC</strong> de votre appareil, un identifiant matériel unique, et vous transmet une <strong>URL de portail</strong>. On parle souvent de portail « Stalker » ou « Ministra », du nom du middleware utilisé côté serveur.</p>
+<h3>Pour quels appareils ?</h3>
+<p>Ce système est historiquement associé aux boîtiers MAG, et on le retrouve dans certaines applications pour Smart TV qui génèrent leur propre adresse MAC virtuelle. L'avantage est le confort : une fois l'appareil autorisé, il n'y a plus rien à taper avec la télécommande.</p>
+<h3>Les contreparties</h3>
+<ul>
+<li>L'abonnement est <strong>lié à un appareil précis</strong> : changer de box ou de téléviseur implique de faire mettre à jour l'adresse MAC chez le fournisseur.</li>
+<li>Tous les fournisseurs ne proposent pas ce format.</li>
+<li>Il est moins adapté si vous voulez basculer souvent entre téléphone, ordinateur et téléviseur.</li>
+</ul>
+
+<h2>Quel format choisir selon votre usage ?</h2>
+<p>Il n'existe pas de meilleur format dans l'absolu, seulement un format mieux adapté à votre équipement. Voici quelques repères simples :</p>
+<ul>
+<li><strong>Smart TV, box Android, Fire TV ou smartphone avec une application dédiée</strong> : privilégiez les identifiants Xtream, pour la navigation et le guide TV intégrés.</li>
+<li><strong>Lecteur généraliste comme VLC, ou application qui n'accepte que les listes</strong> : le lien M3U est la solution la plus directe.</li>
+<li><strong>Boîtier MAG ou application fonctionnant par portail</strong> : l'adresse MAC est indispensable.</li>
+</ul>
+<p>Avant de souscrire, vérifiez quels formats votre application accepte, puis demandez au fournisseur s'il peut livrer celui-ci. Un service sérieux fournit en général plusieurs formats à partir du même abonnement et explique clairement où saisir chaque information. Si vous cherchez une offre qui livre aussi bien des identifiants Xtream qu'un lien M3U, <a href="https://abonnementiptvsmarterspr.tvip.dpdns.org">ce fournisseur IPTV</a> fait partie des options qui méritent d'être comparées.</p>
+<p>Enfin, quel que soit le format, traitez votre code comme un mot de passe : ne le publiez pas, ne le partagez pas au-delà des connexions prévues par votre offre, et conservez-en une copie à l'abri.</p>
+
+<h2>En résumé</h2>
+<p>Le lien M3U mise sur la compatibilité, les identifiants Xtream sur le confort de navigation, et l'adresse MAC sur la simplicité d'un appareil autorisé une fois pour toutes. Comprendre ces différences évite bien des erreurs de saisie et des écrans vides au premier lancement. Commencez par identifier l'appareil et l'application que vous utiliserez le plus, et le bon format s'impose de lui-même.</p>
+  </article>
+  <footer>Published 2026-12-26</footer>
+</body>
+</html>

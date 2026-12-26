@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Code IPTV refusé ou expiré : comprendre l'activation pas à pas</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #333; max-width: 800px; margin: 0 auto; padding: 2rem 1rem; }
+    h1 { font-size: 2rem; margin-bottom: 1rem; color: #1a1a2e; }
+    h2 { font-size: 1.4rem; margin-top: 2rem; margin-bottom: 0.5rem; color: #1a1a2e; }
+    p { margin-bottom: 1rem; }
+    ul, ol { margin: 1rem 0 1rem 2rem; }
+    a { color: #0066cc; }
+    .back { margin-bottom: 2rem; }
+    .back a { color: #666; font-size: 0.9rem; }
+    footer { margin-top: 3rem; color: #999; font-size: 0.85rem; border-top: 1px solid #eee; padding-top: 1rem; }
+  </style>
+</head>
+<body>
+  <div class="back"><a href="/">&larr; Back to blog</a></div>
+  <article>
+    <h1>Code IPTV refusé ou expiré : comprendre l'activation pas à pas</h1>
+    <p>Vous saisissez votre code IPTV, vous validez, et l'application affiche « code invalide ». C'est frustrant, mais le problème vient rarement du code lui-même. Le plus souvent, l'appareil n'a pas été correctement associé, l'activation n'est pas encore passée côté serveur, ou il s'agit tout simplement du mauvais type de code. Voyons comment fonctionnent ces codes et comment régler les blocages les plus courants.</p>
+
+<h2>Un « code IPTV » peut désigner plusieurs choses</h2>
+<p>Le terme est utilisé pour des éléments très différents. Avant de chercher la panne, il faut savoir lequel vous avez reçu.</p>
+<ul>
+<li><strong>Le code d'activation du service</strong> : une suite de chiffres ou de lettres envoyée par le fournisseur. Saisi dans une application compatible, il récupère automatiquement la liste de chaînes liée à votre compte.</li>
+<li><strong>Les identifiants Xtream Codes</strong> : un trio composé d'une URL de serveur, d'un nom d'utilisateur et d'un mot de passe. Ce n'est pas un code unique, mais on parle souvent de « code Xtream ».</li>
+<li><strong>Le lien M3U</strong> : une adresse web qui contient en général déjà vos identifiants dans ses paramètres.</li>
+<li><strong>L'adresse MAC ou la clé d'appareil</strong> : là, c'est l'inverse. C'est votre application qui affiche un code, et vous devez le transmettre au fournisseur ou le saisir sur le site du lecteur.</li>
+</ul>
+<p>Beaucoup de « codes refusés » viennent d'une confusion entre ces formats : un nom d'utilisateur collé dans un champ d'activation, ou un lien M3U entré là où l'application attend une adresse MAC.</p>
+
+<h2>Ce qui se passe quand vous validez un code</h2>
+<p>L'activation n'a rien de magique. Quand vous validez, l'application envoie une requête au serveur du fournisseur ou de l'éditeur du lecteur. Le serveur vérifie plusieurs points :</p>
+<ol>
+<li>Le code existe-t-il, et est-il bien rattaché à un abonnement actif ?</li>
+<li>Le nombre d'appareils ou de connexions simultanées autorisé est-il déjà atteint ?</li>
+<li>La date d'expiration est-elle dépassée ?</li>
+<li>L'appareil qui fait la demande est-il celui qui a été enregistré, quand l'abonnement est lié à une adresse MAC ?</li>
+</ol>
+<p>Si toutes les réponses sont bonnes, le serveur renvoie la playlist, le guide des programmes (EPG) et, le cas échéant, le catalogue de vidéo à la demande. Si l'une d'elles est négative, le message affiché par l'application est souvent vague. « Invalide » peut aussi bien vouloir dire « expiré » que « trop d'écrans connectés ».</p>
+
+<h3>Le cas particulier des lecteurs liés à l'adresse MAC</h3>
+<p>Certaines applications pour téléviseurs connectés n'ont pas de champ de connexion. Elles affichent une adresse MAC, parfois accompagnée d'une clé, propre à l'appareil. La playlist est ensuite ajoutée à distance, depuis le site de l'éditeur ou par le fournisseur, puis l'application la récupère au redémarrage. Il faut savoir deux choses : cette adresse n'est pas toujours l'adresse MAC physique de la télévision, et elle peut changer si vous réinstallez l'application. Une réinstallation peut donc suffire à « casser » une activation qui fonctionnait.</p>
+
+<h2>Code refusé : la méthode de diagnostic</h2>
+<p>Avant de contacter le support, suivez cet ordre. Il permet d'écarter les causes les plus fréquentes en quelques minutes.</p>
+<ol>
+<li><strong>Vérifiez la saisie.</strong> Un zéro pris pour un O, un l minuscule pris pour un I, une espace copiée en trop à la fin : c'est très courant, surtout quand le code est copié depuis un e-mail ou une messagerie.</li>
+<li><strong>Confirmez le type de code.</strong> Relisez le message du fournisseur. Vous a-t-il envoyé un code d'activation, des identifiants Xtream ou un lien M3U ? Choisissez le mode de connexion correspondant dans l'application.</li>
+<li><strong>Laissez le temps à l'activation.</strong> Certains fournisseurs activent les comptes manuellement. Un code envoyé à l'instant peut ne fonctionner que quelque temps plus tard.</li>
+<li><strong>Redémarrez complètement l'application</strong>, voire l'appareil, surtout pour les lecteurs liés à une adresse MAC. Fermer l'écran ne suffit pas toujours à recharger la liste.</li>
+<li><strong>Comptez vos écrans.</strong> Une ancienne box, un téléphone ou un ordinateur resté connecté peut occuper la place autorisée par votre formule.</li>
+<li><strong>Testez sur un autre réseau.</strong> Si le code passe en partage de connexion 4G mais pas sur votre box, un filtrage côté réseau ou un DNS bloque peut-être le serveur.</li>
+</ol>
+<p>Si rien ne fonctionne, envoyez au support une capture du message d'erreur, le nom de l'application et le modèle de l'appareil. Une demande précise est traitée bien plus vite qu'un simple « ça ne marche pas ».</p>
+
+<h2>Expiration, renouvellement et changement d'appareil</h2>
+<p>Un code IPTV a presque toujours une durée de vie. Les applications sérieuses affichent la date d'expiration dans les paramètres ou les informations du compte : notez-la quelque part. Au renouvellement, deux scénarios existent. Soit le même code est prolongé et vous n'avez rien à faire, soit un nouveau code est envoyé et il faut le saisir à nouveau. Demandez au fournisseur lequel s'applique avant la fin de votre période.</p>
+<p>Pour changer de téléviseur ou d'application, la règle est simple : <em>libérez l'ancien appareil avant d'activer le nouveau</em>. Avec des identifiants Xtream, il suffit en général de se déconnecter. Avec un lecteur lié à une adresse MAC, il faudra souvent demander au fournisseur de réattribuer la playlist. Notez aussi que la licence de certains lecteurs est payée à part, indépendamment de l'abonnement aux chaînes. Ce sont deux codes distincts, avec des échéances distinctes.</p>
+<p>Pour aller plus loin, plusieurs ressources détaillent l'installation application par application. Le blog du <a href="https://smartoneiptv.tvip.dpdns.org/blog">SmartOne IPTV (dpdns) streaming service</a> propose par exemple des guides pratiques sur la configuration des lecteurs et la gestion des playlists, utiles si votre appareil fonctionne avec une activation par adresse MAC.</p>
+
+<h3>Les bons réflexes de sécurité</h3>
+<ul>
+<li>Ne publiez jamais votre code ou vos identifiants sur un forum, même pour demander de l'aide : masquez-les sur vos captures d'écran.</li>
+<li>Méfiez-vous des « codes gratuits » qui circulent en ligne. Ils sont souvent déjà épuisés, détournés, ou servent d'appât pour récupérer vos données.</li>
+<li>Assurez-vous que le service choisi dispose bien des droits de diffusion des contenus proposés.</li>
+</ul>
+
+<h2>En résumé</h2>
+<p>Un code IPTV n'est qu'une clé que le serveur compare à un abonnement, à une date et à un nombre d'appareils. Quand il est refusé, la cause se trouve presque toujours dans l'un de ces trois éléments, ou dans une simple erreur de saisie. Identifiez d'abord le type de code reçu, suivez le diagnostic dans l'ordre et gardez une trace de vos dates d'expiration : la plupart des blocages se règlent alors sans attendre le support.</p>
+  </article>
+  <footer>Published 2026-12-26</footer>
+</body>
+</html>

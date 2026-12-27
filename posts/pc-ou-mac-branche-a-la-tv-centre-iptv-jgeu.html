@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PC ou Mac branché à la TV : transformer son ordinateur en centre IPTV</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #333; max-width: 800px; margin: 0 auto; padding: 2rem 1rem; }
+    h1 { font-size: 2rem; margin-bottom: 1rem; color: #1a1a2e; }
+    h2 { font-size: 1.4rem; margin-top: 2rem; margin-bottom: 0.5rem; color: #1a1a2e; }
+    p { margin-bottom: 1rem; }
+    ul, ol { margin: 1rem 0 1rem 2rem; }
+    a { color: #0066cc; }
+    .back { margin-bottom: 2rem; }
+    .back a { color: #666; font-size: 0.9rem; }
+    footer { margin-top: 3rem; color: #999; font-size: 0.85rem; border-top: 1px solid #eee; padding-top: 1rem; }
+  </style>
+</head>
+<body>
+  <div class="back"><a href="/">&larr; Back to blog</a></div>
+  <article>
+    <h1>PC ou Mac branché à la TV : transformer son ordinateur en centre IPTV</h1>
+    <p>Votre ordinateur sert déjà à regarder l'IPTV sur votre bureau, mais l'écran est petit et le fauteuil n'est pas très confortable. Pourquoi ne pas l'installer dans le salon ? Un portable sous Windows ou un Mac branché au téléviseur peut remplacer une box, à condition de bien régler quelques détails. Ce guide ne compare pas les logiciels. Il explique comment faire de votre machine un vrai poste de visionnage : connexion, image, son, veille et pilotage depuis le canapé.</p>
+
+<h2>Choisir le bon mode de connexion à la télévision</h2>
+
+<h3>Le câble HDMI, la solution la plus fiable</h3>
+<p>Un câble HDMI reste le moyen le plus simple d'envoyer l'image et le son vers le téléviseur, sans latence et sans compression supplémentaire. Si votre ordinateur n'a que des ports USB-C ou Thunderbolt, un adaptateur USB-C vers HDMI fait l'affaire. Vérifiez seulement que le port USB-C de votre machine gère bien la sortie vidéo (DisplayPort Alt Mode), ce qui n'est pas le cas sur tous les modèles d'entrée de gamme.</p>
+<p>Pour un flux 4K, choisissez un câble et un adaptateur compatibles HDMI 2.0 au minimum. Un vieux câble peut limiter la fréquence d'affichage ou provoquer des coupures d'image.</p>
+
+<h3>Sans fil : AirPlay et Chromecast</h3>
+<p>Sur Mac, la <strong>recopie AirPlay</strong> envoie l'écran vers une Apple TV ou un téléviseur compatible AirPlay. C'est pratique pour une soirée, mais la recopie ajoute un léger décalage et dépend beaucoup de la qualité du Wi-Fi. Sous Windows comme sous macOS, <strong>VLC</strong> peut diffuser directement une vidéo vers un appareil Chromecast via le menu <em>Lecture &gt; Rendu</em>. Le flux est alors transmis au Chromecast au lieu de recopier tout l'écran, ce qui est souvent plus fluide.</p>
+<p>Gardez quand même en tête que l'IPTV utilise déjà le réseau pour recevoir le flux. Si vous ajoutez une diffusion sans fil, la même connexion porte deux transferts. En cas de saccades, le câble HDMI reste la meilleure option.</p>
+
+<h2>Régler l'affichage pour une image propre</h2>
+<p>Une fois l'ordinateur branché, il faut choisir le mode d'affichage :</p>
+<ul>
+<li><strong>Windows</strong> : appuyez sur <em>Windows + P</em> et choisissez <em>Deuxième écran uniquement</em> pour utiliser la TV comme seul écran, ou <em>Étendre</em> pour garder le bureau sur le portable pendant que la vidéo s'affiche sur la TV.</li>
+<li><strong>macOS</strong> : ouvrez <em>Réglages Système &gt; Écrans</em>. Vous pouvez y activer la recopie vidéo ou utiliser le téléviseur comme écran séparé.</li>
+</ul>
+<p>Un réglage qu'on oublie souvent : la <strong>fréquence de rafraîchissement</strong>. En Europe, la plupart des chaînes sont diffusées en 50 images par seconde (ou 25), alors que les ordinateurs envoient presque toujours du 60 Hz. Ce décalage produit de petites saccades régulières, très visibles sur les travellings et le sport. Dans les paramètres d'affichage avancés de Windows, ou dans le menu de fréquence de macOS, passez la sortie en <strong>50 Hz</strong> quand vous regardez des chaînes européennes. Kodi peut même faire ce changement tout seul grâce à l'option d'adaptation de la fréquence d'affichage.</p>
+<p>Activez aussi le <strong>décodage matériel</strong> dans votre lecteur (VLC, IINA ou mpv le proposent). Le processeur graphique décode alors le flux, l'ordinateur chauffe moins et le ventilateur fait moins de bruit dans le salon.</p>
+
+<h2>Le son : vérifier la sortie audio et éviter les décalages</h2>
+<p>Le HDMI transporte le son, mais l'ordinateur ne l'envoie pas toujours au téléviseur automatiquement. Sous Windows, cliquez sur l'icône du haut-parleur et choisissez la sortie qui porte le nom de votre TV. Sur Mac, allez dans <em>Réglages Système &gt; Son &gt; Sortie</em>.</p>
+<p>Si vous avez une barre de son ou un ampli home cinéma, certains lecteurs permettent le <em>passthrough</em> : le flux Dolby Digital est envoyé tel quel à l'équipement audio, qui le décode lui-même. Dans VLC, cette option se trouve dans les préférences audio. Si vous constatez un décalage entre les lèvres et la voix, la plupart des lecteurs proposent un réglage de synchronisation audio (dans VLC, les touches <em>J</em> et <em>K</em> le corrigent en direct).</p>
+
+<h2>Empêcher la veille et piloter depuis le canapé</h2>
+<h3>Garder l'ordinateur éveillé</h3>
+<p>Rien de plus agaçant qu'un écran qui s'éteint en plein match. Les lecteurs vidéo bloquent normalement la mise en veille pendant la lecture, mais pas toujours quand on navigue dans une liste de chaînes. Pour être tranquille :</p>
+<ol>
+<li>Sous Windows, ouvrez <em>Paramètres &gt; Système &gt; Alimentation</em> et allongez le délai de mise en veille quand l'ordinateur est branché sur secteur.</li>
+<li>Sur Mac, la commande <em>caffeinate -d</em> dans le Terminal empêche l'écran de se mettre en veille tant qu'elle tourne. Des utilitaires gratuits comme Amphetamine font la même chose depuis la barre des menus.</li>
+<li>Si vous jouez sur un portable fermé, vérifiez que l'ordinateur reste allumé capot fermé quand il est branché sur secteur et relié à un écran externe.</li>
+</ol>
+
+<h3>Une télécommande à la place de la souris</h3>
+<p>Se lever pour changer de chaîne casse vite l'intérêt de l'installation. Plusieurs solutions existent :</p>
+<ul>
+<li>Un <strong>clavier sans fil avec pavé tactile</strong>, simple et efficace avec n'importe quel lecteur.</li>
+<li><strong>Kodi</strong>, associé à l'extension PVR IPTV Simple Client, propose une interface pensée pour la télécommande et peut être piloté par l'application officielle Kore sur smartphone.</li>
+<li><strong>VLC</strong> intègre une interface web : une fois activée, vous contrôlez la lecture depuis le navigateur de votre téléphone, sur le même réseau.</li>
+</ul>
+<p>Côté contenu, l'installation ne vaut que par la stabilité du flux reçu. Un service bien entretenu, avec une liste M3U et un guide EPG à jour, rend la navigation dans Kodi ou VLC beaucoup plus agréable. Si vous cherchez une offre compatible avec ces lecteurs sur ordinateur, un <a href="https://streamflixiptv.site">abonnement StreamFlix IPTV</a> fournit les identifiants et les liens de playlist qu'il suffit d'ajouter dans votre logiciel préféré.</p>
+
+<h2>Conclusion : un ordinateur bien réglé vaut une box</h2>
+<p>Faire de son PC ou de son Mac un centre IPTV ne demande pas de matériel coûteux : un câble HDMI adapté, quelques minutes dans les réglages d'affichage et de son, et une solution pour piloter depuis le canapé. Les détails font toute la différence : passer la sortie en 50 Hz, activer le décodage matériel et empêcher la veille. Avec ces réglages, votre ordinateur devient un poste de visionnage confortable et polyvalent, capable de lire vos chaînes, vos vidéos et votre bibliothèque personnelle sur le grand écran.</p>
+  </article>
+  <footer>Published 2026-12-27</footer>
+</body>
+</html>

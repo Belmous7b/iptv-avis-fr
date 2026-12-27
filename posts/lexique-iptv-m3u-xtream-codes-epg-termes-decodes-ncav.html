@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lexique IPTV : M3U, Xtream Codes, EPG… tous les termes décodés</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #333; max-width: 800px; margin: 0 auto; padding: 2rem 1rem; }
+    h1 { font-size: 2rem; margin-bottom: 1rem; color: #1a1a2e; }
+    h2 { font-size: 1.4rem; margin-top: 2rem; margin-bottom: 0.5rem; color: #1a1a2e; }
+    p { margin-bottom: 1rem; }
+    ul, ol { margin: 1rem 0 1rem 2rem; }
+    a { color: #0066cc; }
+    .back { margin-bottom: 2rem; }
+    .back a { color: #666; font-size: 0.9rem; }
+    footer { margin-top: 3rem; color: #999; font-size: 0.85rem; border-top: 1px solid #eee; padding-top: 1rem; }
+  </style>
+</head>
+<body>
+  <div class="back"><a href="/">&larr; Back to blog</a></div>
+  <article>
+    <h1>Lexique IPTV : M3U, Xtream Codes, EPG… tous les termes décodés</h1>
+    <p>Vous venez de recevoir un e-mail de bienvenue rempli de sigles : lien M3U, identifiants Xtream, URL EPG, nombre de connexions… Pour beaucoup de nouveaux abonnés, le plus difficile n'est pas d'installer l'application, mais de comprendre ce qu'on leur a envoyé. Ce lexique reprend, par thème, les termes que vous croiserez le plus souvent. Il vous aidera à lire une offre, à configurer votre lecteur et à mieux échanger avec le support.</p>
+
+<h2>Les formats d'accès : comment votre lecteur reçoit les chaînes</h2>
+
+<h3>Liste M3U (ou M3U8)</h3>
+<p>Une liste M3U est un simple fichier texte qui contient, ligne après ligne, le nom d'une chaîne et l'adresse de son flux. Le fournisseur vous la donne en général sous forme de lien : vous le collez dans votre application, qui télécharge la liste et affiche les chaînes. L'extension <strong>M3U8</strong> indique un encodage UTF-8, utile pour les accents et les caractères spéciaux.</p>
+<p>Avantage : le format est accepté par presque tous les lecteurs. Inconvénient : la liste ne se met pas toujours à jour toute seule, et les longues listes peuvent ralentir les appareils modestes.</p>
+
+<h3>Xtream Codes (API Xtream)</h3>
+<p>Ici, au lieu d'un fichier, vous saisissez trois informations : une <strong>URL de serveur</strong>, un <strong>nom d'utilisateur</strong> et un <strong>mot de passe</strong>. L'application se connecte alors directement au serveur et récupère les chaînes, les films, les séries et le guide des programmes, classés par catégories. C'est souvent la méthode la plus confortable, car le contenu se met à jour sans manipulation.</p>
+
+<h3>Portail MAC (Stalker)</h3>
+<p>Certains boîtiers et applications s'identifient grâce à l'<em>adresse MAC</em> de l'appareil. Vous donnez cette adresse au fournisseur, qui l'associe à votre abonnement, puis vous entrez l'URL du portail. L'accès est donc lié à un appareil précis : changer de boîtier implique de prévenir le support.</p>
+
+<h2>Le contenu : ce que recouvre vraiment une offre</h2>
+<ul>
+<li><strong>Live TV</strong> : les chaînes diffusées en direct, comme à la télévision classique.</li>
+<li><strong>VOD</strong> (vidéo à la demande) : un catalogue de films que vous lancez quand vous voulez.</li>
+<li><strong>Séries</strong> : souvent séparées de la VOD, avec un classement par saison et par épisode.</li>
+<li><strong>Catch-up ou replay</strong> : la possibilité de revoir un programme déjà diffusé, sur une durée limitée. Toutes les chaînes ne la proposent pas : une icône dédiée l'indique en général dans le guide.</li>
+<li><strong>EPG</strong> (Electronic Program Guide) : le guide des programmes. Il est parfois inclus automatiquement avec Xtream, parfois fourni sous forme d'une URL séparée au format XMLTV qu'il faut ajouter dans les réglages.</li>
+</ul>
+<p>Un conseil : si le guide affiche des horaires décalés, le problème vient rarement du service. Vérifiez plutôt le <em>décalage horaire de l'EPG</em> dans les paramètres de votre application.</p>
+
+<h2>Les conditions techniques : lire entre les lignes</h2>
+
+<h3>Connexions simultanées</h3>
+<p>C'est le nombre d'appareils qui peuvent regarder en même temps avec le même abonnement. Une offre « 1 connexion » ne vous empêche pas d'installer l'application sur plusieurs écrans, mais un seul pourra lire un flux à un instant donné. Si un deuxième écran se lance, l'un des deux sera coupé ou bloqué.</p>
+
+<h3>Résolution : SD, HD, FHD, 4K</h3>
+<p>Ces mentions décrivent la définition de l'image : de la simple définition jusqu'à l'Ultra HD (3840 × 2160 pixels). Retenez qu'une étiquette « 4K » ne garantit pas à elle seule une belle image : le débit du flux, le codec utilisé et la capacité de votre téléviseur comptent tout autant.</p>
+
+<h3>Codecs H.264 et H.265 (HEVC)</h3>
+<p>Le codec est la méthode de compression de la vidéo. Le <strong>H.265</strong> offre une qualité équivalente au H.264 avec moins de données, mais il demande un appareil compatible et un peu plus puissant. Un vieux boîtier peut donc saccader sur des chaînes HEVC alors que votre connexion est parfaitement correcte.</p>
+
+<h3>Anti-freeze et serveurs de secours</h3>
+<p>Ces termes marketing désignent des mécanismes censés limiter les coupures : mise en mémoire tampon plus importante, bascule automatique vers un autre serveur, flux de secours. Ils peuvent aider, mais aucun ne remplace une connexion stable et un lecteur bien réglé.</p>
+
+<h2>Les applications et le vocabulaire du quotidien</h2>
+<ol>
+<li><strong>Lecteur IPTV</strong> : l'application qui lit vos flux (sur Smart TV, Android TV, Fire TV, smartphone ou ordinateur). Elle ne fournit aucun contenu par elle-même.</li>
+<li><strong>Buffering</strong> : la mise en mémoire tampon. Une roue qui tourne trop souvent signale un débit insuffisant, un serveur chargé ou un tampon réglé trop bas.</li>
+<li><strong>User-Agent</strong> : l'identifiant que l'application envoie au serveur. Certains services exigent un réglage précis ; le support vous l'indiquera si besoin.</li>
+<li><strong>Date d'expiration</strong> : visible dans la plupart des applications via la rubrique « compte » ou « infos ». Notez-la pour éviter une coupure surprise.</li>
+<li><strong>Revendeur</strong> : un intermédiaire qui vend des accès au nom d'un fournisseur. Pratique parfois, mais vérifiez qui assure réellement le support.</li>
+</ol>
+<p>Maîtriser ce vocabulaire change beaucoup de choses au moment de comparer des offres. Une page claire qui précise le format d'accès, le nombre de connexions, la présence de l'EPG et du replay est souvent un bon signe. C'est le cas des fournisseurs qui détaillent leurs conditions, comme <a href="https://xenoniptv8k.site">Xenon IPTV 8K</a>, où l'on retrouve ces informations avant la souscription plutôt qu'après.</p>
+<p>Gardez aussi à l'esprit l'aspect légal : un abonnement doit porter sur des contenus dont la diffusion est autorisée. Méfiez-vous des promesses irréalistes et privilégiez la transparence.</p>
+
+<h2>Conclusion : le bon mot pour la bonne question</h2>
+<p>Comprendre ce qu'est une liste M3U, des identifiants Xtream ou une URL EPG vous fait gagner du temps à chaque étape : lire une offre, configurer votre application, puis décrire précisément un problème au support. Gardez ce lexique à portée de main. La prochaine fois qu'un message mentionnera un « portail MAC » ou des « connexions simultanées », vous saurez exactement de quoi il s'agit et quelles questions poser.</p>
+  </article>
+  <footer>Published 2026-12-27</footer>
+</body>
+</html>

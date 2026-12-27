@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Code IPTV refusé ou expiré : ce que chaque message d'erreur veut dire</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #333; max-width: 800px; margin: 0 auto; padding: 2rem 1rem; }
+    h1 { font-size: 2rem; margin-bottom: 1rem; color: #1a1a2e; }
+    h2 { font-size: 1.4rem; margin-top: 2rem; margin-bottom: 0.5rem; color: #1a1a2e; }
+    p { margin-bottom: 1rem; }
+    ul, ol { margin: 1rem 0 1rem 2rem; }
+    a { color: #0066cc; }
+    .back { margin-bottom: 2rem; }
+    .back a { color: #666; font-size: 0.9rem; }
+    footer { margin-top: 3rem; color: #999; font-size: 0.85rem; border-top: 1px solid #eee; padding-top: 1rem; }
+  </style>
+</head>
+<body>
+  <div class="back"><a href="/">&larr; Back to blog</a></div>
+  <article>
+    <h1>Code IPTV refusé ou expiré : ce que chaque message d'erreur veut dire</h1>
+    <p>Vous avez reçu votre code IPTV, vous l'avez saisi avec soin… et l'écran affiche un message sec : <em>« Code invalide »</em>, <em>« Compte expiré »</em> ou <em>« Nombre maximal de connexions atteint »</em>. Ces messages sont souvent confus, mais chacun renvoie à une étape précise du fonctionnement d'un code. Si vous savez ce qu'ils signifient, vous saurez si le problème vient de vous, de votre appareil ou du fournisseur.</p>
+
+<h2>Un code IPTV, c'est d'abord un ensemble de règles</h2>
+<p>On pense souvent qu'un code IPTV est une simple clé, comme un mot de passe. En réalité, côté serveur, il est relié à une <strong>fiche de compte</strong> qui contient plusieurs paramètres :</p>
+<ul>
+<li><strong>Une date d'activation et une date d'expiration</strong> : le code n'est valable que pendant cette période.</li>
+<li><strong>Un nombre de connexions simultanées autorisées</strong> : combien d'écrans peuvent lire un flux en même temps.</li>
+<li><strong>Un bouquet ou un ensemble de catégories</strong> : les chaînes et contenus auxquels le compte donne accès.</li>
+<li><strong>Parfois un verrouillage sur un appareil</strong> : certains services lient le code à une adresse MAC ou à un identifiant d'application.</li>
+</ul>
+<p>À chaque connexion, le serveur vérifie ces règles une par une. Le message d'erreur que vous voyez indique simplement <em>quelle règle</em> n'est pas respectée. C'est pour cela qu'un même code peut marcher sur le téléviseur du salon et être refusé sur la tablette.</p>
+
+<h2>Les messages d'erreur les plus courants, et leur sens réel</h2>
+
+<h3>« Code invalide » ou « Identifiants incorrects »</h3>
+<p>Le serveur ne trouve aucun compte qui corresponde à ce que vous avez saisi. Le plus souvent, c'est une faute de frappe : un zéro pris pour un O majuscule, un l minuscule confondu avec un I, ou un espace copié par erreur au début ou à la fin du code. Les claviers des télécommandes ajoutent parfois une majuscule automatique.</p>
+<p>Autre cause fréquente : l'adresse du serveur (l'URL du portail) est mal saisie. Le code peut être bon, mais il est envoyé au mauvais endroit.</p>
+
+<h3>« Compte expiré » ou « Abonnement terminé »</h3>
+<p>Ici, le compte existe bien, mais la date de fin est dépassée. Attention à un piège : certains fournisseurs font démarrer l'abonnement <strong>au moment de la création du code</strong>, et non à la première connexion. Si vous avez reçu le code il y a plusieurs jours sans l'utiliser, la période a peut-être déjà commencé. Le décalage horaire ou une mauvaise date réglée sur l'appareil peut aussi provoquer ce message sur certaines applications.</p>
+
+<h3>« Nombre maximal de connexions atteint »</h3>
+<p>Le serveur compte les flux ouverts avec votre code. Si votre formule autorise un seul écran et qu'un autre appareil lit déjà une chaîne, la nouvelle connexion est refusée. Ce message apparaît aussi quand une application a été mal fermée : la session reste ouverte quelques minutes côté serveur avant d'être libérée.</p>
+
+<h3>« Appareil non autorisé » ou « MAC non reconnue »</h3>
+<p>Le code est lié à un appareil précis. Si vous changez de box, de téléviseur ou même si vous réinstallez l'application, l'identifiant change et le serveur ne reconnaît plus le terminal. Seul le fournisseur peut réassocier le code au nouvel appareil.</p>
+
+<h3>Le code est accepté, mais la liste est vide</h3>
+<p>Ce n'est pas une erreur d'authentification. Le compte est valide, mais aucun bouquet n'y est encore rattaché, ou l'application n'a pas fini de charger la liste des chaînes. Un rafraîchissement manuel du contenu suffit souvent.</p>
+
+<h2>La méthode en cinq étapes pour isoler le problème</h2>
+<p>Avant de contacter le support, cette séquence permet de trouver l'origine de la panne dans la plupart des cas :</p>
+<ol>
+<li><strong>Ressaisissez le code à la main</strong>, sans copier-coller, en vérifiant chaque caractère ambigu.</li>
+<li><strong>Contrôlez l'URL du serveur</strong> : protocole (http ou https), port éventuel, absence de barre oblique en trop.</li>
+<li><strong>Fermez toutes les autres sessions</strong> : éteignez les autres écrans, attendez quelques minutes, puis réessayez.</li>
+<li><strong>Testez sur un autre appareil ou une autre application</strong> : si le code y fonctionne, le problème vient du terminal d'origine.</li>
+<li><strong>Vérifiez la date et l'heure de l'appareil</strong>, surtout sur les box Android et les vieux téléviseurs connectés.</li>
+</ol>
+<p>Si rien ne change après ces vérifications, le problème est très probablement côté serveur : compte désactivé, maintenance ou changement d'adresse du portail.</p>
+
+<h2>Bien communiquer avec le support</h2>
+<p>Un message clair au service client permet d'obtenir une réponse rapide. Indiquez le <strong>message d'erreur exact</strong> (une capture d'écran est idéale), l'appareil et l'application utilisés, ainsi que les étapes déjà tentées. Évitez d'envoyer votre code complet sur un canal public ou un forum : il pourrait être réutilisé par d'autres personnes, ce qui ferait atteindre votre limite de connexions.</p>
+<p>Pour aller plus loin sur l'utilisation au quotidien, la configuration des applications et les bonnes pratiques, le blog de <a href="https://iptvvipfr.site/blog">IPTV VIP FR</a> propose des guides pratiques qui complètent bien ce type de dépannage.</p>
+<p>Gardez aussi en tête une règle simple : choisissez un service qui diffuse des contenus dont il détient les droits. Un fournisseur sérieux se reconnaît à ses conditions claires, à un support joignable et à une politique transparente sur la durée et le renouvellement des codes.</p>
+
+<h2>En résumé</h2>
+<p>Un code IPTV n'est pas qu'une suite de caractères : c'est un ensemble de règles vérifiées à chaque connexion. Chaque message d'erreur indique laquelle bloque : identifiants, date de validité, nombre d'écrans ou appareil autorisé. En lisant ces messages comme un diagnostic plutôt que comme une panne, vous réglerez seul une bonne partie des problèmes. Et pour les autres, vous saurez exactement quoi dire au support.</p>
+  </article>
+  <footer>Published 2026-12-27</footer>
+</body>
+</html>

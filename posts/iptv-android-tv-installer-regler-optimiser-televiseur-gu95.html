@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IPTV sur Android TV : installer, régler et optimiser votre téléviseur</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #333; max-width: 800px; margin: 0 auto; padding: 2rem 1rem; }
+    h1 { font-size: 2rem; margin-bottom: 1rem; color: #1a1a2e; }
+    h2 { font-size: 1.4rem; margin-top: 2rem; margin-bottom: 0.5rem; color: #1a1a2e; }
+    p { margin-bottom: 1rem; }
+    ul, ol { margin: 1rem 0 1rem 2rem; }
+    a { color: #0066cc; }
+    .back { margin-bottom: 2rem; }
+    .back a { color: #666; font-size: 0.9rem; }
+    footer { margin-top: 3rem; color: #999; font-size: 0.85rem; border-top: 1px solid #eee; padding-top: 1rem; }
+  </style>
+</head>
+<body>
+  <div class="back"><a href="/">&larr; Back to blog</a></div>
+  <article>
+    <h1>IPTV sur Android TV : installer, régler et optimiser votre téléviseur</h1>
+    <p>Un téléviseur sous Android TV ou Google TV, un boîtier comme le Chromecast avec Google TV, la Nvidia Shield ou une box Xiaomi : sur le papier, tout est prêt pour l'IPTV. En pratique, la qualité de l'expérience dépend surtout de trois choses : l'application choisie, la façon dont elle est installée et quelques réglages souvent ignorés du système. Ce guide se concentre sur ce qui est propre à l'écosystème Android TV, pour passer d'une installation qui fonctionne à peu près à une installation vraiment confortable.</p>
+
+<h2>Android TV, Google TV, box Android : savoir ce que l'on a entre les mains</h2>
+<p>Tous les appareils « Android » ne se valent pas pour l'IPTV. Il faut distinguer trois familles :</p>
+<ul>
+<li><strong>Android TV certifié</strong> : téléviseurs Sony, Philips, TCL, ou boîtiers comme la Nvidia Shield. Interface pensée pour la télécommande, accès au Google Play Store, mises à jour suivies par le fabricant.</li>
+<li><strong>Google TV</strong> : une surcouche d'Android TV, avec un écran d'accueil centré sur les recommandations. Le fonctionnement des applications IPTV est identique.</li>
+<li><strong>Box Android non certifiées</strong> : souvent vendues à petit prix, elles tournent sur une version d'Android pour smartphone adaptée tant bien que mal. Les applications y fonctionnent, mais la navigation à la télécommande, le support des codecs et les mises à jour de sécurité sont plus aléatoires.</li>
+</ul>
+<p>Pour connaître votre version, ouvrez <em>Paramètres &gt; Système &gt; À propos</em>. Notez aussi la quantité de stockage libre : les guides des programmes (EPG) et les logos de chaînes occupent de la place, et un appareil saturé devient vite lent.</p>
+
+<h2>Choisir et installer son application IPTV</h2>
+<h3>Les principaux lecteurs disponibles</h3>
+<p>Une application IPTV n'est qu'un lecteur : elle ne fournit aucune chaîne, elle lit les accès que vous lui donnez (lien M3U, identifiants Xtream Codes ou portail). Les plus répandues sur Android TV :</p>
+<ul>
+<li><strong>TiviMate</strong> : interface proche d'un décodeur classique, guide des programmes très lisible, enregistrement et gestion de plusieurs listes dans sa version payante.</li>
+<li><strong>IPTV Smarters Pro</strong> : simple à configurer, avec des sections séparées pour le direct, les films et les séries.</li>
+<li><strong>Kodi avec l'extension PVR IPTV Simple Client</strong> : très personnalisable, mais plus long à prendre en main.</li>
+</ul>
+<h3>Play Store d'abord, installation manuelle ensuite</h3>
+<p>Privilégiez toujours le Google Play Store lorsque l'application y est disponible : les mises à jour sont automatiques et le fichier est vérifié par Google Play Protect. Si une application n'est proposée qu'en fichier APK, passez par l'outil <em>Downloader</em> (disponible sur le Play Store) et autorisez l'installation d'applications inconnues <strong>uniquement pour Downloader</strong>, dans <em>Paramètres &gt; Applications &gt; Sécurité et restrictions</em>. Téléchargez l'APK depuis le site officiel de l'éditeur, jamais depuis un lien relayé sur un forum, puis désactivez de nouveau cette autorisation une fois l'installation terminée.</p>
+
+<h2>Les réglages qui changent vraiment l'image</h2>
+<p>C'est ici que la plupart des utilisateurs perdent en qualité sans le savoir.</p>
+<h3>Le décodage matériel</h3>
+<p>Dans les paramètres du lecteur de votre application, vérifiez que le <strong>décodeur matériel</strong> est activé. Il confie la lecture vidéo à la puce dédiée de l'appareil, ce qui soulage le processeur et évite les saccades, surtout sur les flux HEVC. Si une chaîne affiche une image verte ou figée, essayez le décodeur logiciel pour cette chaîne uniquement : certains flux mal encodés le tolèrent mieux.</p>
+<h3>La correspondance de la fréquence d'image</h3>
+<p>Les chaînes européennes diffusent généralement en 50 images par seconde, alors que beaucoup d'appareils Android sortent par défaut en 60 Hz. Ce décalage provoque de légers à-coups, très visibles sur les panoramiques et le sport. Activez l'option de correspondance de fréquence dans l'application (souvent appelée <em>AFR</em> ou <em>Auto Frame Rate</em>) et, sur les versions récentes d'Android TV, dans <em>Paramètres &gt; Écran et son &gt; Avancé &gt; Changement de fréquence d'image</em>. L'écran peut devenir noir une seconde au changement de chaîne : c'est normal.</p>
+<h3>Résolution et plage dynamique</h3>
+<p>Réglez la sortie vidéo sur la résolution native de votre téléviseur. Si votre appareil force le HDR en permanence, les chaînes en SDR peuvent paraître ternes ou délavées : choisissez plutôt un mode qui bascule automatiquement selon le contenu, lorsque l'option existe.</p>
+
+<h2>Garder un appareil rapide sur la durée</h2>
+<p>Un boîtier Android TV ralentit souvent au fil des mois, rarement à cause de l'IPTV elle-même. Quelques habitudes suffisent :</p>
+<ol>
+<li><strong>Désinstaller les applications inutilisées</strong>, notamment celles préinstallées par le fabricant quand c'est possible.</li>
+<li><strong>Vider le cache</strong> de l'application IPTV de temps en temps (<em>Paramètres &gt; Applications &gt; [application] &gt; Vider le cache</em>), sans toucher aux données pour conserver votre configuration.</li>
+<li><strong>Limiter la fréquence de mise à jour de l'EPG</strong> : une actualisation quotidienne suffit largement et évite de solliciter le stockage.</li>
+<li><strong>Brancher un câble Ethernet</strong> lorsque c'est possible. Attention : de nombreux boîtiers ont un port limité à 100 Mbit/s, ce qui reste suffisant pour la 4K en streaming, mais un Wi-Fi 5 GHz bien placé peut parfois faire mieux.</li>
+<li><strong>Redémarrer l'appareil</strong> régulièrement, car la mise en veille ne libère pas toujours la mémoire.</li>
+</ol>
+<p>Côté source, la stabilité dépend aussi du fournisseur. Pour comparer les options, comprendre les formats d'accès ou trouver des conseils de configuration pas à pas, le blog du <a href="https://guru8kiptv.site/blog">Guru 8K IPTV streaming service</a> propose des guides pratiques utiles avant de vous engager. Quel que soit votre choix, assurez-vous que l'offre dispose des droits de diffusion sur les contenus proposés : c'est une question de légalité autant que de fiabilité.</p>
+
+<h2>En résumé</h2>
+<p>Réussir son IPTV sur Android TV ne demande pas de compétences techniques poussées, mais un peu de méthode. Identifiez votre type d'appareil, installez un lecteur reconnu de préférence depuis le Play Store, puis prenez dix minutes pour activer le décodage matériel et la correspondance de fréquence d'image. Ces deux réglages suffisent souvent à transformer une image saccadée en lecture fluide. Ajoutez un entretien léger de l'appareil, et votre téléviseur restera réactif pendant longtemps.</p>
+  </article>
+  <footer>Published 2026-12-27</footer>
+</body>
+</html>

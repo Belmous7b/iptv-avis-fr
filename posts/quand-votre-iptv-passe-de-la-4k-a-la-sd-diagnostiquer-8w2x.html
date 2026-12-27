@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quand votre IPTV passe de la 4K à la SD : diagnostiquer la chute d'image</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #333; max-width: 800px; margin: 0 auto; padding: 2rem 1rem; }
+    h1 { font-size: 2rem; margin-bottom: 1rem; color: #1a1a2e; }
+    h2 { font-size: 1.4rem; margin-top: 2rem; margin-bottom: 0.5rem; color: #1a1a2e; }
+    p { margin-bottom: 1rem; }
+    ul, ol { margin: 1rem 0 1rem 2rem; }
+    a { color: #0066cc; }
+    .back { margin-bottom: 2rem; }
+    .back a { color: #666; font-size: 0.9rem; }
+    footer { margin-top: 3rem; color: #999; font-size: 0.85rem; border-top: 1px solid #eee; padding-top: 1rem; }
+  </style>
+</head>
+<body>
+  <div class="back"><a href="/">&larr; Back to blog</a></div>
+  <article>
+    <h1>Quand votre IPTV passe de la 4K à la SD : diagnostiquer la chute d'image</h1>
+    <p>Le match commence en 4K, l'image est superbe, puis la pelouse devient soudain une bouillie de pixels verts. Quelques secondes plus tard, tout redevient net, avant de se dégrader à nouveau. Ce yo-yo entre SD, HD et 4K agace beaucoup d'utilisateurs IPTV. Et il ne vient pas toujours de là où on le croit. Cet article vous aide à repérer d'où vient le problème, étape par étape, plutôt que de changer d'abonnement au hasard.</p>
+
+<h2>Pourquoi la qualité d'un flux IPTV change en cours de route</h2>
+<p>Beaucoup de flux IPTV modernes reposent sur le <strong>streaming adaptatif</strong>, avec des protocoles comme HLS. Le principe : la même chaîne est proposée en plusieurs versions, de la SD à la 4K, découpées en petits segments de quelques secondes. Le lecteur mesure en continu la vitesse à laquelle il reçoit ces segments et choisit la version la plus haute qu'il peut charger sans s'interrompre.</p>
+<p>Quand la connexion faiblit, le lecteur passe à une version plus légère pour éviter la mise en mémoire tampon. C'est voulu : mieux vaut une image moins détaillée qu'un écran figé avec une roue qui tourne. Le souci, c'est que l'on ne sait pas toujours <em>pourquoi</em> le lecteur a décidé de baisser.</p>
+<p>Tous les flux ne sont pas adaptatifs. Certaines chaînes sont diffusées dans une seule qualité, en flux continu (souvent du MPEG-TS). Dans ce cas, une connexion trop faible ne fait pas baisser la résolution : elle provoque des saccades, des artefacts ou des coupures franches. Savoir quel type de flux vous regardez permet déjà d'interpréter les symptômes.</p>
+
+<h2>Les quatre suspects habituels</h2>
+<h3>1. Le réseau domestique</h3>
+<p>C'est le coupable le plus fréquent. Un téléviseur relié en Wi-Fi à travers deux murs, un micro-ondes allumé, des voisins qui saturent le même canal : autant de raisons pour que le débit réel soit bien en dessous de ce qu'annonce votre box. Le Wi-Fi est aussi sujet aux variations brusques, exactement ce qui fait yo-yoter un flux adaptatif.</p>
+
+<h3>2. La connexion internet aux heures de pointe</h3>
+<p>Le soir, quand tout le quartier regarde des vidéos, le réseau de votre fournisseur d'accès peut être plus chargé. Si la qualité ne chute qu'entre le début de soirée et la fin des grands événements sportifs, c'est un indice fort.</p>
+
+<h3>3. Le serveur du fournisseur IPTV</h3>
+<p>Un serveur surchargé envoie les segments trop lentement, même si votre connexion est parfaite. Le lecteur interprète cela comme un réseau faible et baisse la qualité. Ce cas est typique des grands matchs, quand des milliers d'abonnés se connectent au même moment.</p>
+
+<h3>4. L'appareil et l'application</h3>
+<p>Une clé HDMI d'entrée de gamme ou un vieux téléviseur peut avoir du mal à décoder un flux 4K en HEVC. Le résultat ressemble à un problème réseau (saccades, image qui se fige), alors que c'est le processeur qui est dépassé. Certaines applications limitent aussi la qualité par défaut, ou gèrent mal la mémoire tampon.</p>
+
+<h2>La méthode de diagnostic, pas à pas</h2>
+<p>L'idée est d'éliminer les causes une par une, en ne changeant qu'un seul paramètre à la fois.</p>
+<ol>
+<li><strong>Notez quand le problème survient.</strong> Toujours, seulement le soir, ou seulement sur certaines chaînes ? Un problème limité à quelques chaînes pointe vers le serveur ; un problème général vers votre installation.</li>
+<li><strong>Passez en câble Ethernet.</strong> Même temporairement, avec un câble long qui traverse le salon. Si l'image se stabilise, le Wi-Fi est en cause. Vous pourrez ensuite envisager un répéteur bien placé, un système maillé ou un adaptateur CPL.</li>
+<li><strong>Testez votre débit depuis l'appareil lui-même.</strong> Un test fait sur le smartphone à côté de la box ne dit rien de ce que reçoit le téléviseur au fond de la pièce. Refaites le test au moment où l'image se dégrade.</li>
+<li><strong>Comparez avec une autre chaîne et un autre service.</strong> Si une plateforme de streaming classique reste nette en 4K au même moment, votre connexion n'est probablement pas le problème : regardez du côté du serveur IPTV.</li>
+<li><strong>Essayez un autre appareil.</strong> Lancez la même chaîne sur un ordinateur ou une box plus récente. Si tout va bien, votre lecteur actuel manque sans doute de puissance ou ne décode pas correctement le format.</li>
+<li><strong>Vérifiez les réglages de l'application.</strong> Choix du lecteur interne ou externe, taille de la mémoire tampon, décodage matériel ou logiciel : ces options changent parfois tout.</li>
+</ol>
+
+<h2>Les réglages qui font la différence</h2>
+<p>Une fois la cause identifiée, quelques ajustements simples aident à garder une image stable.</p>
+<ul>
+<li><strong>Forcer une qualité fixe</strong> quand l'application le permet. Une HD stable vaut souvent mieux qu'une 4K qui retombe en SD toutes les deux minutes, surtout pour le sport.</li>
+<li><strong>Augmenter la mémoire tampon.</strong> Le démarrage est un peu plus long, mais le lecteur absorbe mieux les petites baisses de débit.</li>
+<li><strong>Activer le décodage matériel</strong> sur les appareils qui le supportent, pour soulager le processeur sur les flux HEVC.</li>
+<li><strong>Limiter les usages concurrents</strong> pendant un événement important : téléchargements, mises à jour de console ou sauvegardes dans le cloud consomment de la bande passante en silence.</li>
+</ul>
+<p>Le choix de l'application compte aussi. Sur les téléviseurs connectés, un lecteur bien optimisé gère mieux les changements de qualité et propose des réglages plus fins. Des solutions comme <a href="https://smartoneiptv.libjs.dev">SmartOne IPTV</a> permettent de charger votre liste de chaînes directement sur la télé, sans boîtier supplémentaire, ce qui supprime au passage un intermédiaire pas toujours performant entre la box et l'écran.</p>
+<p>Enfin, si tous vos tests montrent que le problème vient du fournisseur, contactez son support en donnant des éléments précis : chaînes concernées, horaires, type de connexion, tests déjà faits. Un signalement documenté est traité beaucoup plus sérieusement qu'un simple « ça ne marche pas ».</p>
+
+<h2>En résumé</h2>
+<p>Une image IPTV qui passe de la 4K à la SD n'est pas une fatalité, ni forcément le signe d'un mauvais abonnement. C'est souvent le lecteur qui se protège d'une connexion instable, d'un serveur saturé ou d'un appareil à bout de souffle. En testant méthodiquement le réseau, l'appareil puis le fournisseur, vous trouverez le maillon faible. Et vous pourrez le corriger, au lieu de subir chaque soir une image qui change sans arrêt.</p>
+  </article>
+  <footer>Published 2026-12-27</footer>
+</body>
+</html>

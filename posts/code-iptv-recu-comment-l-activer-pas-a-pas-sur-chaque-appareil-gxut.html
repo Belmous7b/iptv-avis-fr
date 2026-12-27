@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Code IPTV reçu : comment l'activer pas à pas sur chaque appareil</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #333; max-width: 800px; margin: 0 auto; padding: 2rem 1rem; }
+    h1 { font-size: 2rem; margin-bottom: 1rem; color: #1a1a2e; }
+    h2 { font-size: 1.4rem; margin-top: 2rem; margin-bottom: 0.5rem; color: #1a1a2e; }
+    p { margin-bottom: 1rem; }
+    ul, ol { margin: 1rem 0 1rem 2rem; }
+    a { color: #0066cc; }
+    .back { margin-bottom: 2rem; }
+    .back a { color: #666; font-size: 0.9rem; }
+    footer { margin-top: 3rem; color: #999; font-size: 0.85rem; border-top: 1px solid #eee; padding-top: 1rem; }
+  </style>
+</head>
+<body>
+  <div class="back"><a href="/">&larr; Back to blog</a></div>
+  <article>
+    <h1>Code IPTV reçu : comment l'activer pas à pas sur chaque appareil</h1>
+    <p>Vous venez de recevoir un e-mail avec une suite de chiffres, une URL étrange et un mot de passe, et la seule consigne est « entrez ces informations dans votre application ». C'est souvent à ce moment que l'on se perd. Un code IPTV n'a pourtant rien de mystérieux. Il s'agit d'identifiants qui permettent à votre lecteur de se connecter au serveur de votre fournisseur. Ce guide vous explique comment lire ce que vous avez reçu, où le saisir selon votre appareil et quoi faire quand l'activation échoue.</p>
+
+<h2>Lire ce que vous avez reçu : les trois formats de code</h2>
+<p>Avant de toucher à votre télécommande, regardez à quoi ressemble votre code. Les fournisseurs utilisent presque toujours l'un de ces trois formats, et chacun se saisit à un endroit différent.</p>
+
+<h3>Les identifiants Xtream Codes</h3>
+<p>C'est le format le plus courant aujourd'hui. Vous recevez trois éléments : une <strong>URL de serveur</strong> (souvent avec un numéro de port, par exemple <em>http://nomduserveur.com:8080</em>), un <strong>nom d'utilisateur</strong> et un <strong>mot de passe</strong>. Ce format plaît parce qu'il charge automatiquement les chaînes, la vidéo à la demande et le guide TV, classés par catégories.</p>
+
+<h3>Le lien M3U</h3>
+<p>Il s'agit d'une longue URL qui contient souvent déjà votre identifiant et votre mot de passe dans les paramètres. Elle pointe vers une liste de lecture. Elle fonctionne avec presque tous les lecteurs, mais le guide TV doit parfois être ajouté à part, avec un lien EPG (souvent au format XMLTV).</p>
+
+<h3>L'activation par adresse MAC ou par portail</h3>
+<p>Certaines applications et certains boîtiers fonctionnent à l'envers : c'est l'appareil qui affiche un identifiant (adresse MAC, clé d'appareil). Vous le transmettez au fournisseur, qui l'associe à votre abonnement. Vous n'avez alors rien à saisir, il suffit de redémarrer l'application une fois la liaison faite.</p>
+
+<h2>Où saisir votre code selon l'appareil</h2>
+<p>Le principe reste le même partout : on installe un lecteur, puis on y ajoute un « profil » ou une « playlist ». Ce qui change, c'est le chemin.</p>
+<ul>
+<li><strong>Smart TV Samsung ou LG :</strong> les lecteurs de ces magasins d'applications demandent souvent d'enregistrer la playlist depuis un site web, à partir de l'adresse MAC affichée à l'écran. Vous collez votre lien M3U ou vos identifiants Xtream depuis un ordinateur, plus confortable qu'un clavier virtuel.</li>
+<li><strong>Android TV, Google TV et Fire TV :</strong> la plupart des lecteurs proposent un bouton « Ajouter un utilisateur » ou « Login with Xtream Codes API ». Vous remplissez les trois champs directement.</li>
+<li><strong>Smartphone et tablette :</strong> même logique, et la saisie est plus facile. Copiez-collez les identifiants depuis l'e-mail pour éviter les fautes de frappe.</li>
+<li><strong>Ordinateur :</strong> un lecteur multimédia polyvalent peut ouvrir un lien M3U via l'option « Ouvrir un flux réseau ». Pour profiter des catégories et du guide, un lecteur IPTV dédié reste plus pratique.</li>
+<li><strong>Boîtier type MAG :</strong> on renseigne l'URL du portail dans les paramètres système, et l'activation se fait par l'adresse MAC du boîtier.</li>
+</ul>
+
+<h2>La procédure d'activation, étape par étape</h2>
+<p>Quelle que soit votre configuration, cette méthode évite la plupart des erreurs :</p>
+<ol>
+<li><strong>Vérifiez la connexion internet</strong> de l'appareil, de préférence en Ethernet ou en Wi-Fi 5 GHz.</li>
+<li><strong>Installez le lecteur</strong> recommandé par votre fournisseur ou un lecteur réputé compatible avec votre format de code.</li>
+<li><strong>Choisissez le bon type de connexion</strong> : Xtream Codes si vous avez trois champs, M3U si vous avez un lien unique.</li>
+<li><strong>Saisissez l'URL exactement</strong>, avec <em>http://</em> ou <em>https://</em> et le port s'il est indiqué. Ne mettez pas de barre oblique finale si elle ne figure pas dans l'original.</li>
+<li><strong>Respectez la casse</strong> du nom d'utilisateur et du mot de passe : une majuscule oubliée suffit à bloquer la connexion.</li>
+<li><strong>Patientez pendant le premier chargement</strong> : le lecteur télécharge la liste des chaînes et le guide TV, ce qui peut prendre un moment avec un gros catalogue.</li>
+</ol>
+<p>Une fois la liste affichée, lancez une chaîne pour tester. Si elle démarre, l'activation est réussie.</p>
+
+<h2>Quand l'activation échoue : diagnostiquer les erreurs courantes</h2>
+<p>Un message d'erreur donne souvent un bon indice sur la cause du problème.</p>
+<h3>« Identifiants invalides » ou « Authorization failed »</h3>
+<p>Le plus souvent, c'est une faute de frappe, un espace invisible collé en fin de mot de passe ou une confusion entre « O » et « 0 ». Ressaisissez tout à la main. Si le problème persiste, le compte n'est peut-être pas encore activé ou la période d'essai est terminée.</p>
+<h3>La liste se charge mais les chaînes ne démarrent pas</h3>
+<p>Le code est valide, mais le flux ne passe pas. Essayez de changer le format de sortie dans les réglages du lecteur (HLS ou MPEG-TS) ou de changer de décodeur, matériel ou logiciel. Vérifiez aussi que vous ne dépassez pas le nombre de connexions simultanées de votre abonnement : un autre appareil connecté avec le même code peut bloquer le vôtre.</p>
+<h3>Aucune connexion au serveur</h3>
+<p>Un port mal recopié ou une URL incomplète empêche toute connexion. Certains fournisseurs d'accès ou certains réseaux, notamment en entreprise, filtrent aussi des ports peu courants. Un test sur une autre connexion, par exemple le partage de connexion de votre téléphone, permet de savoir rapidement si le problème vient de votre réseau.</p>
+<h3>Le guide TV reste vide</h3>
+<p>Avec un lien M3U, ajoutez manuellement l'URL EPG fournie, puis forcez sa mise à jour dans les paramètres. Un décalage horaire mal réglé peut aussi donner l'impression d'un guide décalé ou vide.</p>
+
+<h2>Protéger votre code et bien choisir sa source</h2>
+<p>Votre code IPTV, c'est l'accès à votre abonnement payé. Ne le partagez pas sur des forums ou des groupes : en cas d'abus, le fournisseur peut bloquer le compte, et vous perdez votre accès. Gardez l'e-mail d'activation en lieu sûr et notez quels appareils utilisent chaque connexion.</p>
+<p>La facilité d'activation dépend aussi beaucoup du sérieux du fournisseur. Un service fiable donne des identifiants clairs, indique les lecteurs compatibles et répond quand quelque chose bloque. Si vous cherchez un service qui accompagne ses clients pendant l'installation, <a href="https://euro8kiptv.site">Euro 8K IPTV</a> fournit des instructions adaptées à chaque type d'appareil, ce qui facilite la mise en route. Vérifiez quand même que les contenus proposés sont diffusés avec les droits nécessaires dans votre pays.</p>
+
+<h2>En résumé</h2>
+<p>Activer un code IPTV revient à faire correspondre trois choses : le <strong>format</strong> reçu (Xtream, M3U ou MAC), le <strong>lecteur</strong> installé et une <strong>saisie</strong> exacte. Une fois que vous savez reconnaître votre format, l'installation prend quelques minutes, et la plupart des erreurs viennent d'un détail de saisie facile à corriger. Gardez ce guide sous la main pour la prochaine fois que vous configurerez un nouvel appareil.</p>
+  </article>
+  <footer>Published 2026-12-27</footer>
+</body>
+</html>

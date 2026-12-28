@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IPTV sur ordinateur : régler son lecteur pour une image sans saccades</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #333; max-width: 800px; margin: 0 auto; padding: 2rem 1rem; }
+    h1 { font-size: 2rem; margin-bottom: 1rem; color: #1a1a2e; }
+    h2 { font-size: 1.4rem; margin-top: 2rem; margin-bottom: 0.5rem; color: #1a1a2e; }
+    p { margin-bottom: 1rem; }
+    ul, ol { margin: 1rem 0 1rem 2rem; }
+    a { color: #0066cc; }
+    .back { margin-bottom: 2rem; }
+    .back a { color: #666; font-size: 0.9rem; }
+    footer { margin-top: 3rem; color: #999; font-size: 0.85rem; border-top: 1px solid #eee; padding-top: 1rem; }
+  </style>
+</head>
+<body>
+  <div class="back"><a href="/">&larr; Back to blog</a></div>
+  <article>
+    <h1>IPTV sur ordinateur : régler son lecteur pour une image sans saccades</h1>
+    <p>Vous avez installé un lecteur IPTV sur votre ordinateur, chargé votre liste de chaînes… et l'image se fige, le son se décale ou le processeur fait tourner le ventilateur à plein régime. Le problème vient rarement du lecteur lui-même. Le plus souvent, il est mal réglé pour le flux que vous regardez. Ce guide ne compare pas les logiciels entre eux : il explique <strong>quels réglages modifier dans les lecteurs les plus courants sur PC et Mac</strong> pour obtenir une lecture stable et confortable.</p>
+
+<h2>Comprendre ce qui fait ramer un flux IPTV sur ordinateur</h2>
+<p>Une chaîne IPTV est un flux vidéo envoyé en continu par un serveur. Votre ordinateur doit le recevoir, le mettre en mémoire tampon, le décoder puis l'afficher. Chaque étape peut coincer :</p>
+<ul>
+<li><strong>La réception</strong> : une connexion instable fait arriver les paquets de façon irrégulière.</li>
+<li><strong>La mémoire tampon</strong> (le cache) : trop petite, elle se vide au moindre ralentissement du réseau.</li>
+<li><strong>Le décodage</strong> : un flux HEVC (H.265) ou 4K décodé uniquement par le processeur peut saturer une machine ancienne ou un portable en mode économie d'énergie.</li>
+<li><strong>L'affichage</strong> : un écart entre la fréquence d'images de la chaîne et celle de l'écran provoque de petites saccades régulières.</li>
+</ul>
+<p>Savoir laquelle de ces étapes pose problème permet d'aller droit au bon réglage, au lieu de changer de logiciel au hasard.</p>
+
+<h2>VLC : les trois réglages qui changent tout</h2>
+<p>VLC reste le lecteur le plus installé sur Windows comme sur macOS. Ses réglages par défaut conviennent aux fichiers locaux, beaucoup moins aux flux en direct.</p>
+<h3>Augmenter la mise en cache réseau</h3>
+<p>Dans <em>Outils &gt; Préférences</em> (ou <em>VLC &gt; Réglages</em> sur Mac), cochez « Tout » en bas de la fenêtre pour afficher les paramètres avancés. Rendez-vous dans <em>Entrée / Codecs</em> et repérez la ligne <strong>Mise en cache réseau (ms)</strong>. La valeur par défaut est de 1000 ms. Si l'image se fige régulièrement, augmentez-la progressivement, par exemple à 3000 ou 5000 ms. Le démarrage de la chaîne sera un peu plus lent, mais la lecture beaucoup plus tolérante aux variations du réseau.</p>
+<h3>Activer le décodage matériel</h3>
+<p>Dans <em>Entrée / Codecs</em>, l'option <strong>Décodage accéléré matériel</strong> doit être sur « Automatique ». Elle confie le travail à la carte graphique (DXVA ou D3D11 sur Windows, VideoToolbox sur Mac). Si vous constatez au contraire des artefacts verts ou des blocs de pixels, essayez de la désactiver : certains pilotes gèrent mal certains flux.</p>
+<h3>Charger la liste correctement</h3>
+<p>Passez par <em>Média &gt; Ouvrir un flux réseau</em> et collez votre lien M3U. La liste apparaît dans la playlist (raccourci <strong>Ctrl+L</strong> sur Windows). VLC n'affiche pas de guide des programmes : c'est sa principale limite pour un usage quotidien.</p>
+
+<h2>MPV et IINA : légèreté et précision</h2>
+<p>MPV est un lecteur minimaliste, sans interface chargée, apprécié pour sa fluidité. Sur Mac, <strong>IINA</strong> s'appuie sur le même moteur avec une interface native très soignée.</p>
+<p>Pour MPV, tout se règle dans un petit fichier texte, <em>mpv.conf</em>. Quelques lignes utiles pour l'IPTV :</p>
+<ol>
+<li><code>hwdec=auto-safe</code> pour activer le décodage matériel uniquement lorsqu'il est fiable.</li>
+<li><code>cache=yes</code> et <code>demuxer-max-bytes=</code> suivi d'une taille plus généreuse pour constituer une réserve plus confortable.</li>
+<li><code>video-sync=display-resample</code> pour caler la vidéo sur la fréquence de l'écran et réduire les micro-saccades.</li>
+</ol>
+<p>Dans IINA, ces options se trouvent dans <em>Réglages &gt; Vidéo/Audio</em> et <em>Réglages &gt; Réseau</em>. IINA lit directement les fichiers M3U et permet de naviguer dans la liste via la barre latérale. Là encore, pas de guide TV intégré : ces lecteurs brillent par la qualité d'image plus que par l'organisation des chaînes.</p>
+
+<h2>Kodi et les applis dédiées : confort et guide des programmes</h2>
+<p>Si vous voulez une vraie expérience « télévision » sur votre ordinateur, avec zapping et grille des programmes, Kodi est l'option la plus complète. Installez l'extension <strong>PVR IPTV Simple Client</strong> depuis le dépôt officiel, puis renseignez :</p>
+<ul>
+<li>l'adresse de votre liste M3U ;</li>
+<li>l'adresse du fichier EPG (au format XMLTV) fournie par votre service ;</li>
+<li>éventuellement un décalage horaire si les programmes affichés ne correspondent pas à l'heure réelle.</li>
+</ul>
+<p>Dans <em>Paramètres &gt; Lecteur &gt; Vidéos</em>, activez <strong>Ajuster la fréquence de rafraîchissement de l'écran</strong> si votre moniteur le permet : c'est le remède le plus efficace contre les saccades sur les chaînes sportives.</p>
+<p>Les applications dédiées, comme MyIPTV Player sur le Microsoft Store ou les lecteurs compatibles Xtream disponibles sur macOS, simplifient la configuration : on saisit ses identifiants et le logiciel récupère chaînes, catégories et EPG automatiquement. Le choix du lecteur compte, mais la qualité de la source compte encore plus. Pour bien comprendre ce qu'un fournisseur sérieux doit proposer côté stabilité et guide des programmes, les articles du blog <a href="https://euroiptvfr.site/blog">Euro IPTV FR sur le streaming IPTV</a> donnent des repères concrets avant de s'abonner.</p>
+
+<h2>Les bons réflexes côté système</h2>
+<p>Même parfaitement réglé, un lecteur souffre si l'ordinateur travaille contre lui. Quelques habitudes simples :</p>
+<ul>
+<li><strong>Branchez le portable sur secteur</strong> et choisissez un mode d'alimentation « performances » : en économie d'énergie, le décodage peut être bridé.</li>
+<li><strong>Mettez à jour les pilotes graphiques</strong> sur Windows ; sur Mac, gardez macOS à jour pour bénéficier des dernières versions de VideoToolbox.</li>
+<li><strong>Fermez les onglets et téléchargements gourmands</strong> pendant un match ou un film.</li>
+<li><strong>Privilégiez le câble Ethernet</strong> quand c'est possible, surtout pour la HD et la 4K.</li>
+<li><strong>Testez la même chaîne sur deux lecteurs</strong> : si elle saccade partout, le souci vient du flux ou du réseau, pas du logiciel.</li>
+</ul>
+
+<h2>En résumé</h2>
+<p>Une lecture IPTV fluide sur PC ou Mac tient souvent à trois curseurs : <em>une mémoire tampon suffisante</em>, <em>un décodage matériel bien configuré</em> et <em>une synchronisation correcte avec l'écran</em>. VLC, MPV et IINA misent sur la simplicité et la qualité d'image, tandis que Kodi et les applis dédiées apportent le confort du guide des programmes. Prenez dix minutes pour ajuster ces réglages : vous gagnerez bien plus qu'en changeant de logiciel à chaque saccade.</p>
+  </article>
+  <footer>Published 2026-12-28</footer>
+</body>
+</html>

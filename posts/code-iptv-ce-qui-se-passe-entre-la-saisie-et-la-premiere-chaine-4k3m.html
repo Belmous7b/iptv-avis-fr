@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Code IPTV : ce qui se passe entre la saisie et la première chaîne</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #333; max-width: 800px; margin: 0 auto; padding: 2rem 1rem; }
+    h1 { font-size: 2rem; margin-bottom: 1rem; color: #1a1a2e; }
+    h2 { font-size: 1.4rem; margin-top: 2rem; margin-bottom: 0.5rem; color: #1a1a2e; }
+    p { margin-bottom: 1rem; }
+    ul, ol { margin: 1rem 0 1rem 2rem; }
+    a { color: #0066cc; }
+    .back { margin-bottom: 2rem; }
+    .back a { color: #666; font-size: 0.9rem; }
+    footer { margin-top: 3rem; color: #999; font-size: 0.85rem; border-top: 1px solid #eee; padding-top: 1rem; }
+  </style>
+</head>
+<body>
+  <div class="back"><a href="/">&larr; Back to blog</a></div>
+  <article>
+    <h1>Code IPTV : ce qui se passe entre la saisie et la première chaîne</h1>
+    <p>Vous tapez une adresse de serveur, un identifiant et un mot de passe. Quelques secondes plus tard, des centaines de chaînes s'affichent, classées et accompagnées de leur guide des programmes. Entre les deux, votre lecteur et le serveur ont échangé plusieurs messages. Savoir ce qui se passe pendant ces quelques secondes aide à mieux comprendre les messages d'erreur, à repérer l'étape qui bloque et à <strong>protéger vos identifiants</strong>.</p>
+
+<h2>Étape 1 : l'authentification, le moment où le serveur vous reconnaît</h2>
+<p>Dès que vous validez vos identifiants, le lecteur envoie une première requête au serveur du fournisseur. Avec le format Xtream Codes, le plus courant, cette requête vise une interface (API) qui reçoit le nom d'utilisateur et le mot de passe. Avec un portail MAC, c'est l'adresse MAC de l'appareil qui sert d'identifiant : le portail effectue un échange initial (une « poignée de main ») et renvoie un jeton temporaire que le lecteur réutilise ensuite.</p>
+<p>Le serveur répond alors avec une fiche de compte qui contient généralement :</p>
+<ul>
+<li><strong>le statut du compte</strong> : actif, expiré, suspendu ou désactivé ;</li>
+<li><strong>la date d'expiration</strong> de l'abonnement ;</li>
+<li><strong>le nombre maximal de connexions simultanées</strong> autorisées ;</li>
+<li><strong>le nombre de connexions en cours</strong> au moment de la demande ;</li>
+<li>les formats de flux acceptés (par exemple TS ou HLS).</li>
+</ul>
+<p>Si l'une de ces informations bloque, tout s'arrête ici. C'est pour cela qu'un message du type « Authentification échouée » ou « Compte expiré » s'affiche avant même le chargement de la moindre chaîne.</p>
+
+<h2>Étape 2 : le chargement du catalogue et du guide des programmes</h2>
+<p>Une fois le compte validé, le lecteur demande la structure du catalogue. Il ne télécharge pas les vidéos à ce stade : il récupère seulement des listes. D'abord les <em>catégories</em> (sport, info, cinéma, jeunesse…), puis les chaînes de chaque catégorie avec leur nom, leur logo et un identifiant unique. Les vidéothèques à la demande et les séries suivent le même principe, avec leurs propres listes.</p>
+<h3>Le guide des programmes, un fichier à part</h3>
+<p>Le guide électronique des programmes (EPG) arrive souvent par un canal séparé, au format XMLTV. C'est un fichier parfois volumineux qui associe chaque identifiant de chaîne à une grille horaire. Si vos chaînes s'affichent mais que le guide reste vide, l'authentification a bien fonctionné : le problème vient du téléchargement ou de l'association de l'EPG. Un simple rafraîchissement du guide dans les réglages du lecteur suffit souvent à régler le problème.</p>
+<h3>Pourquoi le premier chargement est plus long</h3>
+<p>La plupart des applications gardent ces listes en mémoire (cache) sur l'appareil. La première connexion télécharge tout le catalogue, alors que les suivantes ne vérifient que les changements. Si une chaîne ajoutée par le fournisseur n'apparaît pas, forcez la mise à jour de la liste avant de conclure à une panne.</p>
+
+<h2>Étape 3 : le clic sur une chaîne et la vérification des connexions</h2>
+<p>Quand vous choisissez une chaîne, le lecteur construit une adresse de flux à partir de vos identifiants et de l'identifiant de la chaîne. Le serveur effectue alors une seconde vérification, plus discrète : il compte les flux déjà ouverts avec votre compte.</p>
+<p>Si vous avez droit à une seule connexion et qu'un autre appareil regarde déjà quelque chose, le serveur refuse le nouveau flux ou coupe l'ancien, selon sa configuration. C'est l'origine de nombreux écrans noirs « inexpliqués » dans les foyers où le même code circule entre le salon, une chambre et un téléphone.</p>
+<ol>
+<li>Le lecteur demande le flux de la chaîne.</li>
+<li>Le serveur contrôle le nombre de connexions actives.</li>
+<li>Il redirige éventuellement vers un serveur de diffusion moins chargé.</li>
+<li>Le flux commence, et le lecteur remplit sa mémoire tampon avant d'afficher l'image.</li>
+</ol>
+<p>À noter : une application mal fermée peut laisser une connexion « fantôme » ouverte pendant un moment côté serveur. Si le message de limite apparaît alors que personne d'autre ne regarde, patientez quelques minutes ou redémarrez l'appareil concerné.</p>
+
+<h2>Lire les erreurs selon l'étape qui échoue</h2>
+<p>Avec ce découpage en tête, chaque symptôme indique une étape précise :</p>
+<ul>
+<li><strong>Rien ne se charge, erreur immédiate</strong> : mauvaise adresse de serveur (oubli du port, http au lieu de https ou l'inverse), faute de frappe dans les identifiants, ou compte inactif.</li>
+<li><strong>Catégories visibles mais listes vides</strong> : le serveur répond lentement ou le lecteur a interrompu le téléchargement. Relancez l'actualisation.</li>
+<li><strong>Chaînes listées mais guide absent</strong> : problème d'EPG uniquement.</li>
+<li><strong>Chaîne qui ne démarre pas, les autres fonctionnent</strong> : flux indisponible côté fournisseur, ce n'est pas votre code.</li>
+<li><strong>Coupures quand un proche allume sa TV</strong> : limite de connexions simultanées atteinte.</li>
+</ul>
+<p>Pour approfondir ces sujets et d'autres questions pratiques sur la configuration des lecteurs, les guides publiés sur <a href="https://netiptvfr.site/blog">netiptvfr.site</a> offrent des explications claires et régulièrement mises à jour.</p>
+
+<h2>Protéger vos codes : quelques réflexes simples</h2>
+<p>Vos identifiants circulent dans chaque requête, parfois en clair dans l'adresse du flux. Quiconque les obtient peut utiliser votre abonnement, consommer vos connexions et provoquer des coupures. Voici quelques précautions utiles :</p>
+<ul>
+<li><strong>Ne publiez jamais de capture d'écran</strong> montrant l'adresse du serveur ou vos identifiants, même sur un forum d'entraide.</li>
+<li><strong>Privilégiez le HTTPS</strong> lorsque le fournisseur le propose : les échanges sont chiffrés.</li>
+<li><strong>Évitez les applications de provenance douteuse</strong> qui demandent vos codes : certaines peuvent les transmettre à des tiers.</li>
+<li><strong>Demandez un changement de mot de passe</strong> au support si vous constatez des connexions que vous n'expliquez pas.</li>
+<li><strong>Vérifiez la légalité de votre service</strong> : un fournisseur sérieux dispose des droits de diffusion des contenus qu'il propose.</li>
+</ul>
+
+<h2>En résumé</h2>
+<p>Un code IPTV n'est pas une simple clé qui « ouvre » la télévision. Il déclenche une suite d'étapes : authentification, récupération du catalogue, téléchargement du guide, puis vérification des connexions à chaque lancement de chaîne. En identifiant l'étape qui coince, vous gagnez du temps au dépannage et vous donnez au support des informations précises. En protégeant ces identifiants comme un mot de passe bancaire, vous évitez la plupart des coupures liées à un partage non voulu.</p>
+  </article>
+  <footer>Published 2026-12-31</footer>
+</body>
+</html>

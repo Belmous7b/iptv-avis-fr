@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IPTV sur Android TV : les réglages cachés pour une lecture fluide</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #333; max-width: 800px; margin: 0 auto; padding: 2rem 1rem; }
+    h1 { font-size: 2rem; margin-bottom: 1rem; color: #1a1a2e; }
+    h2 { font-size: 1.4rem; margin-top: 2rem; margin-bottom: 0.5rem; color: #1a1a2e; }
+    p { margin-bottom: 1rem; }
+    ul, ol { margin: 1rem 0 1rem 2rem; }
+    a { color: #0066cc; }
+    .back { margin-bottom: 2rem; }
+    .back a { color: #666; font-size: 0.9rem; }
+    footer { margin-top: 3rem; color: #999; font-size: 0.85rem; border-top: 1px solid #eee; padding-top: 1rem; }
+  </style>
+</head>
+<body>
+  <div class="back"><a href="/">&larr; Back to blog</a></div>
+  <article>
+    <h1>IPTV sur Android TV : les réglages cachés pour une lecture fluide</h1>
+    <p>Une box Android TV ou un téléviseur sous Google TV est l'un des moyens les plus pratiques pour regarder l'IPTV : la télécommande est familière, le catalogue d'applications est large et l'interface se prend en main vite. Pourtant, beaucoup d'utilisateurs se plaignent de saccades, de menus lents ou de coupures, même avec une bonne connexion. Souvent, le problème vient de quelques réglages laissés par défaut. Ce guide passe en revue ce qu'il faut modifier, dans quel ordre, et pourquoi.</p>
+
+<h2>Android TV ou Google TV : connaître sa plateforme avant de régler</h2>
+<p>Google TV n'est pas un système différent : c'est une interface posée sur Android TV. Les menus changent un peu de place, mais les options de fond restent les mêmes. Avant toute chose, vérifiez deux informations dans <strong>Paramètres &gt; Système &gt; À propos</strong> : la version d'Android et la quantité de stockage disponible.</p>
+<p>Pourquoi est-ce important ? Les applications IPTV récentes demandent parfois une version minimale du système. Et un appareil dont le stockage interne est presque plein ralentit nettement, car Android a besoin d'espace libre pour le cache et les mises à jour.</p>
+<h3>Box dédiée ou téléviseur connecté ?</h3>
+<p>Les téléviseurs intègrent souvent des puces modestes, choisies pour leur coût plus que pour leurs performances. Une box externe récente, ou une clé de type Chromecast avec Google TV, offre en général une interface plus réactive et des mises à jour plus suivies. Si votre téléviseur rame déjà dans ses propres menus, n'espérez pas qu'une application IPTV y tourne mieux.</p>
+
+<h2>Les réglages système qui changent vraiment la donne</h2>
+<p>Commencez par les options accessibles à tous, puis passez aux réglages avancés.</p>
+<ol>
+<li><strong>Privilégier l'Ethernet.</strong> Si votre box a un port réseau, utilisez un câble. Le Wi-Fi reste correct quand le signal est bon, mais il est plus sensible aux murs, aux voisins et aux micro-coupures qui vident la mémoire tampon du lecteur.</li>
+<li><strong>Libérer du stockage.</strong> Désinstallez les applications préinstallées que vous n'utilisez pas (ou désactivez-les si c'est impossible) et videz le cache des applications gourmandes dans <em>Paramètres &gt; Applications</em>.</li>
+<li><strong>Désactiver la mise en veille trop rapide.</strong> Certains appareils coupent la connexion réseau en veille, ce qui oblige l'application IPTV à tout recharger au réveil. Ajustez le délai dans les options d'économie d'énergie.</li>
+<li><strong>Activer le HDMI-CEC.</strong> Il permet de piloter le volume et l'allumage du téléviseur avec une seule télécommande. Ce n'est pas lié à la fluidité, mais c'est un vrai confort au quotidien.</li>
+</ol>
+<h3>Les options développeur, sans risque si on reste prudent</h3>
+<p>Pour y accéder, allez dans <strong>Paramètres &gt; Système &gt; À propos</strong> et appuyez plusieurs fois sur <em>Build</em> (ou « Version du build ») jusqu'à voir un message de confirmation. Un nouveau menu apparaît alors.</p>
+<ul>
+<li><strong>Échelles d'animation</strong> : passez les trois valeurs (fenêtre, transition, durée) à 0,5x ou les désactiver. L'interface paraît immédiatement plus vive, sans aucun effet sur la vidéo.</li>
+<li><strong>Limite des processus en arrière-plan</strong> : à manier avec précaution. Une limite trop basse peut fermer votre application IPTV dès que vous ouvrez autre chose. Laissez la valeur standard si vous n'avez pas de problème de mémoire.</li>
+</ul>
+<p>Ne touchez pas aux options dont vous ne comprenez pas l'effet : la plupart servent au débogage et n'apportent rien au visionnage.</p>
+
+<h2>Fréquence d'images et décodage : le cœur de la fluidité</h2>
+<p>C'est la cause la plus fréquente des légers à-coups visibles lors des panoramiques, en particulier pendant les matchs. Les chaînes européennes diffusent souvent en 50 images par seconde, alors que de nombreuses box affichent par défaut en 60 Hz. Ce décalage produit une saccade régulière, discrète mais fatigante.</p>
+<p>La solution s'appelle <strong>l'ajustement automatique de la fréquence d'images</strong> (souvent nommé <em>Match frame rate</em> ou « Faire correspondre la fréquence »). Selon l'appareil, il se trouve dans les paramètres d'affichage du système, dans ceux de l'application de lecture, ou aux deux endroits. Activez-le : le téléviseur basculera brièvement en écran noir au lancement d'une chaîne, puis la lecture sera plus régulière.</p>
+<h3>Décodage matériel ou logiciel ?</h3>
+<p>La plupart des lecteurs IPTV proposent de choisir le décodeur. Le <strong>décodage matériel</strong> confie la vidéo à la puce dédiée de l'appareil : il consomme peu de ressources et convient à la grande majorité des flux. Le <strong>décodage logiciel</strong> passe par le processeur principal ; il dépanne quand une chaîne affiche un écran noir ou des artefacts, mais il chauffe davantage l'appareil et peut saccader en haute résolution.</p>
+<p>La bonne méthode : laissez le matériel par défaut et ne passez au logiciel que pour les chaînes problématiques, si votre application permet un réglage chaîne par chaîne.</p>
+
+<h2>Choisir et configurer son application IPTV</h2>
+<p>Sur Android TV, plusieurs familles de lecteurs coexistent : les applications pensées pour la télécommande avec un guide des programmes intégré, comme TiviMate, les lecteurs polyvalents comme IPTV Smarters, et les solutions plus techniques comme Kodi avec l'extension PVR IPTV Simple Client. Préférez une application disponible sur le Google Play Store : vous bénéficiez des mises à jour automatiques et de la vérification Play Protect. Installer des fichiers APK venus de sites inconnus expose à des logiciels malveillants.</p>
+<p>Une fois l'application installée, quelques réglages méritent votre attention :</p>
+<ul>
+<li><strong>Taille du tampon</strong> : une mémoire tampon plus grande absorbe les variations du réseau, au prix d'un changement de chaîne un peu plus lent.</li>
+<li><strong>Mise à jour du guide (EPG)</strong> : programmez-la une fois par jour, de préférence la nuit, plutôt qu'à chaque démarrage.</li>
+<li><strong>Format de flux</strong> : si votre service propose HLS et MPEG-TS, testez les deux ; l'un peut se montrer plus stable selon votre réseau.</li>
+</ul>
+<p>Enfin, la qualité de la source compte autant que celle du lecteur. Un fournisseur fiable, qui propose un service client réactif et des identifiants compatibles avec les principales applications Android TV, vous évite bien des réglages inutiles. C'est par exemple ce que met en avant le <a href="https://euro8kiptv.site">service de streaming Euro 8K IPTV</a>, utilisable sur les box et téléviseurs Android. Quel que soit votre choix, vérifiez que le service dispose des droits de diffusion des contenus proposés.</p>
+
+<h2>Conclusion : une routine simple pour garder un appareil réactif</h2>
+<p>Une IPTV fluide sur Android TV repose rarement sur un réglage miracle. C'est l'addition de petits gestes : connexion filaire quand c'est possible, stockage dégagé, animations réduites, fréquence d'images ajustée et décodeur bien choisi. Prenez l'habitude, une fois par mois, de vider le cache de votre lecteur, d'installer les mises à jour système et de redémarrer complètement l'appareil. Ces quelques minutes d'entretien suffisent souvent à retrouver une image stable et une interface agréable à utiliser.</p>
+  </article>
+  <footer>Published 2026-12-31</footer>
+</body>
+</html>

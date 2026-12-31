@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Upscaling IPTV : comment votre TV transforme la SD et la HD en image nette</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #333; max-width: 800px; margin: 0 auto; padding: 2rem 1rem; }
+    h1 { font-size: 2rem; margin-bottom: 1rem; color: #1a1a2e; }
+    h2 { font-size: 1.4rem; margin-top: 2rem; margin-bottom: 0.5rem; color: #1a1a2e; }
+    p { margin-bottom: 1rem; }
+    ul, ol { margin: 1rem 0 1rem 2rem; }
+    a { color: #0066cc; }
+    .back { margin-bottom: 2rem; }
+    .back a { color: #666; font-size: 0.9rem; }
+    footer { margin-top: 3rem; color: #999; font-size: 0.85rem; border-top: 1px solid #eee; padding-top: 1rem; }
+  </style>
+</head>
+<body>
+  <div class="back"><a href="/">&larr; Back to blog</a></div>
+  <article>
+    <h1>Upscaling IPTV : comment votre TV transforme la SD et la HD en image nette</h1>
+    <p>Vous avez acheté un téléviseur 4K, mais une bonne partie des chaînes que vous regardez en IPTV sont diffusées en SD ou en HD. Pourtant, l'image remplit tout l'écran et reste souvent correcte. Ce n'est pas un hasard : derrière chaque image se cache un traitement appelé <strong>upscaling</strong>, ou mise à l'échelle. Bien le comprendre vous aide à tirer le meilleur de vos flux, surtout ceux qui ne sont pas en 4K native.</p>
+
+<h2>L'upscaling, c'est quoi exactement ?</h2>
+<p>Un écran 4K UHD affiche 3840 × 2160 pixels, soit quatre fois plus qu'un écran Full HD (1920 × 1080). Une chaîne en SD, elle, ne contient que 720 × 576 pixels en Europe. Pour que cette petite image occupe toute la dalle, il faut <em>inventer</em> les pixels manquants.</p>
+<p>C'est le rôle de l'upscaling. Un processeur analyse l'image d'origine et calcule, pour chaque nouveau pixel, une couleur plausible à partir de ses voisins. Les méthodes les plus simples se contentent d'une interpolation mathématique, ce qui donne une image un peu floue. Les processeurs récents, notamment sur les téléviseurs milieu et haut de gamme, s'appuient sur des algorithmes entraînés à reconnaître les contours, les textures et les visages pour reconstruire des détails plus crédibles.</p>
+<p>Il faut cependant garder une chose en tête : l'upscaling ne crée pas de vraie information. Il <strong>améliore la présentation</strong> d'une image, mais une chaîne SD ne deviendra jamais une vraie 4K.</p>
+
+<h3>Le cas particulier des flux entrelacés</h3>
+<p>De nombreuses chaînes de télévision sont encore diffusées en format entrelacé, comme le 576i ou le 1080i. L'image y est transmise en deux demi-trames alternées. Avant de pouvoir l'agrandir, l'appareil doit la <strong>désentrelacer</strong>. Un mauvais désentrelacement provoque des effets de peigne sur les mouvements rapides, très visibles lors des retransmissions sportives. La qualité de cette étape compte autant que l'upscaling lui-même.</p>
+
+<h2>Box ou téléviseur : qui doit faire le travail ?</h2>
+<p>C'est la question que peu d'utilisateurs se posent, et pourtant elle change beaucoup de choses. Lorsque vous utilisez une box Android, un Fire TV Stick ou un boîtier MAG, deux appareils sont capables de mettre l'image à l'échelle :</p>
+<ul>
+<li><strong>La box</strong>, si sa sortie vidéo est réglée en 2160p : elle agrandit chaque flux avant de l'envoyer au téléviseur.</li>
+<li><strong>Le téléviseur</strong>, si la box envoie l'image dans une résolution inférieure à celle de la dalle : c'est alors lui qui se charge de l'agrandissement.</li>
+</ul>
+<p>En règle générale, le processeur d'un téléviseur récent est plus performant que la puce d'une petite box de streaming, dont la priorité est le décodage vidéo. Sur un bon téléviseur, il peut donc être intéressant de laisser l'écran gérer l'upscaling. À l'inverse, sur un téléviseur d'entrée de gamme, certaines box font un travail équivalent, voire meilleur.</p>
+<p>Le piège à éviter est le <strong>double traitement</strong> : une box qui agrandit l'image, puis un téléviseur qui applique encore son propre filtre de netteté par-dessus. Le résultat est souvent une image trop contrastée, avec des halos autour des contours.</p>
+
+<h3>Comment tester simplement</h3>
+<ol>
+<li>Choisissez une chaîne SD et une chaîne HD que vous connaissez bien.</li>
+<li>Réglez la sortie de votre box en 2160p et observez les visages, les textes et les plans larges.</li>
+<li>Passez la sortie en 1080p, puis comparez sur les mêmes contenus.</li>
+<li>Conservez le réglage qui offre l'image la plus naturelle, pas forcément la plus « piquée ».</li>
+</ol>
+<p>Certaines applications et box proposent aussi une option de correspondance automatique de la résolution (souvent appelée « match frame rate » ou « match content resolution »). Elle bascule la sortie selon le flux et laisse le téléviseur gérer l'agrandissement : c'est souvent un bon compromis.</p>
+
+<h2>Les réglages d'image qui aident vraiment les flux SD et HD</h2>
+<p>Une fois la question de l'upscaling tranchée, quelques réglages du téléviseur permettent d'affiner le rendu des sources de plus faible résolution.</p>
+<ul>
+<li><strong>La netteté</strong> : poussée trop haut, elle accentue les artefacts de compression et les blocs typiques des flux IPTV au débit modeste. Une valeur basse ou neutre est presque toujours préférable.</li>
+<li><strong>La réduction de bruit</strong> : utile sur les chaînes SD très compressées, à condition de rester sur un niveau faible ou moyen. Trop forte, elle lisse les visages et donne un effet de « peau de cire ».</li>
+<li><strong>La réduction des artefacts MPEG ou numériques</strong> : elle atténue les blocs visibles dans les zones sombres et les dégradés. Elle mérite d'être testée sur les flux les plus faibles.</li>
+<li><strong>L'interpolation de mouvement</strong> : elle fluidifie le sport, mais crée le fameux « effet feuilleton » sur les films. Mieux vaut l'activer ponctuellement que la laisser en permanence.</li>
+</ul>
+<p>Évitez enfin le mode <em>Jeu</em> pour regarder la télévision : il désactive une grande partie des traitements d'image afin de réduire la latence, y compris ceux qui améliorent l'upscaling.</p>
+
+<h2>La source reste le facteur décisif</h2>
+<p>Le meilleur processeur du monde ne peut pas compenser un flux mal encodé. Une chaîne HD diffusée avec un débit trop faible présentera des blocs et du flou que l'upscaling risque même d'accentuer. À l'inverse, une chaîne Full HD bien encodée, agrandie par un bon téléviseur, peut offrir un rendu très proche de ce que l'on attend sur un écran 4K.</p>
+<p>C'est pourquoi la qualité des flux proposés par votre fournisseur compte autant que votre matériel. Si vous cherchez des conseils complémentaires sur le choix des sources et la configuration de votre lecteur, les guides publiés autour du <a href="https://smartoneiptv.libjs.dev/blog">service de streaming SmartOne IPTV</a> constituent une bonne ressource pour aller plus loin.</p>
+<p>Gardez aussi en tête que votre connexion joue un rôle : lorsque la bande passante faiblit, de nombreux lecteurs basculent automatiquement vers une version de moindre qualité du flux. L'upscaling masque alors partiellement cette baisse, mais l'œil attentif la remarque vite.</p>
+
+<h2>En résumé</h2>
+<p>L'upscaling est le travail invisible qui permet à vos chaînes SD et HD d'occuper dignement un écran 4K. Pour en profiter pleinement, identifiez l'appareil le plus compétent pour cette tâche, évitez les doubles traitements et modérez les réglages de netteté et de réduction de bruit. Quelques minutes de tests comparatifs suffisent souvent pour obtenir une image plus naturelle, sans rien changer à votre abonnement ni à votre matériel.</p>
+  </article>
+  <footer>Published 2026-12-31</footer>
+</body>
+</html>

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Guide EPG et favoris : bien organiser son lecteur IPTV sur ordinateur</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #333; max-width: 800px; margin: 0 auto; padding: 2rem 1rem; }
+    h1 { font-size: 2rem; margin-bottom: 1rem; color: #1a1a2e; }
+    h2 { font-size: 1.4rem; margin-top: 2rem; margin-bottom: 0.5rem; color: #1a1a2e; }
+    p { margin-bottom: 1rem; }
+    ul, ol { margin: 1rem 0 1rem 2rem; }
+    a { color: #0066cc; }
+    .back { margin-bottom: 2rem; }
+    .back a { color: #666; font-size: 0.9rem; }
+    footer { margin-top: 3rem; color: #999; font-size: 0.85rem; border-top: 1px solid #eee; padding-top: 1rem; }
+  </style>
+</head>
+<body>
+  <div class="back"><a href="/">&larr; Back to blog</a></div>
+  <article>
+    <h1>Guide EPG et favoris : bien organiser son lecteur IPTV sur ordinateur</h1>
+    <p>Installer un lecteur IPTV sur son ordinateur, c'est la partie facile. Ce qui demande plus de travail, c'est la suite. Une liste de plusieurs milliers de chaînes sans programme TV ni classement devient vite pénible à parcourir. Sur PC comme sur Mac, quelques réglages bien choisis suffisent pourtant pour obtenir une interface aussi claire qu'un vrai décodeur. Ce guide s'intéresse à l'organisation au quotidien : la liste de lecture, le guide des programmes (EPG), les favoris et les groupes.</p>
+
+<h2>Comprendre les trois briques d'une bonne configuration</h2>
+<p>Avant de toucher aux réglages, il faut savoir ce que votre lecteur manipule. La plupart des logiciels desktop reposent sur trois éléments :</p>
+<ul>
+<li><strong>La liste de lecture (M3U ou M3U8)</strong> : un simple fichier texte, ou une URL, qui recense les chaînes et l'adresse de leurs flux. Chaque entrée peut contenir des attributs comme <em>tvg-id</em>, <em>tvg-logo</em> ou <em>group-title</em>.</li>
+<li><strong>Le guide électronique des programmes (EPG)</strong> : généralement un fichier au format XMLTV, parfois compressé en .gz, qui contient les horaires et les descriptions des émissions.</li>
+<li><strong>Les données locales du lecteur</strong> : favoris, ordre personnalisé, historique, chaînes masquées. Elles sont propres à chaque application et ne remontent pas chez le fournisseur.</li>
+</ul>
+<p>Le lien entre la liste et l'EPG passe par l'identifiant <em>tvg-id</em>. Si l'identifiant d'une chaîne dans le M3U ne correspond pas exactement à celui du fichier XMLTV, le programme ne s'affichera pas, même si tout le reste fonctionne.</p>
+
+<h2>Choisir un lecteur adapté à l'organisation</h2>
+<p>Tous les lecteurs ne se valent pas sur ce point. Certains lisent les flux sans problème mais n'offrent presque aucun outil de classement.</p>
+<h3>Les solutions minimalistes</h3>
+<p><strong>VLC</strong> ouvre une liste M3U sans difficulté et reste une excellente roue de secours pour tester un flux. En revanche, il n'intègre pas de vrai guide des programmes et sa gestion des favoris se limite à enregistrer une playlist. C'est un outil de dépannage, pas un centre multimédia.</p>
+<h3>Les lecteurs pensés pour l'IPTV</h3>
+<p><strong>Kodi</strong>, associé à l'extension <em>PVR IPTV Simple Client</em>, propose une grille EPG complète, des groupes de chaînes et un mode TV en direct très proche d'une box. Il fonctionne sur Windows, macOS et Linux. <strong>IPTVnator</strong>, application open source multiplateforme, charge les listes M3U et les guides XMLTV dans une interface plus légère. Sous Windows, <strong>MyIPTV Player</strong> reste une option simple pour gérer favoris et EPG. Côté Mac, plusieurs applications payantes du Mac App Store misent sur une interface soignée : vérifiez simplement qu'elles acceptent un EPG externe avant de payer.</p>
+<p>Le bon critère : choisissez un lecteur qui permet de <strong>renseigner une URL d'EPG séparée</strong> et de <strong>créer des groupes personnalisés</strong>. Sans ces deux fonctions, vous resterez prisonnier de l'ordre imposé par la liste.</p>
+
+<h2>Configurer l'EPG pour qu'il s'affiche vraiment</h2>
+<p>Un guide vide est le problème le plus fréquent. Voici une démarche méthodique pour le régler :</p>
+<ol>
+<li><strong>Vérifiez l'URL du guide.</strong> Beaucoup de fournisseurs intègrent l'adresse de l'EPG dans l'en-tête du fichier M3U via l'attribut <em>url-tvg</em> ou <em>x-tvg-url</em>. Si votre lecteur ne la lit pas automatiquement, copiez-la dans le champ EPG des réglages.</li>
+<li><strong>Réglez le décalage horaire.</strong> Les fichiers XMLTV indiquent normalement le fuseau de chaque programme, mais certains guides sont mal formatés. Si les émissions apparaissent avec une ou deux heures d'écart, utilisez l'option de décalage (<em>time shift</em> ou <em>EPG offset</em>) proposée par le lecteur.</li>
+<li><strong>Planifiez la mise à jour.</strong> Un EPG couvre quelques jours seulement. Définissez un rafraîchissement automatique au démarrage ou toutes les 24 heures pour éviter une grille vide en fin de semaine.</li>
+<li><strong>Corrigez les correspondances manquantes.</strong> Dans Kodi, il est possible d'associer manuellement une chaîne à une entrée du guide. Ailleurs, la solution consiste à éditer le <em>tvg-id</em> dans une copie locale du M3U.</li>
+</ol>
+<p>Un conseil souvent négligé : un fichier EPG très lourd peut ralentir le démarrage du lecteur, en particulier sur un ordinateur ancien. Si votre fournisseur propose un guide limité à certains pays ou à moins de jours, préférez cette version allégée.</p>
+
+<h2>Favoris, groupes et chaînes masquées : construire sa propre grille</h2>
+<p>Une fois l'EPG en place, il reste à faire le tri. Les listes complètes rassemblent souvent des chaînes de nombreux pays, des doublons en plusieurs qualités et des catégories que vous n'ouvrirez jamais.</p>
+<h3>Créer des favoris utiles</h3>
+<p>Limitez-vous aux chaînes que vous regardez vraiment. Une liste de favoris courte se parcourt au clavier en quelques secondes, alors qu'une liste trop chargée finit par ressembler à la liste d'origine. Pensez aussi à garder <em>une seule version</em> de chaque chaîne, celle dont la qualité correspond à votre écran et à votre connexion.</p>
+<h3>Réorganiser par usage plutôt que par pays</h3>
+<p>L'attribut <em>group-title</em> du fournisseur classe souvent par pays ou par bouquet. Rien ne vous empêche de créer vos propres groupes : « Info », « Sport du week-end », « Enfants », « Films ». Cette logique d'usage est bien plus pratique au quotidien.</p>
+<h3>Masquer plutôt que supprimer</h3>
+<p>Quand le lecteur le permet, masquez les catégories inutiles au lieu de modifier le fichier source. Lors de la prochaine mise à jour de la liste par le fournisseur, vos réglages seront conservés et vous ne perdrez pas les nouvelles chaînes ajoutées.</p>
+<p>Tout cela suppose une liste propre et des identifiants EPG cohérents dès le départ. Avant de choisir un service, renseignez-vous sur la qualité des listes et des guides fournis. Une plateforme comme <a href="https://alphaiptv8k.site">alphaiptv8k.site</a> détaille son offre et peut servir de point de comparaison pour savoir quoi attendre d'un abonnement bien structuré.</p>
+
+<h2>Sauvegarder et synchroniser sa configuration</h2>
+<p>Après avoir passé du temps à trier vos chaînes, ne prenez pas le risque de tout perdre lors d'une réinstallation. Kodi stocke ses réglages dans son dossier <em>userdata</em>, que vous pouvez copier sur un disque externe ou dans un service de stockage en ligne. D'autres lecteurs proposent un export des favoris ou de la configuration : utilisez-le dès que votre grille vous convient.</p>
+<p>Si vous utilisez à la fois un PC et un Mac, choisir le même lecteur multiplateforme sur les deux machines simplifie beaucoup les choses. Vous retrouverez la même logique de menus et pourrez transférer vos fichiers de configuration sans tout refaire.</p>
+
+<h2>En résumé</h2>
+<p>Un lecteur IPTV agréable sur ordinateur ne dépend pas seulement de la qualité des flux. Il repose sur une liste M3U propre, un EPG correctement relié grâce aux identifiants <em>tvg-id</em>, et une grille personnelle construite autour de vos habitudes. Prenez le temps de choisir un logiciel qui accepte un guide externe et des groupes personnalisés, réglez le décalage horaire, puis sauvegardez le résultat. Une heure de configuration vous fera gagner beaucoup de temps de navigation par la suite.</p>
+  </article>
+  <footer>Published 2026-12-31</footer>
+</body>
+</html>

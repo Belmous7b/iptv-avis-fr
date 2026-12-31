@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chaîne IPTV « 4K » : comment vérifier sa vraie résolution en 5 minutes</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #333; max-width: 800px; margin: 0 auto; padding: 2rem 1rem; }
+    h1 { font-size: 2rem; margin-bottom: 1rem; color: #1a1a2e; }
+    h2 { font-size: 1.4rem; margin-top: 2rem; margin-bottom: 0.5rem; color: #1a1a2e; }
+    p { margin-bottom: 1rem; }
+    ul, ol { margin: 1rem 0 1rem 2rem; }
+    a { color: #0066cc; }
+    .back { margin-bottom: 2rem; }
+    .back a { color: #666; font-size: 0.9rem; }
+    footer { margin-top: 3rem; color: #999; font-size: 0.85rem; border-top: 1px solid #eee; padding-top: 1rem; }
+  </style>
+</head>
+<body>
+  <div class="back"><a href="/">&larr; Back to blog</a></div>
+  <article>
+    <h1>Chaîne IPTV « 4K » : comment vérifier sa vraie résolution en 5 minutes</h1>
+    <p>Dans une liste de chaînes, l'étiquette « 4K », « UHD » ou « FHD » rassure. Pourtant, cette mention n'est qu'un nom choisi par celui qui a créé la liste : rien n'oblige le flux à correspondre à ce qu'elle promet. Bonne nouvelle, vous n'avez besoin ni de matériel spécial ni de connaissances pointues pour savoir ce que vous regardez vraiment. Ce guide vous montre comment lire les informations techniques d'un flux et comment interpréter ce que vous y trouvez.</p>
+
+<h2>Pourquoi l'étiquette d'une chaîne ne suffit pas</h2>
+<p>Un flux IPTV se définit par plusieurs caractéristiques à la fois : sa <strong>résolution</strong> (le nombre de pixels), son <strong>codec</strong> (la façon dont l'image est compressée), son <strong>débit</strong> (la quantité de données envoyée chaque seconde) et sa <strong>fréquence d'images</strong>. L'étiquette affichée dans la liste n'en décrit qu'une seule, et parfois même pas correctement.</p>
+<p>Le cas le plus courant, c'est la <em>fausse UHD</em> : une source HD est agrandie (on dit « upscalée ») en 3840 × 2160 avant d'être diffusée. Techniquement, le flux est bien en 4K, mais il ne contient pas plus de détails que la version HD. Et il consomme beaucoup plus de bande passante pour rien. Autre situation fréquente : une vraie source 4K compressée à un débit trop faible, avec pour résultat une image pleine de blocs dans les scènes rapides.</p>
+
+<h2>Afficher les informations du flux selon votre lecteur</h2>
+<p>La plupart des lecteurs donnent accès aux données techniques du flux en cours. Voici où les trouver dans les applications les plus utilisées.</p>
+<h3>VLC (ordinateur)</h3>
+<ol>
+<li>Lancez la chaîne à analyser.</li>
+<li>Ouvrez le menu <strong>Outils</strong>, puis <strong>Informations sur le codec</strong> (raccourci Ctrl+J sous Windows).</li>
+<li>Dans l'onglet <em>Codec</em>, regardez la ligne « Résolution vidéo » et le nom du codec (H.264, HEVC…).</li>
+<li>Dans l'onglet <em>Statistiques</em>, le débit d'entrée vous indique combien de données arrivent réellement.</li>
+</ol>
+<h3>Kodi</h3>
+<p>Pendant la lecture, appuyez sur la touche <strong>O</strong> du clavier, ou utilisez l'option d'informations du lecteur sur une télécommande. Un panneau apparaît avec la résolution, le codec vidéo et la fréquence d'images.</p>
+<h3>TiviMate, IPTV Smarters et applications similaires</h3>
+<p>Ces applications affichent souvent un petit badge (SD, HD, FHD, 4K) basé sur la résolution détectée, et non sur le nom de la chaîne. Dans TiviMate, l'option d'informations sur le flux, accessible depuis le menu de lecture, donne aussi le codec et la fréquence d'images. Les menus changent d'une version à l'autre : si vous ne trouvez pas l'option, cherchez une entrée appelée « Infos », « Statistiques » ou « Stream info ».</p>
+
+<h2>Lire les chiffres sans se tromper</h2>
+<p>Une fois le panneau d'informations ouvert, voici comment comprendre ce qu'il affiche.</p>
+<ul>
+<li><strong>720 × 576 ou moins</strong> : c'est de la définition standard (SD), le format historique de la télévision en Europe.</li>
+<li><strong>1280 × 720</strong> : HD 720p, encore très utilisée par les chaînes sportives parce qu'elle gère bien le mouvement.</li>
+<li><strong>1920 × 1080</strong> : Full HD, le standard actuel de la plupart des chaînes.</li>
+<li><strong>3840 × 2160</strong> : Ultra HD, souvent appelée « 4K » dans le monde de la télévision.</li>
+</ul>
+<p>Le codec compte aussi. Le <strong>HEVC (H.265)</strong> compresse plus efficacement que le <strong>H.264</strong> : à qualité égale, il demande moins de débit. C'est pourquoi les vrais flux 4K utilisent presque toujours le HEVC, et parfois l'AV1. Un flux annoncé en 3840 × 2160 mais encodé en H.264 avec un débit modeste doit vous mettre la puce à l'oreille.</p>
+<p>Enfin, regardez la fréquence d'images. Pour le sport, un flux à 50 images par seconde paraît nettement plus fluide qu'un flux à 25. C'est un critère que l'étiquette « 4K » ne mentionne jamais, alors qu'il compte souvent davantage pour le confort de visionnage.</p>
+
+<h2>Repérer une fausse 4K à l'œil nu</h2>
+<p>Les chiffres ne disent pas tout : une résolution de 3840 × 2160 ne prouve pas que l'image contient vraiment ce niveau de détail. Pour en avoir le cœur net, quelques observations simples suffisent.</p>
+<ul>
+<li><strong>Les textures fines</strong> : herbe d'un terrain, cheveux, tissus. En vraie UHD, on distingue des détails ; en fausse UHD, ces zones restent lisses, comme passées au pinceau.</li>
+<li><strong>Les incrustations à l'écran</strong> : logos, scores, bandeaux. Si leurs bords sont flous ou baveux, la source a probablement été agrandie.</li>
+<li><strong>La comparaison directe</strong> : passez de la version « 4K » à la version « FHD » de la même chaîne, au même moment. Si vous ne voyez aucune différence à une distance normale, la première n'apporte rien.</li>
+<li><strong>Les scènes rapides</strong> : des carrés qui apparaissent lors des mouvements de caméra trahissent un débit insuffisant, quelle que soit la résolution affichée.</li>
+</ul>
+<p>Tenez compte aussi de votre téléviseur : beaucoup d'écrans 4K agrandissent eux-mêmes les images HD, et le font plutôt bien. C'est justement pour ça que la comparaison côte à côte est plus fiable qu'une impression générale.</p>
+
+<h2>Faire de ce test un critère de choix</h2>
+<p>Ce petit contrôle est particulièrement utile pendant une période d'essai. Plutôt que de vous fier au nombre de chaînes « 4K » mis en avant, prenez trois ou quatre chaînes que vous regardez vraiment, ouvrez leurs informations techniques et comparez-les aux promesses de l'offre. Un service qui propose moins de chaînes UHD mais de vrais flux HEVC bien encodés vaut mieux qu'un catalogue rempli de fausse 4K.</p>
+<p>Certains fournisseurs, comme <a href="https://trexiptv8k.site">T-Rex IPTV 8K</a>, permettent de tester leur service avant de s'engager : c'est le bon moment pour faire ces vérifications chaîne par chaîne, sur votre propre écran et avec votre propre connexion. Notez ce que vous observez (résolution, codec, fluidité), et vous aurez une base solide pour décider.</p>
+<p>Pensez aussi à faire le test à différents moments de la journée. Un flux impeccable un mardi après-midi peut se comporter autrement un soir de grand match, quand les serveurs sont très sollicités.</p>
+
+<h2>En résumé</h2>
+<p>Vérifier la qualité réelle d'une chaîne IPTV ne prend que quelques minutes : ouvrez le panneau d'informations de votre lecteur, lisez la résolution, le codec et la fréquence d'images, puis confirmez à l'œil sur des détails fins et des scènes rapides. Vous saurez alors si la mention « 4K » correspond à un vrai gain d'image ou à une simple étiquette. Ce réflexe vous évitera de payer pour une qualité que vous ne voyez pas, et vous aidera à garder les flux qui conviennent le mieux à votre écran et à votre connexion.</p>
+  </article>
+  <footer>Published 2026-12-31</footer>
+</body>
+</html>

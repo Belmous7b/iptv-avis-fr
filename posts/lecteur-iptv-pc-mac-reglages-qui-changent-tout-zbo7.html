@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lecteur IPTV sur PC et Mac : les réglages qui changent tout</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #333; max-width: 800px; margin: 0 auto; padding: 2rem 1rem; }
+    h1 { font-size: 2rem; margin-bottom: 1rem; color: #1a1a2e; }
+    h2 { font-size: 1.4rem; margin-top: 2rem; margin-bottom: 0.5rem; color: #1a1a2e; }
+    p { margin-bottom: 1rem; }
+    ul, ol { margin: 1rem 0 1rem 2rem; }
+    a { color: #0066cc; }
+    .back { margin-bottom: 2rem; }
+    .back a { color: #666; font-size: 0.9rem; }
+    footer { margin-top: 3rem; color: #999; font-size: 0.85rem; border-top: 1px solid #eee; padding-top: 1rem; }
+  </style>
+</head>
+<body>
+  <div class="back"><a href="/">&larr; Back to blog</a></div>
+  <article>
+    <h1>Lecteur IPTV sur PC et Mac : les réglages qui changent tout</h1>
+    <p>Installer un lecteur IPTV sur son ordinateur prend quelques minutes. Pourtant, beaucoup s'arrêtent au premier lancement et gardent les réglages d'origine. Ils se plaignent ensuite de coupures, de ventilateurs bruyants ou d'un son décalé. Ce guide ne compare pas les logiciels : il explique <strong>comment régler celui que vous utilisez déjà</strong>, qu'il s'agisse de VLC, mpv, IINA ou Kodi, sous Windows comme sous macOS.</p>
+
+<h2>Mémoire tampon : le réglage contre les coupures</h2>
+<p>Un flux IPTV arrive en continu par le réseau. Si la connexion faiblit une seconde et que le lecteur n'a rien en réserve, l'image se fige. La mémoire tampon (le <em>cache</em>) sert justement de réserve. Plus elle est grande, mieux le lecteur absorbe les variations du réseau. En contrepartie, le zapping devient un peu plus lent.</p>
+<h3>Dans VLC</h3>
+<ol>
+<li>Ouvrez <strong>Outils &gt; Préférences</strong> (ou <strong>VLC &gt; Réglages</strong> sur Mac).</li>
+<li>En bas à gauche, cochez <strong>Tout</strong> pour afficher les paramètres avancés.</li>
+<li>Allez dans <strong>Entrée / Codecs</strong> et repérez <strong>Mise en cache du réseau (ms)</strong>.</li>
+<li>Augmentez progressivement cette valeur, testez, puis ajustez.</li>
+</ol>
+<p>Avancez par petites étapes. Une valeur trop haute ne fait pas de mal, mais elle allonge l'attente à chaque changement de chaîne.</p>
+<h3>Dans mpv et IINA</h3>
+<p>mpv gère son cache avec des options comme <code>cache=yes</code> et <code>demuxer-readahead-secs</code>, à placer dans le fichier <code>mpv.conf</code>. IINA, construit sur mpv, propose ces options dans ses préférences, à l'onglet <strong>Réseau</strong>. Avantage pour les utilisateurs de Mac : vous profitez du moteur de mpv avec une interface native.</p>
+
+<h2>Décodage matériel : moins de chauffe, plus de fluidité</h2>
+<p>Par défaut, certains lecteurs décodent la vidéo avec le processeur. Sur un portable, ou avec des flux en HEVC (H.265), le processeur peut vite saturer : images saccadées, ventilateur à fond, batterie qui fond. Le <strong>décodage matériel</strong> confie ce travail à la puce graphique, conçue pour ça.</p>
+<ul>
+<li><strong>VLC</strong> : dans <em>Entrée / Codecs</em>, réglez <em>Décodage matériel</em> sur Automatique. Sous Windows, vous pouvez aussi choisir explicitement DirectX (D3D11).</li>
+<li><strong>mpv</strong> : ajoutez <code>hwdec=auto-safe</code> dans <code>mpv.conf</code>.</li>
+<li><strong>IINA</strong> : l'option se trouve dans l'onglet <em>Codec</em> et utilise VideoToolbox, le moteur d'Apple.</li>
+<li><strong>Kodi</strong> : dans <em>Paramètres &gt; Lecteur &gt; Vidéos</em>, activez l'accélération matérielle proposée pour votre système.</li>
+</ul>
+<p>Un conseil : si vous voyez des artefacts verts ou des blocs colorés après l'activation, revenez au décodage logiciel pour cette chaîne. Certains pilotes graphiques anciens supportent mal certains formats.</p>
+
+<h2>Guide des programmes et liste de chaînes : la bonne organisation</h2>
+<p>Un lecteur bien réglé ne sert pas à grand-chose si vous perdez dix minutes à chercher une chaîne. Voilà où les logiciels se distinguent vraiment.</p>
+<p><strong>Kodi</strong>, avec l'extension <em>PVR IPTV Simple Client</em>, est sans doute le plus complet sur ordinateur. Il accepte une liste M3U et un guide électronique au format XMLTV. Vous obtenez une vraie grille de programmes, des groupes de chaînes et des favoris. Pour que le guide s'affiche, les identifiants de la liste (<code>tvg-id</code>) doivent correspondre à ceux du fichier XMLTV. Si une chaîne n'a pas de programme, c'est souvent la cause.</p>
+<p>VLC et mpv lisent les listes M3U sans difficulté, mais n'affichent pas de grille EPG. Pour s'y retrouver avec eux, le plus simple est de créer une liste M3U réduite avec vos chaînes préférées. Un éditeur de texte suffit : chaque entrée tient sur deux lignes, une ligne <code>#EXTINF</code> puis l'URL du flux.</p>
+<p>Côté fournisseur, choisissez un service qui fournit une liste propre et un guide à jour. Ça vous épargne beaucoup de bricolage. Un service comme <a href="https://orcaiptv4k.site">Orca IPTV 4K</a> fournit ses identifiants dans les formats habituels (M3U et Xtream Codes), ce qui simplifie la configuration dans Kodi comme dans les lecteurs plus légers.</p>
+
+<h2>Son, sous-titres et raccourcis : le confort au quotidien</h2>
+<h3>Corriger un décalage audio</h3>
+<p>Le son en avance ou en retard sur l'image est fréquent, surtout avec une barre de son ou un casque Bluetooth. Dans VLC, les touches <strong>J</strong> et <strong>K</strong> décalent l'audio par petits pas. Dans mpv, ce sont <strong>Ctrl + plus</strong> et <strong>Ctrl + moins</strong>. Le réglage ne s'applique en général qu'à la session en cours. Si le décalage revient toujours, cherchez sa cause du côté de la sortie audio plutôt que du flux.</p>
+<h3>Choisir la piste audio et les sous-titres</h3>
+<p>Beaucoup de chaînes proposent plusieurs langues ou une piste en audiodescription. Dans VLC, la touche <strong>B</strong> fait défiler les pistes audio et <strong>V</strong> les sous-titres. mpv utilise <strong>#</strong> et <strong>j</strong>. Dans IINA, un clic sur l'icône des pistes affiche tout le menu.</p>
+<h3>Les raccourcis à retenir</h3>
+<ul>
+<li><strong>F</strong> : plein écran (VLC, mpv, IINA).</li>
+<li><strong>Espace</strong> : pause, utile pour laisser le tampon se remplir sur une chaîne capricieuse.</li>
+<li><strong>I</strong> dans mpv : affiche les statistiques du flux (codec, résolution, images perdues), idéal pour diagnostiquer une saccade.</li>
+</ul>
+
+<h2>Une méthode simple pour diagnostiquer</h2>
+<p>Quand une chaîne pose problème, avancez par élimination plutôt que de tout changer d'un coup :</p>
+<ol>
+<li>Testez la même chaîne dans un autre lecteur. Si le problème disparaît, c'est un réglage du premier lecteur.</li>
+<li>Testez une autre chaîne dans le même lecteur. Si tout va bien, le souci vient sans doute de la source.</li>
+<li>Passez en connexion filaire si vous êtes en Wi-Fi : c'est souvent la correction la plus efficace.</li>
+<li>Ne modifiez qu'un réglage à la fois (tampon, puis décodage) pour savoir lequel a fait la différence.</li>
+</ol>
+
+<h2>Conclusion</h2>
+<p>Sur ordinateur, le choix du lecteur compte moins que la façon dont on le règle. Une mémoire tampon adaptée, le décodage matériel activé et une liste de chaînes bien organisée suffisent souvent à rendre l'expérience nettement plus agréable, sur un vieux PC portable comme sur un Mac récent. Prenez un quart d'heure pour faire ces réglages une fois pour toutes : vous gagnerez en fluidité à chaque soirée devant l'écran.</p>
+  </article>
+  <footer>Published 2026-12-31</footer>
+</body>
+</html>

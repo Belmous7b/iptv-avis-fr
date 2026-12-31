@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Codes IPTV : M3U, Xtream ou portail MAC, quel format choisir ?</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #333; max-width: 800px; margin: 0 auto; padding: 2rem 1rem; }
+    h1 { font-size: 2rem; margin-bottom: 1rem; color: #1a1a2e; }
+    h2 { font-size: 1.4rem; margin-top: 2rem; margin-bottom: 0.5rem; color: #1a1a2e; }
+    p { margin-bottom: 1rem; }
+    ul, ol { margin: 1rem 0 1rem 2rem; }
+    a { color: #0066cc; }
+    .back { margin-bottom: 2rem; }
+    .back a { color: #666; font-size: 0.9rem; }
+    footer { margin-top: 3rem; color: #999; font-size: 0.85rem; border-top: 1px solid #eee; padding-top: 1rem; }
+  </style>
+</head>
+<body>
+  <div class="back"><a href="/">&larr; Back to blog</a></div>
+  <article>
+    <h1>Codes IPTV : M3U, Xtream ou portail MAC, quel format choisir ?</h1>
+    <p>Vous venez de recevoir votre accès IPTV par e-mail. Il contient une longue URL, trois champs nommés « serveur », « utilisateur » et « mot de passe », et parfois une adresse de portail. On parle de « codes IPTV » pour tout cela, mais ce sont en réalité <strong>trois façons différentes de vous connecter au même service</strong>. Savoir les reconnaître vous évite des erreurs de saisie, et vous aide à choisir la méthode la mieux adaptée à votre écran.</p>
+
+<h2>Un même abonnement, plusieurs portes d'entrée</h2>
+<p>Un fournisseur IPTV diffuse ses chaînes et ses vidéos depuis un serveur. Pour lire ce contenu, votre application doit savoir deux choses : <em>où</em> se trouve le serveur et <em>qui</em> vous êtes. Les codes servent justement à transmettre ces deux informations.</p>
+<p>Selon le logiciel utilisé, cette transmission prend une forme différente. Les trois plus courantes sont la liste M3U, l'API Xtream Codes et le portail MAC (aussi appelé Stalker). Aucune n'est meilleure dans l'absolu : tout dépend de votre appareil et de votre façon de regarder la télévision.</p>
+
+<h2>Le lien M3U : une liste de lecture tout-en-un</h2>
+<p>Le format M3U est le plus ancien et le plus universel. À l'origine, c'est un simple fichier texte qui énumère des adresses de flux, une par ligne, accompagnées d'informations comme le nom de la chaîne, son logo ou son groupe (Sport, Info, Cinéma…).</p>
+<p>La plupart des fournisseurs le livrent sous forme d'URL qui ressemble à ceci : <code>http://serveur:port/get.php?username=XXX&amp;password=YYY&amp;type=m3u_plus</code>. Vous remarquerez que vos identifiants sont déjà inclus dans le lien. C'est pratique, mais cela signifie aussi que quiconque récupère cette URL accède à votre abonnement.</p>
+<h3>Ses avantages</h3>
+<ul>
+<li>Compatible avec presque tous les lecteurs, y compris VLC ou Kodi.</li>
+<li>Un seul élément à copier-coller.</li>
+<li>Possibilité de télécharger le fichier et de le modifier pour trier ses chaînes.</li>
+</ul>
+<h3>Ses limites</h3>
+<ul>
+<li>La liste est chargée en bloc : avec un gros catalogue, l'ouverture peut être lente.</li>
+<li>Le guide des programmes (EPG) doit souvent être ajouté séparément via une seconde URL au format XMLTV.</li>
+<li>Les films et séries apparaissent parfois mélangés aux chaînes, sans fiches détaillées.</li>
+</ul>
+
+<h2>Les identifiants Xtream : la méthode la plus confortable</h2>
+<p>Le format Xtream Codes découpe les informations en trois champs : <strong>l'URL du serveur</strong> (avec son port), <strong>le nom d'utilisateur</strong> et <strong>le mot de passe</strong>. Au lieu de télécharger une liste figée, l'application interroge le serveur au fur et à mesure grâce à une API.</p>
+<p>Résultat : l'interface affiche séparément le direct, les films et les séries, récupère automatiquement le guide des programmes et indique souvent la date d'expiration de l'abonnement ainsi que le nombre de connexions autorisées. Des applications comme IPTV Smarters, TiviMate ou XCIPTV exploitent très bien ce format.</p>
+<p>Petit conseil de saisie : l'URL du serveur s'écrit <em>sans</em> « get.php » ni paramètres. Si votre fournisseur ne vous a donné qu'un lien M3U, vous pouvez en extraire les trois éléments vous-même : la partie avant « /get.php » correspond au serveur, la valeur après « username= » à l'utilisateur, et celle après « password= » au mot de passe.</p>
+
+<h2>Le portail MAC : l'accès lié à votre appareil</h2>
+<p>Le troisième format fonctionne différemment. Ici, pas de mot de passe : c'est l'<strong>adresse MAC</strong> de votre boîtier ou de votre application qui sert d'identifiant. Vous communiquez cette adresse au fournisseur, qui l'enregistre sur son serveur, puis vous saisissez l'URL du portail dans votre appareil.</p>
+<p>Ce système vient des boîtiers MAG, dont les adresses commencent généralement par 00:1A:79. Des applications comme Stalker Player ou certaines apps pour téléviseurs connectés l'émulent aujourd'hui.</p>
+<ul>
+<li><strong>Point fort</strong> : l'accès est attaché à un appareil précis, donc difficile à partager par erreur.</li>
+<li><strong>Point faible</strong> : si vous changez de boîtier ou réinstallez l'application, la nouvelle adresse MAC doit être déclarée de nouveau auprès du fournisseur.</li>
+</ul>
+
+<h2>Quel format choisir selon votre équipement ?</h2>
+<p>Voici une grille simple pour vous orienter :</p>
+<ol>
+<li><strong>Fire TV Stick, box Android, smartphone</strong> : privilégiez Xtream. Les applications y sont nombreuses et l'expérience est la plus fluide.</li>
+<li><strong>Ordinateur avec VLC ou Kodi</strong> : le lien M3U suffit largement, surtout si vous regardez surtout le direct.</li>
+<li><strong>Boîtier MAG ou application de type Stalker</strong> : le portail MAC est la seule option réellement adaptée.</li>
+<li><strong>Smart TV Samsung ou LG</strong> : tout dépend de l'application installée. Certaines n'acceptent que le M3U, d'autres gèrent Xtream ou le portail MAC. Vérifiez avant de demander vos accès.</li>
+</ol>
+<p>Un bon fournisseur doit pouvoir vous remettre plusieurs formats pour un même abonnement, sans surcoût. C'est un critère utile pour comparer les offres : un service comme <a href="https://iptvpremiumpro.site">IPTV Premium Pro</a> indique clairement les formats de connexion pris en charge, ce qui permet de passer d'un appareil à l'autre sans repartir de zéro.</p>
+<h3>Les erreurs de saisie les plus fréquentes</h3>
+<ul>
+<li>Oublier le port (le nombre après les deux-points) dans l'URL du serveur.</li>
+<li>Confondre « http » et « https » : utilisez exactement le protocole fourni.</li>
+<li>Ajouter un espace invisible en copiant-collant le mot de passe.</li>
+<li>Ne pas respecter les majuscules : les identifiants sont généralement sensibles à la casse.</li>
+</ul>
+<p>Enfin, gardez en tête que les codes ne rendent pas un service légal : assurez-vous que votre fournisseur dispose des droits de diffusion des contenus proposés.</p>
+
+<h2>En résumé</h2>
+<p>Derrière l'expression « codes IPTV » se cachent trois mécanismes distincts. Le <strong>M3U</strong> mise sur la compatibilité, le <strong>Xtream</strong> sur le confort et l'organisation du catalogue, le <strong>portail MAC</strong> sur l'attachement à un appareil précis. En identifiant le format reçu et celui que votre application attend, vous gagnez du temps à l'installation et vous évitez la plupart des messages d'erreur. Et si votre lecteur n'accepte pas le format fourni, n'hésitez pas à en demander un autre à votre fournisseur : c'est souvent la solution la plus rapide.</p>
+  </article>
+  <footer>Published 2026-12-31</footer>
+</body>
+</html>

@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chaîne IPTV étiquetée 4K : comment vérifier sa vraie qualité d'image</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #333; max-width: 800px; margin: 0 auto; padding: 2rem 1rem; }
+    h1 { font-size: 2rem; margin-bottom: 1rem; color: #1a1a2e; }
+    h2 { font-size: 1.4rem; margin-top: 2rem; margin-bottom: 0.5rem; color: #1a1a2e; }
+    p { margin-bottom: 1rem; }
+    ul, ol { margin: 1rem 0 1rem 2rem; }
+    a { color: #0066cc; }
+    .back { margin-bottom: 2rem; }
+    .back a { color: #666; font-size: 0.9rem; }
+    footer { margin-top: 3rem; color: #999; font-size: 0.85rem; border-top: 1px solid #eee; padding-top: 1rem; }
+  </style>
+</head>
+<body>
+  <div class="back"><a href="/">&larr; Back to blog</a></div>
+  <article>
+    <h1>Chaîne IPTV étiquetée 4K : comment vérifier sa vraie qualité d'image</h1>
+    <p>Dans une liste de chaînes IPTV, les mentions <strong>SD</strong>, <strong>HD</strong>, <strong>FHD</strong> ou <strong>4K</strong> sont souvent ajoutées au nom de la chaîne. Elles indiquent une intention, pas une garantie. Une chaîne présentée comme 4K peut très bien être une source HD agrandie, puis réencodée. Sur un grand écran, la différence se voit. Ce guide explique comment vérifier ce que vous recevez vraiment, avec les outils de votre lecteur et avec quelques tests visuels simples.</p>
+
+<h2>Pourquoi l'étiquette ne suffit pas</h2>
+<p>Le nom d'une chaîne dans une playlist M3U est un simple texte. N'importe qui peut écrire « 4K » à côté, et rien ne contrôle ce que contient réellement le flux. Il existe plusieurs cas fréquents :</p>
+<ul>
+<li><strong>La vraie UHD</strong> : le programme est produit et diffusé en 3840 × 2160 pixels, en général compressé en HEVC (H.265).</li>
+<li><strong>La 4K agrandie</strong> : la source est en 1080p ou en 720p, puis elle est agrandie en 2160p avant d'être envoyée. La résolution affichée est bien celle de la 4K, mais il n'y a pas plus de détails que dans la source.</li>
+<li><strong>La HD appelée 4K</strong> : le flux reste en 1080p, seul le nom change.</li>
+<li><strong>Le repli automatique</strong> : certains flux adaptatifs baissent la qualité quand la connexion faiblit. Vous pouvez donc commencer en UHD et terminer en HD sans rien remarquer.</li>
+</ul>
+<p>Dans les trois derniers cas, votre téléviseur affiche une image sans problème. Mais vous ne regardez pas de la 4K au sens où on l'entend.</p>
+
+<h2>Lire la fiche technique du flux dans votre lecteur</h2>
+<p>La première vérification est aussi la plus fiable : demander au lecteur ce qu'il décode. La plupart des applications IPTV sérieuses affichent ces informations.</p>
+<h3>Sur ordinateur avec VLC</h3>
+<ol>
+<li>Lancez la chaîne et attendez quelques secondes que la lecture se stabilise.</li>
+<li>Ouvrez le menu <em>Outils</em>, puis <em>Informations sur le média</em>.</li>
+<li>Dans l'onglet <em>Codec</em>, regardez la piste vidéo : vous y trouverez le codec, la résolution et la fréquence d'images.</li>
+<li>L'onglet <em>Statistiques</em> montre le débit d'entrée en temps réel.</li>
+</ol>
+<h3>Sur Kodi, Android TV et boîtiers</h3>
+<p>Sur Kodi, la touche <strong>O</strong> d'un clavier, ou l'option d'informations du lecteur, affiche les détails techniques de la vidéo en cours. Beaucoup d'applications IPTV pour Android TV ou Fire TV ont un panneau « Infos » ou « Statistiques » dans le menu de lecture. Certains téléviseurs affichent aussi la résolution reçue quand on appuie sur la touche d'informations de la télécommande.</p>
+<h3>Les valeurs à repérer</h3>
+<ul>
+<li><strong>Résolution</strong> : 720 × 576 correspond à la SD européenne, 1280 × 720 et 1920 × 1080 à la HD, 3840 × 2160 à l'UHD.</li>
+<li><strong>Codec</strong> : une vraie chaîne UHD utilise presque toujours HEVC, parfois AV1. Une « 4K » en H.264 doit vous alerter, même si ce n'est pas une preuve à elle seule.</li>
+<li><strong>Fréquence d'images</strong> : 25 ou 50 images par seconde en Europe. Pour le sport, le 50 i/s compte autant que la résolution.</li>
+<li><strong>Débit</strong> : un flux UHD très léger est peu probable. Si le débit ressemble à celui des chaînes HD de la même liste, la source est sans doute en HD.</li>
+</ul>
+
+<h2>Les tests visuels qui trahissent une fausse 4K</h2>
+<p>Une fiche technique peut afficher 2160p alors que l'image a été agrandie. Pour le vérifier, il faut regarder l'image elle-même. Installez-vous à une distance normale devant un écran 4K et observez ces éléments :</p>
+<ul>
+<li><strong>Les textures fines</strong> : pelouse d'un stade, cheveux, tissus, feuillage. En vraie UHD, on distingue le détail. Une image agrandie paraît lisse, presque peinte.</li>
+<li><strong>Les petits textes</strong> : tableaux de score, bandeaux d'information, génériques. Des bords légèrement baveux ou entourés d'un halo trahissent un agrandissement.</li>
+<li><strong>Les mouvements rapides</strong> : lors d'un panoramique, une compression trop forte crée des blocs ou du flou. C'est un signe de débit insuffisant, quelle que soit la résolution annoncée.</li>
+<li><strong>Les scènes sombres et les dégradés</strong> : un ciel ou un fond noir découpé en bandes visibles montre un encodage trop compressé.</li>
+</ul>
+<p>La méthode la plus parlante reste la comparaison. Si votre liste propose la même chaîne en version HD et en version 4K, passez de l'une à l'autre sur une même séquence. Si vous ne voyez aucune différence de détail, la version 4K n'apporte probablement rien de plus.</p>
+
+<h2>Éliminer les causes qui viennent de chez vous</h2>
+<p>Avant d'accuser le flux, vérifiez votre propre installation. Une vraie source UHD peut paraître médiocre à cause de l'équipement :</p>
+<ol>
+<li><strong>Le boîtier ou l'application</strong> : certains appareils d'entrée de gamme ne décodent pas le HEVC 4K de façon matérielle et réduisent la résolution.</li>
+<li><strong>Le câble HDMI et le port</strong> : sur certains téléviseurs, seuls quelques ports HDMI acceptent le signal UHD complet, et il faut parfois activer une option d'« HDMI amélioré » dans les réglages.</li>
+<li><strong>La connexion</strong> : en Wi-Fi saturé, un lecteur adaptatif passe discrètement en qualité inférieure. Un test en Ethernet permet de trancher.</li>
+<li><strong>Les traitements du téléviseur</strong> : réduction de bruit poussée ou lissage de mouvement trop fort peuvent effacer les détails fins. Le mode image « Cinéma » ou « Filmmaker » est un bon point de départ neutre.</li>
+</ol>
+<p>Une fois ces points écartés, ce que vous observez reflète vraiment la qualité du flux reçu.</p>
+
+<h2>Choisir un service qui annonce clairement ses flux</h2>
+<p>Vérifier chaque chaîne prend du temps. Il est donc utile de se tourner vers des fournisseurs qui expliquent clairement leurs niveaux de qualité, qui proposent un essai pour tester sur votre propre matériel et qui ne mettent pas « 4K » partout sans raison. Pour vous faire une idée, les guides publiés par le <a href="https://streamflixiptv.site/blog">blog StreamFlix IPTV sur la qualité de streaming</a> détaillent les réglages et les critères à examiner avant de vous engager.</p>
+<p>Pendant la période d'essai, refaites les vérifications décrites plus haut sur les chaînes qui comptent pour vous : sport, films, documentaires. Ce sont elles qui profitent le plus de la vraie UHD.</p>
+
+<h2>Conclusion</h2>
+<p>La mention « 4K » dans une liste IPTV est une promesse à vérifier. En combinant la fiche technique du lecteur (résolution, codec, fréquence d'images, débit) avec quelques tests visuels sur les textures et les textes, vous savez en quelques minutes si une chaîne est en vraie UHD, agrandie ou simplement en HD. Vous pouvez ensuite choisir vos chaînes et votre service en connaissance de cause, plutôt que de vous fier au nom.</p>
+  </article>
+  <footer>Published 2027-01-01</footer>
+</body>
+</html>

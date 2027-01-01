@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IPTV sur Android TV : les réglages système qui changent tout</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #333; max-width: 800px; margin: 0 auto; padding: 2rem 1rem; }
+    h1 { font-size: 2rem; margin-bottom: 1rem; color: #1a1a2e; }
+    h2 { font-size: 1.4rem; margin-top: 2rem; margin-bottom: 0.5rem; color: #1a1a2e; }
+    p { margin-bottom: 1rem; }
+    ul, ol { margin: 1rem 0 1rem 2rem; }
+    a { color: #0066cc; }
+    .back { margin-bottom: 2rem; }
+    .back a { color: #666; font-size: 0.9rem; }
+    footer { margin-top: 3rem; color: #999; font-size: 0.85rem; border-top: 1px solid #eee; padding-top: 1rem; }
+  </style>
+</head>
+<body>
+  <div class="back"><a href="/">&larr; Back to blog</a></div>
+  <article>
+    <h1>IPTV sur Android TV : les réglages système qui changent tout</h1>
+    <p>Votre téléviseur ou votre box fonctionne sous Android TV ou Google TV, votre lecteur IPTV est installé, mais l'image saccade sur les matchs, le son arrive avec un léger décalage et les menus mettent du temps à répondre. Le plus souvent, l'application n'y est pour rien. Android TV propose une série de réglages système peu connus qui influencent directement la lecture des flux. Ce guide les passe en revue, du plus important au plus discret.</p>
+
+<h2>Téléviseur Android intégré ou box externe : savoir ce que vous avez</h2>
+<p>Avant de toucher aux paramètres, identifiez votre matériel. Les téléviseurs avec Android TV ou Google TV intégré (Sony, TCL, Hisense, Philips selon les modèles) utilisent souvent une puce modeste : elle gère bien l'image, mais dispose de peu de mémoire vive pour les applications. Les box externes (Nvidia Shield, Chromecast avec Google TV, Google TV Streamer, box Android de marques diverses) offrent des performances très variables selon leur processeur.</p>
+<p>Pour connaître votre version, ouvrez <strong>Paramètres &gt; Système &gt; À propos</strong>. Vous y trouverez la version d'Android TV et la quantité de stockage disponible. Cette information compte : certains réglages décrits ci-dessous n'existent qu'à partir de versions récentes, et leur emplacement varie selon le fabricant.</p>
+
+<h2>Image : résolution et fréquence d'images</h2>
+<h3>Forcer la bonne résolution de sortie</h3>
+<p>Sur une box externe, le menu <strong>Affichage et son &gt; Résolution</strong> permet de choisir la sortie HDMI. Le mode automatique convient dans la plupart des cas, mais certaines box se calent sur une résolution inférieure à celle du téléviseur après une coupure de courant. Vérifiez que la sortie correspond bien à la définition native de votre écran.</p>
+<h3>Activer la correspondance de la fréquence d'images</h3>
+<p>C'est le réglage le plus utile et le plus méconnu. Les chaînes européennes diffusent majoritairement en 50 images par seconde, alors que beaucoup de box sortent par défaut en 60 Hz. Ce décalage produit un petit à-coup régulier, particulièrement visible sur les travellings et les retransmissions sportives.</p>
+<p>Sur Google TV et les versions récentes d'Android TV, cherchez l'option <em>Correspondance de la fréquence d'images du contenu</em> (ou une formulation proche) dans <strong>Affichage et son &gt; Paramètres avancés</strong>. Certaines box, comme la Nvidia Shield, proposent leur propre option équivalente. Attention : le lecteur IPTV doit lui aussi prendre en charge le changement de fréquence, sinon le réglage n'a aucun effet. Lors de chaque changement de chaîne, un bref écran noir peut apparaître pendant que le téléviseur s'adapte : c'est normal.</p>
+
+<h2>Son : éviter les décalages et les silences</h2>
+<p>Les problèmes audio en IPTV viennent souvent d'un conflit entre le format diffusé (stéréo AAC, Dolby Digital, parfois Dolby Digital Plus) et ce que votre installation sait décoder.</p>
+<ul>
+<li><strong>Sans barre de son ni ampli</strong> : dans <strong>Affichage et son &gt; Son avancé</strong>, laissez le format sur <em>Automatique</em>. Le système convertit ce qui doit l'être.</li>
+<li><strong>Avec un ampli ou une barre de son compatible</strong> : le mode manuel permet d'autoriser explicitement les formats pris en charge. Activez uniquement ceux que votre matériel décode réellement.</li>
+<li><strong>Son absent sur certaines chaînes seulement</strong> : c'est souvent le signe d'un format non pris en charge. Essayez de désactiver le passthrough dans le lecteur IPTV pour laisser Android décoder le son lui-même.</li>
+</ul>
+<p>Si le son arrive en retard par rapport à l'image, regardez d'abord dans le lecteur : la plupart des applications proposent un réglage de décalage audio, plus précis que celui du téléviseur.</p>
+
+<h2>Réseau, mémoire et installation : les fondations</h2>
+<h3>Privilégier le câble Ethernet</h3>
+<p>Le Wi-Fi fonctionne, mais il reste sensible aux murs, aux appareils voisins et à l'encombrement des canaux. Si votre box possède un port Ethernet, branchez-la directement au routeur. Pour les modèles sans port (comme le Chromecast avec Google TV), un adaptateur USB-C avec Ethernet fait souvent une nette différence. À défaut, connectez-vous à la bande 5 GHz de votre box Internet plutôt qu'à la bande 2,4 GHz.</p>
+<h3>Libérer de la mémoire</h3>
+<p>Les appareils Android TV disposent souvent d'un stockage limité. Quand il est presque plein, le système ralentit et les lecteurs IPTV peinent à mettre en mémoire tampon les guides de programmes volumineux. Quelques gestes simples :</p>
+<ol>
+<li>Désinstallez les applications préinstallées que vous n'utilisez pas, ou désactivez-les si la suppression est impossible.</li>
+<li>Dans <strong>Paramètres &gt; Applications</strong>, videz le cache des applications gourmandes, y compris celui du lecteur IPTV si l'EPG s'affiche mal.</li>
+<li>Redémarrez complètement l'appareil de temps en temps : la mise en veille ne libère pas la mémoire vive comme un vrai redémarrage.</li>
+</ol>
+<h3>Installer un lecteur hors Play Store</h3>
+<p>Certains lecteurs ne figurent pas sur le Play Store de votre appareil. Depuis Android 8, l'autorisation d'installer des fichiers APK se donne application par application : dans <strong>Paramètres &gt; Applications &gt; Sécurité et restrictions &gt; Sources inconnues</strong>, activez-la uniquement pour l'outil qui servira au téléchargement (un gestionnaire de fichiers ou l'application Downloader, par exemple). Une fois l'installation terminée, désactivez cette autorisation. Ne téléchargez vos APK que depuis le site officiel de l'éditeur.</p>
+<p>Pour comparer des options et préparer votre installation, la documentation de <a href="https://smartoneiptv.tvip.dpdns.org">SmartOne IPTV (dpdns)</a> peut servir de point de départ pour comprendre comment un lecteur se configure une fois sur l'écran, avant d'y associer votre propre liste ou votre code d'accès.</p>
+
+<h2>Les options développeur : à manier avec modération</h2>
+<p>En appuyant sept fois sur le numéro de build dans <strong>Système &gt; À propos</strong>, vous débloquez les options pour les développeurs. Un seul réglage y mérite vraiment votre attention : réduire les <em>échelles d'animation</em> (fenêtre, transition, durée) à 0,5x. Les menus paraîtront plus réactifs, sans aucune incidence sur la lecture vidéo.</p>
+<p>Évitez en revanche de limiter les processus en arrière-plan ou d'activer « Ne pas conserver les activités » : ces options peuvent fermer le lecteur IPTV dès que vous consultez une autre application, et vous obliger à recharger la liste de chaînes à chaque retour.</p>
+
+<h2>En résumé</h2>
+<p>Sur Android TV, la qualité de l'expérience IPTV dépend autant du système que de l'application. Activez la correspondance de la fréquence d'images, adaptez le format audio à votre installation, préférez une connexion filaire et gardez de la place en mémoire : ces quatre réglages règlent la majorité des saccades et des décalages. Prenez le temps de les appliquer un par un, en testant une chaîne après chaque modification, pour identifier précisément ce qui améliore votre lecture.</p>
+  </article>
+  <footer>Published 2027-01-01</footer>
+</body>
+</html>

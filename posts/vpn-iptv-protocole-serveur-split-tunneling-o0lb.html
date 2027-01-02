@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VPN pour l'IPTV : protocole, serveur et split tunneling bien réglés</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #333; max-width: 800px; margin: 0 auto; padding: 2rem 1rem; }
+    h1 { font-size: 2rem; margin-bottom: 1rem; color: #1a1a2e; }
+    h2 { font-size: 1.4rem; margin-top: 2rem; margin-bottom: 0.5rem; color: #1a1a2e; }
+    p { margin-bottom: 1rem; }
+    ul, ol { margin: 1rem 0 1rem 2rem; }
+    a { color: #0066cc; }
+    .back { margin-bottom: 2rem; }
+    .back a { color: #666; font-size: 0.9rem; }
+    footer { margin-top: 3rem; color: #999; font-size: 0.85rem; border-top: 1px solid #eee; padding-top: 1rem; }
+  </style>
+</head>
+<body>
+  <div class="back"><a href="/">&larr; Back to blog</a></div>
+  <article>
+    <h1>VPN pour l'IPTV : protocole, serveur et split tunneling bien réglés</h1>
+    <p>Installer un VPN, c'est facile. Bien le régler pour l'IPTV, c'est une autre affaire. Entre les protocoles, le choix du serveur, l'endroit où on l'installe et les options cachées dans les paramètres, il y a plusieurs façons de transformer une bonne connexion en image qui saccade. Ce guide ne revient pas sur la question « faut-il un VPN ? ». Il part du principe que vous en utilisez déjà un, ou que vous comptez le faire, et se concentre sur la façon de le configurer pour que le streaming reste fluide.</p>
+
+<h2>Pourquoi on associe un VPN à l'IPTV</h2>
+<p>Avant de toucher aux réglages, il faut savoir ce que vous attendez du VPN. Ça conditionne toute la configuration. Les raisons les plus courantes :</p>
+<ul>
+<li><strong>La confidentialité</strong> : le VPN chiffre le trafic entre votre appareil et son serveur, donc votre fournisseur d'accès ne voit plus le détail de ce que vous consultez.</li>
+<li><strong>Le bridage</strong> : certains opérateurs gèrent le trafic vidéo de façon particulière aux heures chargées. Un tunnel chiffré peut parfois changer la façon dont ce trafic est traité.</li>
+<li><strong>La sécurité sur les réseaux publics</strong> : à l'hôtel, dans un camping ou sur un Wi-Fi partagé, le chiffrement protège vos identifiants de connexion.</li>
+</ul>
+<p>Un point important : le VPN ne rend pas légal un contenu qui ne l'est pas. Il protège votre connexion, il ne change rien aux droits de diffusion. Utilisez-le avec un service et des chaînes que vous avez le droit de regarder.</p>
+
+<h2>Le protocole : le réglage qui compte le plus</h2>
+<p>La plupart des applications VPN grand public proposent plusieurs protocoles. Pour la vidéo en continu, ce choix pèse souvent plus que le fournisseur lui-même.</p>
+<h3>WireGuard : le choix par défaut pour le streaming</h3>
+<p>WireGuard est un protocole récent, au code léger, pensé pour être rapide. Il consomme peu de ressources, ce qui compte beaucoup sur les petits appareils comme les clés HDMI ou les box Android d'entrée de gamme, dont le processeur modeste peut avoir du mal avec un chiffrement lourd. Beaucoup de fournisseurs le proposent sous leur propre nom (NordLynx chez NordVPN, par exemple). Si vous le voyez dans la liste, commencez par lui.</p>
+<h3>OpenVPN : fiable mais plus gourmand</h3>
+<p>OpenVPN est éprouvé et très compatible, mais plus lourd. Il existe en deux variantes :</p>
+<ul>
+<li><strong>UDP</strong> : plus rapide, c'est celle qu'il faut pour la vidéo en direct.</li>
+<li><strong>TCP</strong> : plus robuste sur les réseaux filtrés, mais la retransmission systématique des paquets perdus peut provoquer des micro-coupures sur un flux live.</li>
+</ul>
+<p>Gardez OpenVPN TCP en solution de secours, par exemple sur un réseau d'entreprise ou d'hôtel qui bloque les autres protocoles.</p>
+<h3>IKEv2 : l'atout des appareils mobiles</h3>
+<p>Sur smartphone, IKEv2 se reconnecte vite quand vous passez du Wi-Fi à la 4G ou à la 5G. Pratique pour regarder un match en déplacement, moins utile sur un téléviseur fixe.</p>
+
+<h2>Choisir le bon serveur</h2>
+<p>Tous les serveurs d'un même fournisseur ne se valent pas. Quelques règles simples :</p>
+<ol>
+<li><strong>Privilégiez la proximité.</strong> Plus le serveur est loin, plus la latence augmente. Pour une utilisation depuis la France, un serveur en France ou dans un pays voisin suffit en général.</li>
+<li><strong>Regardez la charge.</strong> Beaucoup d'applications affichent un pourcentage d'occupation. Un serveur saturé en soirée fera plus de dégâts qu'un serveur un peu plus éloigné mais peu chargé.</li>
+<li><strong>Évitez les serveurs spécialisés inutiles.</strong> Les options « double VPN », « Onion over VPN » ou « serveur obscurci » ajoutent des couches qui ralentissent. Elles ont leur intérêt ailleurs, pas pour regarder la télévision.</li>
+<li><strong>Testez aux heures où vous regardez.</strong> Un serveur parfait à 14 h peut ramer à 21 h. Faites vos essais aux moments où vous regardez vraiment.</li>
+</ol>
+<p>Un bon réflexe : noter deux ou trois serveurs qui marchent bien chez vous et les ajouter aux favoris de l'application. Vous pourrez basculer de l'un à l'autre en quelques secondes si l'un d'eux faiblit.</p>
+
+<h2>Où installer le VPN : appareil, routeur ou split tunneling</h2>
+<h3>Directement sur l'appareil de lecture</h3>
+<p>C'est la solution la plus simple : vous installez l'application VPN sur votre Fire TV, votre box Android ou votre ordinateur. Vous gardez la main sur le protocole et le serveur, et le reste de la maison n'est pas concerné. Le défaut : un appareil peu puissant doit à la fois déchiffrer le VPN et décoder la vidéo.</p>
+<h3>Sur le routeur</h3>
+<p>Installer le VPN sur un routeur compatible protège tous les appareils connectés, y compris les téléviseurs connectés qui n'ont pas d'application VPN. En contrepartie, c'est le processeur du routeur qui fait le travail de chiffrement. Les box fournies par les opérateurs gèrent rarement bien ce rôle, un routeur dédié et récent est préférable. Autre inconvénient : tout le trafic du foyer passe par le tunnel, même celui qui n'en a pas besoin.</p>
+<h3>Le split tunneling, le réglage méconnu</h3>
+<p>Le <em>split tunneling</em> (tunnel partagé) permet de choisir quelles applications passent par le VPN et lesquelles utilisent la connexion directe. Sur Android et Windows, la plupart des grands fournisseurs le proposent. Vous pouvez par exemple faire passer uniquement votre lecteur IPTV dans le tunnel et laisser les mises à jour système, les jeux en ligne ou les appels vidéo en accès direct. Résultat : moins de charge sur le tunnel et moins de latence pour le reste.</p>
+<p>L'inverse marche aussi : tout faire passer par le VPN sauf une application qui refuse de fonctionner derrière un tunnel, comme certaines applications bancaires ou de replay.</p>
+
+<h2>Les autres options à vérifier</h2>
+<ul>
+<li><strong>Le kill switch</strong> : il coupe internet si le VPN se déconnecte. Utile pour la confidentialité, mais il peut interrompre brutalement un flux. Sur un appareil réservé au streaming, à vous de choisir selon votre priorité.</li>
+<li><strong>La connexion automatique au démarrage</strong> : indispensable sur une box TV, pour ne pas lancer le lecteur avant que le tunnel soit actif.</li>
+<li><strong>Les DNS du VPN</strong> : laissez l'application utiliser ses propres serveurs DNS pour éviter les fuites, et n'ajoutez pas un DNS personnalisé par-dessus sans raison.</li>
+<li><strong>La taille du tampon du lecteur</strong> : si votre lecteur IPTV permet d'augmenter la mémoire tampon, un réglage un peu plus généreux absorbe les petites variations de débit dues au tunnel.</li>
+</ul>
+<p>Pour aller plus loin sur la configuration des lecteurs et l'optimisation du streaming, vous trouverez d'autres guides pratiques sur <a href="https://premiumabonnementiptv.site/blog">premiumabonnementiptv.site</a>, qui complètent bien ces réglages réseau.</p>
+
+<h2>En résumé : la configuration de départ</h2>
+<p>Si vous voulez une base de départ sans trop réfléchir : WireGuard comme protocole, un serveur proche et peu chargé, l'application installée directement sur l'appareil de lecture, le split tunneling activé pour le seul lecteur IPTV, et la connexion automatique au démarrage. Testez ensuite le soir, au moment où le réseau est le plus sollicité, et ajustez un seul paramètre à la fois pour savoir lequel change vraiment les choses.</p>
+<p>Un VPN bien réglé reste presque invisible à l'usage. S'il devient le point faible de votre installation, le coupable est souvent le protocole, le serveur ou l'appareil, très rarement le principe même du VPN.</p>
+  </article>
+  <footer>Published 2027-01-02</footer>
+</body>
+</html>

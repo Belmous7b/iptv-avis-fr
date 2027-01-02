@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VPN et IPTV : protocole, serveur et appareil, les bons réglages</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #333; max-width: 800px; margin: 0 auto; padding: 2rem 1rem; }
+    h1 { font-size: 2rem; margin-bottom: 1rem; color: #1a1a2e; }
+    h2 { font-size: 1.4rem; margin-top: 2rem; margin-bottom: 0.5rem; color: #1a1a2e; }
+    p { margin-bottom: 1rem; }
+    ul, ol { margin: 1rem 0 1rem 2rem; }
+    a { color: #0066cc; }
+    .back { margin-bottom: 2rem; }
+    .back a { color: #666; font-size: 0.9rem; }
+    footer { margin-top: 3rem; color: #999; font-size: 0.85rem; border-top: 1px solid #eee; padding-top: 1rem; }
+  </style>
+</head>
+<body>
+  <div class="back"><a href="/">&larr; Back to blog</a></div>
+  <article>
+    <h1>VPN et IPTV : protocole, serveur et appareil, les bons réglages</h1>
+    <p>Vous avez installé un VPN et votre IPTV saccade. Ou vous hésitez à en installer un parce qu'on vous a dit qu'il allait tout ralentir. Les deux situations arrivent, et la différence tient rarement au VPN lui-même : elle tient surtout à <strong>la façon dont il est réglé</strong>. Ce guide ne cherche pas à savoir s'il faut un VPN. Il explique comment le configurer pour qu'il protège vos connexions sans gâcher votre soirée télé.</p>
+
+<h2>Trois situations où le VPN a vraiment du sens</h2>
+<p>Avant de parler réglages, il faut savoir ce qu'on attend du VPN. Un tunnel chiffré n'accélère pas une connexion lente et ne corrige pas un serveur IPTV surchargé. En revanche, il est vraiment utile dans quelques cas précis :</p>
+<ul>
+<li><strong>Les réseaux Wi-Fi que vous ne contrôlez pas</strong> : hôtel, camping, gare, location saisonnière. Sur ces réseaux partagés, vos identifiants de connexion peuvent circuler sans protection si l'application n'utilise pas HTTPS. Le VPN chiffre tout ce qui passe entre votre appareil et son serveur.</li>
+<li><strong>La confidentialité vis-à-vis du réseau local</strong> : sur un réseau d'entreprise ou de résidence étudiante, l'administrateur voit quels services vous utilisez. Le VPN masque ces informations.</li>
+<li><strong>Les réseaux qui filtrent certains ports ou protocoles</strong> : certains Wi-Fi publics bloquent les flux de streaming non standard. Passer par un tunnel permet souvent de contourner ce filtrage technique.</li>
+</ul>
+<p>Un rappel s'impose : un VPN ne change rien au cadre légal. Il sert à protéger votre connexion, pas à utiliser un service non autorisé. Vérifiez toujours que votre fournisseur IPTV dispose des droits de diffusion sur son contenu.</p>
+
+<h2>Le protocole : le réglage le plus négligé</h2>
+<p>La plupart des applications VPN proposent un mode « automatique ». C'est pratique, mais ce n'est pas toujours le bon choix pour le streaming en direct. Voici les options les plus courantes.</p>
+<h3>WireGuard</h3>
+<p>C'est aujourd'hui l'option à essayer en premier pour l'IPTV. Son code est léger et il gère bien les changements de réseau, par exemple quand un téléphone passe du Wi-Fi à la 4G. En général, il demande moins de ressources au processeur, ce qui compte beaucoup sur les box Android et les clés HDMI peu puissantes. Certains fournisseurs le proposent sous leur propre nom (NordLynx chez NordVPN, par exemple).</p>
+<h3>OpenVPN UDP et TCP</h3>
+<p>OpenVPN reste très répandu et fiable. Pour la vidéo, préférez <strong>UDP</strong> : il n'attend pas la confirmation de chaque paquet, ce qui convient au flux continu d'une chaîne en direct. Gardez <strong>TCP</strong> pour les réseaux qui bloquent UDP : c'est plus stable face aux restrictions, mais plus lent, et les coupures se font davantage sentir.</p>
+<h3>IKEv2</h3>
+<p>C'est une bonne option sur mobile, notamment sur iOS, car il se reconnecte vite. Il est moins souvent proposé sur Android TV.</p>
+<p><em>En pratique</em> : commencez par WireGuard. Si la connexion échoue sur un réseau public, passez à OpenVPN TCP en solution de secours.</p>
+
+<h2>Choisir le serveur : la proximité avant tout</h2>
+<p>Chaque kilomètre ajoute de la latence, et chaque serveur encombré réduit le débit disponible. Pour l'IPTV, quelques règles simples :</p>
+<ol>
+<li><strong>Choisissez un serveur proche de vous</strong>, ou proche des serveurs de votre fournisseur IPTV s'ils sont en Europe de l'Ouest. Faire un détour par un autre continent n'a aucun intérêt pour regarder du contenu local.</li>
+<li><strong>Évitez les serveurs affichés comme très chargés.</strong> Beaucoup d'applications indiquent le taux d'occupation. Un serveur moins proche mais peu chargé peut être plus performant.</li>
+<li><strong>Testez à l'heure où vous regardez vraiment la télé.</strong> Un serveur fluide à 14 h peut saturer en soirée, au moment des grands matchs.</li>
+<li><strong>Utilisez les serveurs favoris.</strong> Dès que vous en trouvez un qui fonctionne bien, enregistrez-le pour ne pas dépendre de la sélection automatique.</li>
+</ol>
+<p>Si vous n'êtes pas sûr de la qualité de votre flux, regardez les informations techniques affichées par votre lecteur (débit, images perdues). Elles disent plus de choses qu'une simple impression visuelle.</p>
+
+<h2>Routeur, box ou appareil : où installer le VPN ?</h2>
+<p>C'est là que beaucoup d'utilisateurs se trompent. Installer le VPN au mauvais endroit peut ralentir toute la maison, ou au contraire laisser sans protection l'appareil qui en avait besoin.</p>
+<h3>Sur l'appareil de lecture</h3>
+<p>C'est la solution la plus simple : une application sur la box Android, le Fire TV Stick ou le smartphone. Elle a un avantage majeur, le <strong>split tunneling</strong>. Cette fonction permet de choisir quelles applications passent par le VPN. Vous pouvez, par exemple, faire passer uniquement votre lecteur IPTV par le tunnel et laisser le reste (mises à jour, YouTube, navigateur) sur la connexion directe. Le VPN a moins de travail et la connexion reste plus réactive.</p>
+<h3>Sur le routeur</h3>
+<p>Cette option protège tous les appareils d'un coup, y compris les Smart TV qui n'acceptent aucune application VPN. Elle a un inconvénient : le chiffrement est alors fait par le processeur du routeur. Les box fournies par les opérateurs gèrent rarement bien cette tâche, et un routeur d'entrée de gamme peut limiter nettement le débit de toute la maison. Si vous choisissez cette solution, prenez un routeur compatible WireGuard et assez puissant.</p>
+<h3>En voyage</h3>
+<p>Un mini-routeur de voyage configuré avec votre VPN crée un réseau privé dans votre chambre d'hôtel. Vous y connectez votre clé HDMI sans avoir à reconfigurer quoi que ce soit. C'est pratique quand on se déplace souvent avec son matériel de streaming.</p>
+
+<h2>Votre liste de vérification avant de lancer une chaîne</h2>
+<p>Quand quelque chose ne marche pas, procédez par élimination. Désactivez le VPN et testez la même chaîne. Si elle fonctionne parfaitement sans le VPN, le problème vient du tunnel : changez de protocole, puis de serveur. Si elle saccade aussi sans le VPN, cherchez ailleurs (connexion, lecteur, fournisseur). Pour compléter, des guides pratiques sur la configuration des lecteurs et l'optimisation du flux sont disponibles sur le blog du <a href="https://netiptvfr.site/blog">Net IPTV FR streaming service</a>, utiles pour aller plus loin dans vos réglages.</p>
+<p>Pensez aussi à ces points souvent oubliés :</p>
+<ul>
+<li>Activez le <strong>kill switch</strong> si vous utilisez un Wi-Fi public : il coupe Internet quand le VPN se déconnecte et évite que vos données passent sans protection.</li>
+<li>Si votre application le permet, désactivez la protection IPv6 seulement si elle provoque des coupures. Sinon, laissez-la activée.</li>
+<li>Mettez à jour l'application VPN : les nouvelles versions améliorent souvent la stabilité sur Android TV.</li>
+</ul>
+
+<h2>En résumé</h2>
+<p>Un VPN bien réglé gêne à peine l'IPTV. Un VPN mal réglé peut la rendre inutilisable. Les réglages qui comptent sont peu nombreux : <strong>WireGuard par défaut</strong>, un <strong>serveur proche et peu chargé</strong>, le <strong>split tunneling</strong> pour limiter le trafic chiffré, et un VPN installé au bon endroit selon votre matériel. Gardez-le pour les situations où il protège vraiment quelque chose, surtout les réseaux que vous ne maîtrisez pas. Chez vous, sur votre propre connexion, demandez-vous simplement s'il vous est utile.</p>
+  </article>
+  <footer>Published 2027-01-02</footer>
+</body>
+</html>

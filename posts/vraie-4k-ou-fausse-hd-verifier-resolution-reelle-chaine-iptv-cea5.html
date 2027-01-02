@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vraie 4K ou fausse HD ? Vérifier la résolution réelle d'une chaîne IPTV</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #333; max-width: 800px; margin: 0 auto; padding: 2rem 1rem; }
+    h1 { font-size: 2rem; margin-bottom: 1rem; color: #1a1a2e; }
+    h2 { font-size: 1.4rem; margin-top: 2rem; margin-bottom: 0.5rem; color: #1a1a2e; }
+    p { margin-bottom: 1rem; }
+    ul, ol { margin: 1rem 0 1rem 2rem; }
+    a { color: #0066cc; }
+    .back { margin-bottom: 2rem; }
+    .back a { color: #666; font-size: 0.9rem; }
+    footer { margin-top: 3rem; color: #999; font-size: 0.85rem; border-top: 1px solid #eee; padding-top: 1rem; }
+  </style>
+</head>
+<body>
+  <div class="back"><a href="/">&larr; Back to blog</a></div>
+  <article>
+    <h1>Vraie 4K ou fausse HD ? Vérifier la résolution réelle d'une chaîne IPTV</h1>
+    <p>Dans une liste de chaînes IPTV, les étiquettes <strong>SD</strong>, <strong>HD</strong>, <strong>FHD</strong> ou <strong>4K</strong> s'affichent partout. Elles ne prouvent pourtant rien. Le fournisseur les écrit à la main dans le nom de la chaîne, et rien ne l'empêche d'annoncer plus que ce qu'il diffuse vraiment. Plutôt que de vous fier au nom, vous pouvez vérifier par vous-même ce que votre lecteur reçoit. Ça prend deux minutes, et vous saurez enfin si le flou que vous voyez vient du flux, de votre connexion ou de votre téléviseur.</p>
+
+<h2>Pourquoi le label d'une chaîne ne suffit pas</h2>
+<p>Le nom d'une chaîne dans une playlist M3U ou un portail Xtream, c'est du simple texte. « Sport 4K » peut très bien désigner un flux en 1080p, voire en 720p. À l'inverse, certaines chaînes sans mention particulière sont diffusées en Full HD très propre.</p>
+<p>Il y a aussi un piège plus sournois : l'<em>upscaling</em> en amont. Une image d'origine HD peut être agrandie en 3840 × 2160 avant d'être envoyée. Techniquement, le flux est alors « en 4K », mais il ne contient aucun détail de plus que la source HD. Il consomme simplement plus de bande passante.</p>
+<p>Il faut donc regarder deux choses séparément :</p>
+<ul>
+<li><strong>la résolution technique du flux</strong>, que votre lecteur peut afficher ;</li>
+<li><strong>la finesse réelle de l'image</strong>, qui se juge à l'œil avec quelques repères simples.</li>
+</ul>
+
+<h2>Lire la résolution dans votre lecteur</h2>
+<p>Presque tous les lecteurs savent afficher les caractéristiques du flux en cours de lecture. Voici où chercher dans les plus courants.</p>
+<h3>VLC (PC, Mac, Android)</h3>
+<p>Sur ordinateur, lancez la chaîne puis ouvrez le menu <strong>Outils &gt; Informations sur le codec</strong> (raccourci <strong>Ctrl+J</strong> sous Windows). L'onglet « Codec » indique la résolution vidéo, le codec (H.264, HEVC…) et la fréquence d'images. L'onglet « Statistiques » montre le débit d'entrée, ce qui est utile pour comparer deux chaînes.</p>
+<h3>Kodi</h3>
+<p>Pendant la lecture, appuyez sur la touche <strong>O</strong> du clavier ou utilisez l'option d'informations du lecteur. Un panneau s'affiche par-dessus l'image avec la résolution, le décodeur utilisé et le nombre d'images par seconde.</p>
+<h3>Applications IPTV pour box et Smart TV</h3>
+<p>Les applis comme TiviMate, IPTV Smarters ou les lecteurs intégrés aux box proposent souvent un panneau « infos du flux » ou « stream info ». Il est accessible depuis le menu de lecture ou en appuyant sur OK pendant la diffusion. L'emplacement change d'une appli à l'autre, mais l'information est généralement là.</p>
+
+<h2>Décoder les chiffres affichés</h2>
+<p>Une fois la fenêtre ouverte, voici à quoi correspondent les valeurs les plus courantes :</p>
+<ol>
+<li><strong>720 × 576 ou 720 × 480</strong> : définition standard (SD), l'héritage de la télévision analogique européenne ou américaine.</li>
+<li><strong>1280 × 720</strong> : HD « 720p », encore très utilisée pour le sport parce qu'elle s'accommode bien d'une fréquence élevée.</li>
+<li><strong>1920 × 1080</strong> : Full HD, le standard de la plupart des chaînes premium.</li>
+<li><strong>3840 × 2160</strong> : Ultra HD, souvent appelée 4K.</li>
+</ol>
+<p>Regardez aussi la <strong>fréquence d'images</strong>. Un match en 50 images par seconde paraîtra nettement plus fluide qu'un flux en 25 images, même à résolution égale. Une chaîne sportive étiquetée « HD » mais limitée à 25 images par seconde, c'est un signe que le flux a été retraité en route.</p>
+<p>Enfin, le <strong>codec</strong> compte. Un flux HEVC (H.265) peut offrir une image propre avec moins de débit qu'un flux H.264. Deux chaînes de même résolution peuvent donc donner des résultats très différents.</p>
+
+<h2>Repérer une fausse 4K à l'œil nu</h2>
+<p>Si le lecteur annonce 3840 × 2160 mais que l'image vous paraît molle, quelques tests visuels aident à trancher :</p>
+<ul>
+<li><strong>Les incrustations</strong> : le score, l'heure ou le logo d'une chaîne en vraie 4K sont très nets. Si les textes baveront sur les bords, la source est probablement en HD.</li>
+<li><strong>Les textures fines</strong> : le gazon d'un stade, les cheveux ou le tissu d'un maillot doivent montrer du détail. Une image agrandie les transforme en aplats lisses.</li>
+<li><strong>La comparaison directe</strong> : si votre liste propose la même chaîne en HD et en 4K, passez de l'une à l'autre sur une scène fixe. Si vous ne voyez aucune différence sur un grand écran, la version 4K n'apporte rien.</li>
+<li><strong>Les mouvements rapides</strong> : des blocs ou des traînées pendant les actions rapides signalent plutôt un débit insuffisant que le manque de résolution.</li>
+</ul>
+<p>Pensez aussi à votre matériel : votre téléviseur agrandit lui-même toute image inférieure à sa définition native. Une bonne TV 4K rend parfois un flux 1080p très flatteur, au point qu'on le confond avec de la vraie Ultra HD.</p>
+
+<h2>Que faire de ces informations ?</h2>
+<p>Ces vérifications vous servent d'abord à choisir la bonne version de chaque chaîne. Une fausse 4K qui sature votre connexion et provoque des coupures vaut moins qu'un Full HD stable et bien encodé. Pour les soirées de match, privilégiez le flux qui combine 1080p (ou 720p) et 50 images par seconde.</p>
+<p>Elles vous aident aussi à juger honnêtement un fournisseur. Un service sérieux étiquette ses chaînes de façon cohérente avec ce qu'il diffuse vraiment. Si vous cherchez une offre fiable, comparez les relevés faits pendant une période d'essai avec les promesses affichées. Les fournisseurs comme <a href="https://iptvtunisie.site">IPTV Tunisie</a> qui détaillent clairement la qualité de leurs chaînes vous permettent de faire ce contrôle en toute transparence.</p>
+<p>Enfin, notez vos observations : chaîne, résolution, fréquence, codec, heure du test. Une même chaîne peut varier selon les serveurs ou les heures de forte affluence, et un petit carnet de relevés vous évitera bien des suppositions.</p>
+
+<h2>En résumé</h2>
+<p>Le nom d'une chaîne n'est qu'une promesse. La fenêtre d'informations de votre lecteur vous donne la résolution, la fréquence d'images et le codec réellement reçus. Un œil attentif sur les incrustations et les textures vous dit si cette résolution apporte du vrai détail. En combinant les deux, vous choisirez le bon flux pour chaque usage, et vous saurez si un fournisseur tient vraiment ses promesses.</p>
+  </article>
+  <footer>Published 2027-01-02</footer>
+</body>
+</html>
